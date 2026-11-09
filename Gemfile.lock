@@ -5,11 +5,12 @@ GEM
       public_suffix (>= 2.0.2, < 8.0)
     base64 (0.2.0)
     bigdecimal (3.1.8)
+    csv (3.3.2)
     date (3.4.1)
     ed25519 (1.4.0)
     hana (1.3.7)
     json (2.9.1)
-    json-schema (6.2.0)
+    json-schema (6.2.1)
       addressable (~> 2.8)
       bigdecimal (>= 3.1, < 5)
     json_schemer (2.5.0)
@@ -17,15 +18,19 @@ GEM
       hana (~> 1.3)
       regexp_parser (~> 2.0)
       simpleidn (~> 0.2)
-    kairos-chain (3.87.1)
+    kairos-chain (3.95.0)
       base64 (~> 0.2)
     minitest (5.25.4)
+    nio4r (2.7.5)
     psych (5.2.2)
       date
       stringio
     public_suffix (7.0.5)
-    regexp_parser (2.12.0)
-    simpleidn (0.2.3)
+    puma (8.0.2)
+      nio4r (~> 2.0)
+    rack (3.2.7)
+    regexp_parser (2.13.1)
+    simpleidn (0.3.0)
     stringio (3.1.2)
 
 PLATFORMS
@@ -35,13 +40,38 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
+  csv (= 3.3.2)
   ed25519 (= 1.4.0)
   json (= 2.9.1)
-  json-schema (= 6.2.0)
+  json-schema (= 6.2.1)
   json_schemer (= 2.5.0)
-  kairos-chain (= 3.87.1)
+  kairos-chain (= 3.95.0)
   minitest (= 5.25.4)
   psych (= 5.2.2)
+  puma (= 8.0.2)
+  rack (= 3.2.7)
+
+CHECKSUMS
+  addressable (2.9.0) sha256=7fdf6ac3660f7f4e867a0838be3f6cf722ace541dd97767fa42bc6cfa980c7af
+  base64 (0.2.0) sha256=0f25e9b21a02a0cc0cea8ef92b2041035d39350946e8789c562b2d1a3da01507
+  bigdecimal (3.1.8) sha256=a89467ed5a44f8ae01824af49cbc575871fa078332e8f77ea425725c1ffe27be
+  csv (3.3.2) sha256=6ff0c135e65e485d1864dde6c1703b60d34cc9e19bed8452834a0b28a519bd4e
+  date (3.4.1) sha256=bf268e14ef7158009bfeaec40b5fa3c7271906e88b196d958a89d4b408abe64f
+  ed25519 (1.4.0) sha256=16e97f5198689a154247169f3453ef4cfd3f7a47481fde0ae33206cdfdcac506
+  hana (1.3.7) sha256=5425db42d651fea08859811c29d20446f16af196308162894db208cac5ce9b0d
+  json (2.9.1) sha256=d2bdef4644052fad91c1785d48263756fe32fcac08b96a20bb15840e96550d11
+  json-schema (6.2.1) sha256=c0bf6113d772348bfd159fb096950beeb1e1e25aaeea50b676bd45191d8dbdf3
+  json_schemer (2.5.0) sha256=2f01fb4cce721a4e08dd068fc2030cffd0702a7f333f1ea2be6e8991f00ae396
+  kairos-chain (3.95.0) sha256=3e903ad7b68aa8ba58ffdc0efe4232b80093438fae39f45d9cd40e2552337027
+  minitest (5.25.4) sha256=9cf2cae25ac4dfc90c988ebc3b917f53c054978b673273da1bd20bcb0778f947
+  nio4r (2.7.5) sha256=6c90168e48fb5f8e768419c93abb94ba2b892a1d0602cb06eef16d8b7df1dca1
+  psych (5.2.2) sha256=a4a9477c85d3e858086c38cf64e7096abe40d1b1eed248b01020dec0ff9906ab
+  public_suffix (7.0.5) sha256=1a8bb08f1bbea19228d3bed6e5ed908d1cb4f7c2726d18bd9cadf60bc676f623
+  puma (8.0.2) sha256=c8ed871dfbbe66448ea9ffd46692342d9804d4071522b52b5331b7b6e7b686fb
+  rack (3.2.7) sha256=93e13e1c24f93556671d85d2d79fa228c3485815c50d7e2f265b5330c6528fb7
+  regexp_parser (2.13.1) sha256=5aedb6b7c35688f51e86eef17a15374dfd287c83f4ca644b2c5f3ec50a33b44b
+  simpleidn (0.3.0) sha256=12ca730bed2f3db04d11e9bfd1bca3e11fb37f55b21eb2e9793fb5814bf54d03
+  stringio (3.1.2) sha256=204f1828f85cdb39d57cac4abc6dc44b04505a223f131587f2e20ae3729ba131
 
 RUBY VERSION
    ruby 3.4.10p104
