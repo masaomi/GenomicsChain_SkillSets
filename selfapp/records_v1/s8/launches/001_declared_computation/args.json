@@ -1,0 +1,29 @@
+{
+  "subject_ref": "selfapp://tier4/stage1/declared_computation",
+  "backend": "local",
+  "pipeline": {
+    "command": [
+      "bash",
+      "-c",
+      "ruby /Users/masa/forback/github/GenomicsChain_SkillSets/scripts/selfapp/ddc_harness.rb --checker-root /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets --inputs /Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/ddc_inputs_v1 --out harness_out && mkdir -p results && ruby /Users/masa/forback/github/GenomicsChain_SkillSets/scripts/selfapp/verdict_table.rb harness_out results/verdict_table.tsv"
+    ],
+    "workdir": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s8/tier3_work/declared",
+    "step_source": "prose-methods"
+  },
+  "env": {
+    "ruby": "3.4.10",
+    "checker_packages_tree_sha256": "604dc51a241bb3e07f7d2b8bb654f807f2721287bd9a8d331df43c9391436628",
+    "note": "host Ruby and gems as the operator installed them; the draft names Ruby 3.4.10 and the checker tree"
+  },
+  "expected_output": {
+    "target": "file:results/verdict_table.tsv",
+    "sha256": "cb670b07de56c9da7ea4818257cd87a7ae8b5e365eadb93f76b10e31a6cb6105",
+    "source": "paper_declared",
+    "source_citation": "GenomicsChain tiers preprint, working draft v0.2 (2026-10-03), section 8.4, Table 8.4"
+  },
+  "comparator_id": "exact_sha256",
+  "inputs_provenance": "operator_supplied",
+  "environment_provenance": "authored_by_operator",
+  "runs": 1,
+  "workdir": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s8/tier3_work/declared"
+}

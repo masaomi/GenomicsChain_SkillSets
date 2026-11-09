@@ -1,0 +1,12 @@
+installed core topology_test.rb repeated, 2026-10-13T04:25:58Z, kairos-chain 3.92.0, installed checker tree 135d2301 (A')
+Earlier the same day (not saved): one run inside log/run_all_suites.sh reported 14 runs, 20 assertions, 4 failures, 3 skips (records/tests_20261013.txt); 5 direct runs and 2 more run_all_suites runs passed.
+Run options: --seed 60167 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 18209 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 43743 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 57611 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 38414 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 23588 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 31845 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 37265 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 46537 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 
+Run options: --seed 57013 14 runs, 35 assertions, 0 failures, 0 errors, 3 skips 

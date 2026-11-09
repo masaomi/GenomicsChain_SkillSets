@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"dry_run\",\n  \"gates\": \"ok\",\n  \"would_commit\": {\n    \"rubric_hash\": \"4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1\",\n    \"assessed_at\": \"2026-11-04\",\n    \"funnel_stage\": \"stage1-prose-only\",\n    \"b1_manifest_hash\": \"8a4f2a8b8bdb55d7c6b2088047393156766213b2e837eed7bd683f859d260a90\",\n    \"rubric_hash_matches_corpus\": true\n  },\n  \"sources\": [\n    {\n      \"kind\": \"paper_text\",\n      \"ref\": \"synthetic_manuscript.md\"\n    }\n  ],\n  \"schema_validator\": \"json_schemer\",\n  \"note\": \"No LLM call, no report. b1_manifest_hash above is what phase 1 would commit.\"\n}"
+      }
+    ]
+  }
+}

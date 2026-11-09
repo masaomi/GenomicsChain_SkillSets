@@ -1,0 +1,28 @@
+{
+  "subject_ref": "selfapp://tier4/stage0/V0",
+  "backend": "local",
+  "pipeline": {
+    "command": [
+      "bash",
+      "-c",
+      "docker run --rm --platform linux/amd64 -v \"$PWD\":/work -w /work synthetic-rnaseq:1.0 snakemake --cores 1 --snakefile skill/Snakefile --configfile params.yaml"
+    ],
+    "workdir": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s7/tier3_work/V0",
+    "step_source": "snakefile"
+  },
+  "env": {
+    "container_image": "synthetic-rnaseq:1.0",
+    "container_image_id": "sha256:004c13e8611f445b5be24dcac9749edd0a38a0aa136a0642a88c9ee7ee236504"
+  },
+  "expected_output": {
+    "target": "file:results/synthetic_supplementary_table_S1.tsv",
+    "sha256": "22fe3ff699a91e4ded9a3f58fc0996b95c9bff817c294e0421f2fda68e02508a",
+    "source": "paper_declared",
+    "source_citation": "supplementary table S1"
+  },
+  "comparator_id": "exact_sha256",
+  "inputs_provenance": "operator_supplied",
+  "environment_provenance": "declared_container",
+  "runs": 1,
+  "workdir": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s7/tier3_work/V0"
+}

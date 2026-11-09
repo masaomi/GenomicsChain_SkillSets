@@ -1,0 +1,251 @@
+[
+  {
+    "id": "r7-1",
+    "severity": "P1",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "`chain_verify` success is inferred only from a string prefix on MCP text, not a structured `ok` field [consequence: a KairosChain upgrade or locale change to the verify message falsely fails `ledger_verifies` and unregisters the round despite an intact chain] [location: r3_anchor.rb — `verify`]"
+  },
+  {
+    "id": "r7-2",
+    "severity": "P1",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "After 2026-11-11 UTC, when the judge never ran (`tally.nil?`), `wording` becomes `not_registered: the judge was not run` but `registration.registered` stays `null` because it is gated on `tally` [consequence: downstream automation that keys off `registered === null` as “in progress” never marks the round as decisively unregistered even when the spec’s fixed `judge_not_run` outcome applies] [location: r3_count.rb — `result['wording']` vs `result['registration']` merge]"
+  },
+  {
+    "id": "r7-3",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "閉鎖#4 が half-closed。design §5 の「Only r3_count.rb may change」を「rule_files 以外の凍結ファイルは件数の登録判定に使われない」と合わせて直すか、`rule_files` を広げるべき。結果文言表の二重管理も残る。 [location: design_r3.md §5, scripts/selfapp/r3_count.rb (`rule_files`)]"
+  },
+  {
+    "id": "r7-4",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "§6 と `anchors.limit` の「`chain_verify` は中間ブロックの変更を検出する」は読み手に過大に響く。台帳はローカルで著者が制御しており、[INFERRED] 後続ブロックのハッシュを再計算すれば `chain_verify` は通る。「後続を再計算しない改変に限る」と補うべき。 [location: design_r3.md §6, expected_r3.json anchors.limit]"
+  },
+  {
+    "id": "r7-5",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "ジャッジ実行のコミットメントは手続き的で、反事実の窓が残る。カウンターは「報告前にジャッジが未実行」を検出できず、日付だけを見る。preflight が失敗すると「再起動してよい」とあり、最大 6 日間の待機中に二次指標を見られる。この選択の自由はどの経路でも報告されるので C を壊さないが、§6 の限界にも明記すべき。 [location: design_r3.md §5/§6, scripts/selfapp/r3_count.rb (`wording`)]"
+  },
+  {
+    "id": "r7-6",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "修正後のスクリプトのエンドツーエンド試験は round-7 で再実行予定で、まだ行われていない。`r3_judge.rb` は凍結後に直せない rule file なので、凍結後の欠陥は「ジャッジ未完」になる。凍結前に実行し、`chain_verify` の出力も保存しておくべき。 [location: scripts/selfapp/r3_judge.rb, scripts/selfapp/r3_anchor.rb (`verify`)]"
+  },
+  {
+    "id": "r7-7",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "missing freeze_record.json prints not_registered without counts and the same output when no freeze anchor exists at all."
+  },
+  {
+    "id": "r7-8",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "閉鎖#7 が open のまま。迷子の `.r3_judge_scratch_tmp.rb` が凍結にも design にも載っていない。`r3_freeze.rb` は未凍結の r3 関連ファイルを拒否しない。 [location: scripts/selfapp/r3_freeze.rb]"
+  },
+  {
+    "id": "r7-9",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "the 2026-11-11 rule applies only when the judge never started; a judge started after the date is registered by r3_count.rb while result_wording.judge_not_run and design §5 row 3 say not registered; registration.conditions have no date; boundary 00:00Z vs 'by'; registered null in that branch."
+  },
+  {
+    "id": "r7-10",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "§4 and judge.runs state disk secrecy without qualification while judge.limits and §6 say Codex's temp-home files may hold the answer."
+  },
+  {
+    "id": "r7-11",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "ledger limit: chain_verify only recomputes previous_hash and Merkle roots, so any block and all later ones can be rewritten consistently; even the stated visibility needs a copy held elsewhere."
+  },
+  {
+    "id": "r7-12",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "design §4 says item ids follow 'the sha256 of their contents' but judge.items and r3_judge.rb hash '<gap JSON>:<seq>:<index>'."
+  },
+  {
+    "id": "r7-13",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "閉鎖#6 が open のまま。出力(`run.json`、`result.txt`)と closing anchor(`launch_end`、`judge_end`)の間の窓でスクリプトを止めると、registered を not registered に変えられる。この窓は design §6 に未記載。 [location: scripts/selfapp/r3_judge.rb (`--run-all` の `flush_deferred`〜`judge_end`), scripts/selfapp/r3_launch.rb (`launch_end`)]"
+  },
+  {
+    "id": "r7-14",
+    "severity": "P2",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "The revised ledger limit still overstates detectability: truncating a suffix that includes later sessions’ blocks leaves a valid prefix. A reader cannot establish that those blocks disappeared from the surviving block list alone. State that detection requires an independently retained checkpoint or record of the removed blocks. [location: selfapp/round3/expected_r3.json:149]"
+  },
+  {
+    "id": "r7-15",
+    "severity": "P2",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "The unconditional promise that nothing answer-bearing reaches disk until all three runs finish contradicts the newly disclosed temporary CODEX_HOME exposure. Restrict that guarantee to files written through the judge wrapper’s deferred-output mechanism; operator abstention is a separate procedural commitment. [location: selfapp/round3/expected_r3.json:115]"
+  },
+  {
+    "id": "r7-16",
+    "severity": "P2",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "The authoritative specification still gives inconsistent modification rules: freeze.final permits only r3_count.rb changes after six launches, while registration.authoritative permits design changes and registration.conditions checks only a subset of frozen files. Specify which other changes invalidate registration and which are merely reported. [location: selfapp/round3/expected_r3.json:85]"
+  },
+  {
+    "id": "r7-17",
+    "severity": "P2",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "Whole-ledger `chain_verify` still ties registration to integrity of unrelated sessions’ blocks [consequence: tamper or corruption outside round 3 unregisters round 3 even when round-3 anchors and logs are consistent] [location: expected_r3.json `anchors.limit`; design §6 — disclosed limit, not narrowed in code]"
+  },
+  {
+    "id": "r7-18",
+    "severity": "P2",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "Gap between writing `run.json` / flushed attempt artifacts and `judge_end` / `run_all_end` anchor [consequence: operator kill leaves recoverable answers on disk but registration fails as incomplete; intentional, still a short integrity window] [location: r3_judge.rb `--run-all` tail; fixes_round6.md]"
+  },
+  {
+    "id": "r7-19",
+    "severity": "P2",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "Stray `scripts/selfapp/.r3_judge_scratch_tmp.rb` not in freeze manifest; freeze does not reject unknown scripts under `scripts/selfapp/` [consequence: unlisted script could drift beside frozen tooling without failing freeze] [location: r3_freeze.rb frozen list; fixes_round6.md]"
+  },
+  {
+    "id": "r7-20",
+    "severity": "P2",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "`--run-all` exception after `flush_deferred` loses in-memory answers; outcome fixed as incomplete judge [consequence: valid partial runs on disk may exist but registration and wording treat the round as judge incomplete] [location: r3_judge.rb; fixes_round6.md]"
+  },
+  {
+    "id": "r7-21",
+    "severity": "P2",
+    "severity_stated": "P0",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "judge_not_run deadline is not a registration condition: r3_count.rb checks the date only when tally is nil, so a judge started after 2026-11-11 is registered by the counter and registration.statement but 'not counted as registered: the judge was not run' by result_wording and design §5; 'when anything about round 3 is reported' is undefined (an honest preflight-failure message triggers it); boundary 'by 2026-11-11' vs counter at 2026-11-11T00:00Z; registered printed null beside not_registered wording; absolute date with no script refusing after it."
+  },
+  {
+    "id": "r7-22",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "ledger limit too narrow: chain_verify checks only self-consistency, so whoever can write blockchain.json can rewrite from any block onward with recomputed hashes and it passes; 'visible only if another session wrote a block after' is wrong for such a rewrite."
+  },
+  {
+    "id": "r7-23",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "§6 does not say the operator can still choose a non-result (incomplete, judge not run, kill between flush_deferred and judge_end) after seeing the six reports and the secondary count in count.json."
+  },
+  {
+    "id": "r7-24",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "no deadline for fewer than six counted runs; no precedence between incomplete and judge_not_run in expected_r3.json."
+  },
+  {
+    "id": "r7-25",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "§4/judge.runs 'nothing an answer could be read from is written to disk' vs §6 Codex temp files; summary lists anchors only before stages; §5 'the two counting scripts' though only r3_count.rb may change."
+  },
+  {
+    "id": "r7-26",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "stray scripts/selfapp/.r3_judge_scratch_tmp.rb still in the tree."
+  },
+  {
+    "id": "r7-27",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "「2026-11-11 まで」はコードでは `Time.now.utc > Time.utc(2026,11,11)`(11 日 0 時 UTC の経過後)。文言の「by 2026-11-11」とは境界が曖昧。 [location: scripts/selfapp/r3_count.rb (`wording`), expected_r3.json result_wording.judge_not_run]"
+  },
+  {
+    "id": "r7-28",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "3 回のジャッジ実行の項目順は、カウント時に freeze のシードから再計算して照合されない(`run_start` の `order_sha256` は記録されるだけ)。[INFERRED] Ruby のバージョンが freeze に記録されないため、`shuffle` の再現性もバージョン依存になりうる。 [location: scripts/selfapp/r3_count.rb (`judge_integrity`), scripts/selfapp/r3_judge.rb (`ordered_ids`)]"
+  },
+  {
+    "id": "r7-29",
+    "severity": "P3",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "`anchors.failures` lists launch/judge/freeze mismatches but not “launch without `launch_end`” explicitly [location: expected_r3.json `anchors.failures` — enforced indirectly via `reports_match_launch_log` / `report_hashes_ok`]"
+  },
+  {
+    "id": "r7-30",
+    "severity": "P3",
+    "cited_by": [
+      "cursor_composer2.5"
+    ],
+    "issue": "Counter `wording` values are internal keys (e.g. `not_registered: the judge was not run`), not the full human sentences in `result_wording` [location: r3_count.rb — [INFERRED] a separate report step may expand them]"
+  },
+  {
+    "id": "r7-31",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "judge anchor の `freeze_record_sha256` がカウント時にディスク上の記録と照合されない。 [location: scripts/selfapp/r3_count.rb (`one_judge_anchor_matching_build`)]"
+  }
+]

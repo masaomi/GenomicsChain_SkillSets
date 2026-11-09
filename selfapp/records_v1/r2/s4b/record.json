@@ -1,0 +1,310 @@
+{
+  "record": "self_application S4b — checker A' reinstalled from the archive of C' (round 2)",
+  "design": {
+    "path": "docs/design/self_application_design_v0_1.md",
+    "version": "0.1.6",
+    "sha256": "d77dbcb680e5d40cd8565f6f0add4038db0b32815b4074179a79bf01ef974617"
+  },
+  "round": 2,
+  "commit_c": "809151618f2b4e06bdd279be2ee6537c8e8e016c",
+  "git_archive_sha256": "bc076bfcf2c40720d6800c7de7d9f8cd4c17aa0293c4348dac391a53f91427ed",
+  "git_archive_bytes": 3471360,
+  "packages": [
+    "genomicschain_core",
+    "genomicschain_tier1",
+    "genomicschain_tier2",
+    "genomicschain_tier3",
+    "genomicschain_prov"
+  ],
+  "packages_note": "DdcCommon::PACKAGES (what the DDC harness loads). genomicschain_regwatch left out: not a checker, not loaded by the harness; operator decision 2026-10-03.",
+  "install_root": "/Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets",
+  "hashing_rule": "/Users/masa/forback/github/GenomicsChain_SkillSets/scripts/selfapp/ddc_common.rb:14 (the S−1 rule); A tree hash = DdcCommon.tree_sha256(DdcCommon.package_files(install_root))",
+  "recorder": {
+    "script": "scripts/selfapp/s4b_reinstall.rb",
+    "script_sha256": "f927e51859d1893ec6297af994f54d2175f06c731c46f47e4b17d24040e70ec6",
+    "ddc_common_sha256": "b2157892390ed26e9b1758f179180e1703cc68adf34258c62824860d00395ed5",
+    "ruby": "3.4.10",
+    "platform": "arm64-darwin23",
+    "kairos_chain": "KairosChain MCP Server v3.92.0"
+  },
+  "head_commit": "5dde9607a1486a456d25a39de5e10785d1e52947",
+  "started_at": "2026-10-13T02:52:50Z",
+  "unpacked_into": "/var/folders/s_/c7j0s02972v8vpzvd2vlwnnm0000gn/T/selfapp_s4b_20261013-21493-um2rti",
+  "before": {
+    "genomicschain_core": {
+      "version": "0.5.2",
+      "file_count": 42,
+      "tree_sha256": "e84bafaf410c40b23a9352bcd28902ca7a841b32a964723912f0fcd60831d8b6"
+    },
+    "genomicschain_tier1": {
+      "version": "0.2.3",
+      "file_count": 16,
+      "tree_sha256": "4feba452f16db58519b9e07edcd6042f5aadda83b26a576919e6b667b408e0d5"
+    },
+    "genomicschain_tier2": {
+      "version": "0.4.2",
+      "file_count": 12,
+      "tree_sha256": "63423855092ec8a975c8b7def7e5e06cda8dc969493d58537e725e3e8a51263c"
+    },
+    "genomicschain_tier3": {
+      "version": "0.5.1",
+      "file_count": 14,
+      "tree_sha256": "774ab8b3cecd2cc95df6ac9c6274507f51cdab4acf366f65d3f4b418e4355edb"
+    },
+    "genomicschain_prov": {
+      "version": "0.1.5",
+      "file_count": 21,
+      "tree_sha256": "35bc4333ecd5b0fc9bccb790e9611d8845431dc2fa70b76a31019e603a2c1c01"
+    }
+  },
+  "installs": [
+    {
+      "package": "genomicschain_core",
+      "exit": 0,
+      "stdout": "Installed SkillSet 'genomicschain_core' v0.6.0 [L1]\nPath: /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets/genomicschain_core\n",
+      "stderr": ""
+    },
+    {
+      "package": "genomicschain_tier1",
+      "exit": 0,
+      "stdout": "Installed SkillSet 'genomicschain_tier1' v0.2.3 [L1]\nPath: /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets/genomicschain_tier1\n",
+      "stderr": ""
+    },
+    {
+      "package": "genomicschain_tier2",
+      "exit": 0,
+      "stdout": "Installed SkillSet 'genomicschain_tier2' v0.4.2 [L1]\nPath: /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets/genomicschain_tier2\n",
+      "stderr": ""
+    },
+    {
+      "package": "genomicschain_tier3",
+      "exit": 0,
+      "stdout": "Installed SkillSet 'genomicschain_tier3' v0.5.1 [L1]\nPath: /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets/genomicschain_tier3\n",
+      "stderr": ""
+    },
+    {
+      "package": "genomicschain_prov",
+      "exit": 0,
+      "stdout": "Installed SkillSet 'genomicschain_prov' v0.3.0 [L1]\nPath: /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets/genomicschain_prov\n",
+      "stderr": ""
+    }
+  ],
+  "after": {
+    "genomicschain_core": {
+      "version": "0.6.0",
+      "file_count": 46,
+      "tree_sha256": "25e5aea0d6afcf98b85d86a73279b195b4156354e903b6714983d6f673a1487a",
+      "archive_tree_sha256": "25e5aea0d6afcf98b85d86a73279b195b4156354e903b6714983d6f673a1487a",
+      "matches_archive": true,
+      "diff_against_archive": {
+        "identical": 46,
+        "differing": [],
+        "only_installed": [],
+        "only_archive": []
+      },
+      "files": {
+        "config/genomicschain_core.anchor.yml.example": "9d886bb183deb5dbc31b0afda8e46debb7a61c2d87809e4724ae38a317268c01",
+        "config/genomicschain_core.off-anchor.yml.example": "f0ff7eaf56a549647c6a5e9036d9f4dc36ea59512fef46b5ce977ef131e404f9",
+        "config/genomicschain_core.yml": "2f0227cd023b31875e455fe5348acfa445d22edb1f3037e5b01b1717bd5b7f84",
+        "lib/genomicschain_core.rb": "8bbb7ca8a0d9b2d1e57b4e090dd9c0b7993d4710b166f3380bd060503047cbea",
+        "lib/genomicschain_core/anchor_profile_registration.rb": "729f16e2716034adb5672a23741481261ffade6baeb71b303e6fbbbd64765be3",
+        "lib/genomicschain_core/attestation/synoptis_attestor.rb": "9c2a0d38c215e9270d0cbf3044d1695424dbe63cbfada5d9be96c3677ae0bade",
+        "lib/genomicschain_core/b1_manifest_hash.rb": "7bab83089385ee78c657588aa364f007ac0c4b80f10d33faff1624795ee6fc2b",
+        "lib/genomicschain_core/comparison_body.rb": "0e672c6f315c45031f5a2bb0f09bd6a57f5e40ebfe99a3c2a157b4fca165dc9e",
+        "lib/genomicschain_core/config.rb": "71a46b872938b0c9459538e1b1ece49dd22b894658d475b7d902b599501d9251",
+        "lib/genomicschain_core/manifest.rb": "b170e488f02d51d8ccdd84decfee1136622931b53d126c890986f29105dce0f6",
+        "lib/genomicschain_core/manifest/signer.rb": "aca83c63b131f4143f32343928227dec593b23957c2f11e39d9c21bcf01789cf",
+        "lib/genomicschain_core/proof_lookup.rb": "27f2f1eb7a54b05fd39c752f6187866d47a5b8e7e9d52b197ee58dd40912ac9b",
+        "lib/genomicschain_core/report_content_hash.rb": "e8916bcd03a681bfad5beee543ff121e2f658fdead198e8552728cfe43a99976",
+        "lib/genomicschain_core/subject_ref.rb": "13d63f6a2ecf5777b645c963979af075535c4aac8273a4cb759023b9a9b8fe65",
+        "lib/genomicschain_core/submit_core.rb": "4bcd25c3097a204581a6b16765700d43b364e259d92b98c8769931efa4e849e1",
+        "lib/genomicschain_core/tier1_submit.rb": "a1f742c20b48e2cb712b3671c60f221a10b6edebee7d9ec46e8278b2c145775b",
+        "lib/genomicschain_core/tier2_submit.rb": "a4932e81592ca24286dc43d38202f52a7b0c38b74531860c304aa494ac5d202b",
+        "lib/genomicschain_core/tier3_submit.rb": "b19781ef5352d73df5cd6948ff6e17ba6942ea4167a648fe7101fa93f0a98680",
+        "lib/genomicschain_core/tip_source.rb": "ed0ed7ec3ffa05952e3b9a8bbbe56ff56ee6fdbeddf3092ffb4d4a0cb3c90421",
+        "lib/genomicschain_core/verdict_spec/tier1.rb": "0fa49ec5b6db7e4b9fcc73ea1d4aa3e49fa3ac2d99b521e7b036001452c9b3f8",
+        "lib/genomicschain_core/verdict_spec/tier2.rb": "32dda43146c551db3c0f06007a5f13efd343c389a75a30117f41521b8b344601",
+        "lib/genomicschain_core/verdict_spec/tier3.rb": "90f4bdb4436120d0fab3d4c7d56a0184677aa3dc1e0e5d80e499003dca1a17bd",
+        "lib/genomicschain_core/verdict_spec/tier4.rb": "204f1ea985c45075e25bd32c52f195e54ec62eff252e8b97f20ed56e3ec78500",
+        "plugin/SKILL.md": "b0dcdd038b7b27ba339b158eec4a015a126b4e37ef44e5876602375362572eac",
+        "schemas/bco_extension_genomicschain_v0_1.json": "3756292a71b2e4d9279755f25bad70b7aa7a49b6b5553c6c325506791bac4939",
+        "schemas/report_schema_v0_2_6.submit_gate.json": "dd111feec120c1a4892136568331e2363deeef4be43dc5de435359e69f1b1e53",
+        "schemas/tier1_report.schema.json": "bf87727e427cf95c98efb3fa407b97f26d2df0072a66177ef9710a44286b4367",
+        "schemas/tier2_adjudication.schema.json": "39960b9848a299ca61aca276d4b8f933a89e8ea39ba8d887e82efcca86fdb581",
+        "schemas/tier3_verdict.schema.json": "46d6eae67f580fed69b287e8413279f891716d630f7cd5fff7a67f9151a2ad2d",
+        "schemas/tier4_distillation.schema.json": "8982c5f1861b7fee8f1e792583088ea1a880302bd037325d0f5cd58cda19cb7b",
+        "skillset.json": "4e811530603db833c085566bd8570e05cb9ae34768c792163438098f36ed1f53",
+        "test/b1_manifest_hash_test.rb": "a9eee4ce115db378fcf18db5c1a3f2741ad6ff175b9d146f369a8dbceb16955e",
+        "test/canonical_json_test.rb": "d337fbb0cee1e2b7d58ad7ee7fc56ac7128a9857acf8165e7e45a29fecc7712c",
+        "test/comparison_body_test.rb": "a2054e2cd94a8951043efa3f446217a732efb7073b8ff047ce1fae7132296599",
+        "test/proofs_sandbox.rb": "52ce35dfcdea70a07795e5aeab8e8157d1aca902bab8c9df8b50f6e5c40dbae6",
+        "test/submit_client_test.rb": "811cfc2ec274aa1eb28ef3ce94ef27df7ad0eca42c4525c31deae5131bf8d9c6",
+        "test/synoptis_attestor_signing_test.rb": "a95b62880975c7d65482dfd37c0e29afd38c291c6402950737fb3e5952515e62",
+        "test/tier1_submit_test.rb": "d37475d9cb4951a97bd810dc9760539a8fcfab8506cfb2ceefa782642470f947",
+        "test/tier2_submit_test.rb": "e6e12e0e6e3ddf98f791139111207ed24a19f9e77c6fee0205534247b7d371f9",
+        "test/tier3_submit_test.rb": "0270cd16c73ffed5f5fd4e93a6c1cf7e1d7e0f2f8de5687591034ec708dc5e09",
+        "test/tier4_spec_test.rb": "1dbf504f46d79dd270d18cc3cf4d204f0084c4cb0acd057fd3d90d9ba902c257",
+        "test/tip_source_test.rb": "a494888a23b31691fcbc6e1a7a7403eb2f3c5e1a5a59a57149cbc61c09f5fa26",
+        "test/topology_test.rb": "1356732a03507e02a2a807d5ccc216c47ee9a683d830ad083337d3ea5ca6975e",
+        "tools/gc_tier1_submit.rb": "aaf5fdc6b6159b400a8d611080311e7c6470b972b21f66df1a585a4ef27cb93b",
+        "tools/gc_tier2_submit.rb": "05f737cf2b6c895a8b72423704377900fecb50494f4eb4f5afa53860c1509f3c",
+        "tools/gc_tier3_submit.rb": "f14214dc8f1c4a89066c720552b0f78d6435b09c567950411df53c815907f2f9"
+      }
+    },
+    "genomicschain_tier1": {
+      "version": "0.2.3",
+      "file_count": 16,
+      "tree_sha256": "4feba452f16db58519b9e07edcd6042f5aadda83b26a576919e6b667b408e0d5",
+      "archive_tree_sha256": "4feba452f16db58519b9e07edcd6042f5aadda83b26a576919e6b667b408e0d5",
+      "matches_archive": true,
+      "diff_against_archive": {
+        "identical": 16,
+        "differing": [],
+        "only_installed": [],
+        "only_archive": []
+      },
+      "files": {
+        "assets/report_schema_v0_2_6.json": "045fd13536e2cede99d9606da8f9ae8e57a0531d1235bf9e308fdef380bdd83e",
+        "doc/gc_tier1_assess_spec_v0_1.md": "d5698cd3c2aff4c38fe092137539f5ac71d7e32b48c0fd6075f902354be4dae6",
+        "doc/gc_tier1_assess_spec_v0_2.md": "4f11bc17022a65ff65af07e7a937a2c2a1a2e16e24129f94d340d7622d6ff39a",
+        "knowledge/repro_tier1_guide.md": "4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1",
+        "lib/genomicschain_tier1.rb": "28d2352024ec158c38b02617cb17525bab83590fdb80d02f82b89ac399fcf389",
+        "lib/genomicschain_tier1/assess/assessor.rb": "d39db6748ccecc6be8778ca558ebec1d2ecb948ff83b020031556361aa217e24",
+        "lib/genomicschain_tier1/assess/derivation.rb": "6e1eeb20281d41355b11bc715e1e02132e1bc9de610ff8314842499b392a0c42",
+        "lib/genomicschain_tier1/assess/pre_commit.rb": "95e1465f1d2a8f291217a98eab9f0db48f022434a43e192ba057c2e85d060ec8",
+        "lib/genomicschain_tier1/assess/prompts.rb": "4f947b86164d613cb02e591e89842b6f963644e749e74cd2468decce69ad6094",
+        "lib/genomicschain_tier1/assess/validator.rb": "191f012836cbb5dca5254adf17f6283b6deba4dba6e9808803f662ff0a6d126f",
+        "lib/genomicschain_tier1/core_contract_guard.rb": "6340c0f7d3923685ebc3033aac8ff3f3e9c542329e3d82ae674501d24a75cf28",
+        "plugin/SKILL.md": "60134c1616de5f2f32f9599ad5ba2f7b634067b057e071252a3a4615857ae51d",
+        "skillset.json": "f079f34c15cdeb7a4c29b52be63f2a39ad45f7785d271799b4b8c9ff8ef0fdaf",
+        "test/assess_test.rb": "338e0a953664e5a86b8f78e4a977a40450a422e1292572ce3a0c9dde24e65d3c",
+        "test/live_assess_probe.rb": "04cc4e31e82f98894f1abcb1fbebeb4400ccaabe5dedca939fdb48093b235148",
+        "tools/gc_tier1_assess.rb": "3117cb9e76f77aae7d1d297238cd75289378fb729f95f1ea9da9f3fb158ad54a"
+      }
+    },
+    "genomicschain_tier2": {
+      "version": "0.4.2",
+      "file_count": 12,
+      "tree_sha256": "63423855092ec8a975c8b7def7e5e06cda8dc969493d58537e725e3e8a51263c",
+      "archive_tree_sha256": "63423855092ec8a975c8b7def7e5e06cda8dc969493d58537e725e3e8a51263c",
+      "matches_archive": true,
+      "diff_against_archive": {
+        "identical": 12,
+        "differing": [],
+        "only_installed": [],
+        "only_archive": []
+      },
+      "files": {
+        "lib/genomicschain_tier2.rb": "27dcc3d9e9bf77cce9df347c263ae9ab561bafa00cb978c395283772a6ba6a21",
+        "lib/genomicschain_tier2/adjudicator.rb": "70043663dfbcbf6d93c78fcc8d4878262fb8b05dc1974dfd94232cf233900d42",
+        "lib/genomicschain_tier2/parsers.rb": "0335d6ad2e727f5b1dcb13f0f7460e053aa5495e2eb107ff4f3441968d5d2bcd",
+        "lib/genomicschain_tier2/pin_strength.rb": "1f8ebdcdc0b79353aa4974834a2f73e32bc71b72a44bed47857b0472a75f94a3",
+        "lib/genomicschain_tier2/scanner.rb": "90b88826dcbab5894dd42eff963fbd6c5a6bc4e965b6d144d8b228661034a58d",
+        "plugin/SKILL.md": "6931a64ec3de99d1e28954057ec89ae26a324eef7e2a4c5b934295fee628cd18",
+        "skillset.json": "7f4353148ab333242d2a554b2465e3e2f699f01b579c9db23016ce3b898178e8",
+        "test/adjudicator_test.rb": "5de53c9f63e0b3f22d203a65e5c4092165be7b5136be1164fab21f76b71a74f0",
+        "test/scanner_test.rb": "a48f9c03505639a05b2fef94426196f14dcdec89f2d121f7da591f0433b21689",
+        "test/tools_test.rb": "476be52ff82b268097bc0d67d091f232e1daf55ee2f24d297a3b9351c3dd2880",
+        "tools/gc_tier2_adjudicate.rb": "d6b3857fafa3875e97a3993c2c6a33bd353a4988c45977f64c9497a92e758625",
+        "tools/gc_tier2_scan.rb": "73774e4086d512b3fb06c36fe27ecc0f4ed1aed1f66861c21f603f0bddfc77da"
+      }
+    },
+    "genomicschain_tier3": {
+      "version": "0.5.1",
+      "file_count": 14,
+      "tree_sha256": "774ab8b3cecd2cc95df6ac9c6274507f51cdab4acf366f65d3f4b418e4355edb",
+      "archive_tree_sha256": "774ab8b3cecd2cc95df6ac9c6274507f51cdab4acf366f65d3f4b418e4355edb",
+      "matches_archive": true,
+      "diff_against_archive": {
+        "identical": 14,
+        "differing": [],
+        "only_installed": [],
+        "only_archive": []
+      },
+      "files": {
+        "lib/genomicschain_tier3.rb": "7a278b44293c2ba3d712896ef6a75390181e3518c4124bf247faebccd9565db4",
+        "lib/genomicschain_tier3/execution/backend.rb": "d6333a7adfa3fd63cfabadd452921231619839ebd442e7dbbf483ca28d884b2c",
+        "lib/genomicschain_tier3/execution/comparator.rb": "014e5f27f4108a3a8b1e073fdfccc7cd94164095c2de8b6850d961d681f0c524",
+        "lib/genomicschain_tier3/execution/local_backend.rb": "12486941e19d555fa10a1148431bd4f443f558473bf3deb65ee98913aa5602d1",
+        "lib/genomicschain_tier3/execution/thoa_backend.rb": "82efdaf24608bddb46f09b24528282e0f451d6ff2b23b49c3004f8e3bf17cd38",
+        "lib/genomicschain_tier3/tier3_executor.rb": "c26c69cc40b9fca917f7d7cb197bad43f72a4abc687a6fa143ce699cb216829d",
+        "plugin/SKILL.md": "003332a529141e15f603207e189566fd0f5eb4daae1afcc12a01702306cd1033",
+        "skillset.json": "09e775d96f822844e82d93226faf3f7ea5a05c9186e2dda620dfc86eb2c0aa41",
+        "test/estimate_test.rb": "36ff3e840538dd47477315dc328b45702379ccf6825ae7fbdc8beb2b25b1a8d7",
+        "test/thoa_backend_test.rb": "5e1dbdfd6cc9b3ac25ae26c4399bfaedda7de2b127fb03bcfe0b3b438c73abc6",
+        "test/tier3_executor_test.rb": "8c76d034cfd87e7d351f7eee72d46149bb1dc7fd4572af1135012f85945cbc25",
+        "test/tools_test.rb": "51209f8a687c51327bb15e476e3e71d2e6c4d1bd13656bcb0681a5e8ca3b7e53",
+        "tools/gc_tier3_estimate.rb": "ccd0d655b519bd7561a623b74e860ab12450f1b037aa694c17ab228a19f69d3e",
+        "tools/gc_tier3_execute.rb": "2be0e40d0802cfd2ae7365cbd59d87a8fb5b3b6d6f7a110bf83c5e3157461539"
+      }
+    },
+    "genomicschain_prov": {
+      "version": "0.3.0",
+      "file_count": 44,
+      "tree_sha256": "618a29075be6994938b56c3c980851f737d7e5e132d7d2a9b6bb8d2d5722929d",
+      "archive_tree_sha256": "618a29075be6994938b56c3c980851f737d7e5e132d7d2a9b6bb8d2d5722929d",
+      "matches_archive": true,
+      "diff_against_archive": {
+        "identical": 44,
+        "differing": [],
+        "only_installed": [],
+        "only_archive": []
+      },
+      "files": {
+        "bin/gc_prov_check.rb": "b33fcc053582df4e0fd1e0702e7a4bf714902d45740a8e25d54c8550b8032d9f",
+        "bin/gc_prov_verify.rb": "82e18e34dfba6ddb16d892ff213dbb8b901a35bcef1b7f62c69a3cddb49c30c2",
+        "bin/gc_prov_write.rb": "6b79bb4787a74538c58ca8fa05a7c0335bd0b3328b92979d80fc64a878ede5ff",
+        "lib/genomicschain_prov.rb": "0fd76d0cb3e2882b502f13d6f62560c3d6e3d103ec68f60b550ad7ff88aeaf1c",
+        "lib/genomicschain_prov/adapters/bco.rb": "eb1e94d79f5905330260f4459d1efb259e8badb198a88bc2c4b978ea95f7f623",
+        "lib/genomicschain_prov/identity.rb": "ba1b01ff802221bd11d4b83939a68b7f9fe93e9f61521a2a155d82843d9e4705",
+        "lib/genomicschain_prov/normalized.rb": "6c8a85fa108b2513149da3bb12924761729d7065ff80fc2dbf2525f8dc0390b8",
+        "lib/genomicschain_prov/place_extension.rb": "c4c88bce0828ef786c9016647261622281d10991de21001d789ccb9cd7bbefc5",
+        "lib/genomicschain_prov/predicate.rb": "8cd0383d999dd34e5d22b428c7e73e11e204976bb1de3b4c97dae4c57984e2a6",
+        "lib/genomicschain_prov/prov_submit.rb": "8c8b44c88bc2901637f0a6a1bac5fdb7780ab0976e3b78391f9a3b3a3f5b0abf",
+        "lib/genomicschain_prov/verdict_spec/prov.rb": "40db3643e651a17bec0ea083b99321eb669a2481536f3a9c5e314c46f882cce2",
+        "lib/genomicschain_prov/verifier.rb": "67d4744aa730972959b884be21429b6913e6628994225ed5b6c474f66c4981c2",
+        "lib/genomicschain_prov/writer.rb": "feaa918938c50962e2a94bb7d8326a16a293dfa7bda628a2ced7629ad4db3659",
+        "lib/genomicschain_prov/writer/environment.rb": "f12cc53421adf439c1e25c09cf414e400789db432e32ac203b5084e0f58ed34f",
+        "lib/genomicschain_prov/writer/nextflow_run.rb": "12afe235a3ce68ad2d97f29a8142b3c6492fc8cb9626490fe1892335e67bfa02",
+        "lib/genomicschain_prov/zk_verifier.rb": "660a404dfe7eb126c7ae99eb406e1ccd24ce3da569fbb2956dce647ff60a0597",
+        "plugin/SKILL.md": "6855856fc9c56a93a221549196c6088bd0831f7798bed9d2e705f68785af9ede",
+        "schemas/prov_attestation.schema.json": "da70c794a60a19deddc1b44b5da06c078200b2331189ec6865ac24349f407368",
+        "skillset.json": "14ddd69b66915ffdf8480e1632d976fc08f3f6add4b476aae26b035a9a5759e1",
+        "test/adapter_bco_test.rb": "2bd1c14e38d04b1ac8cb02e3512410a3a86a1f54bf3568bbcb136a2fe71fd45b",
+        "test/fixtures/nfcore_demo_1_2_0/README.md": "5ddc7da3beabaf7f8e88dbfe8c403a189513ed1960a404d3c1b844b4e1864cd4",
+        "test/fixtures/nfcore_demo_1_2_0/bco.json": "16865d01c3293cd84876d4f372ff8900339f7af6a80fd820cd727cfd985132e1",
+        "test/fixtures/nfcore_demo_1_2_0/command_run_fastqc.sh": "d0f74486a2c6c938d4a8bd00b174b7150eab3768fe59524f5980b183d412abd3",
+        "test/fixtures/nfcore_demo_1_2_0/container_digests.txt": "8420951bdf3adf825149908f348031516f1e14043e83b5a18e6a20f7d1dfbff0",
+        "test/fixtures/nfcore_demo_1_2_0/execution_trace.txt": "625329d529d4e0d848fd6f710960638922ab004fce633a3615c557445d5d53cc",
+        "test/fixtures/nfcore_demo_1_2_0/nf_core_demo_software_mqc_versions.yml": "1e7e7d9a85eb4b5b172faeb2662b6daade76a7f934dde7a173f3bc6823faa262",
+        "test/fixtures/nfcore_demo_1_2_0/prov.config": "74494ae7f9e5547a4e56c50b463870e1c17731f765ffdba8bb2a67fbe12caf9d",
+        "test/fixtures/nfcore_demo_1_2_0/ro-crate-metadata.json": "a56f9ca50bb53f0b6b20e7d45364a76656b6f3930068b2b45c12f7a6fcb00bb1",
+        "test/fixtures/zk_sizefactor_s1/README.md": "c1c3986251231bb8e87b4a92083a1a7eda14efb0835d40de803dcf481755fce7",
+        "test/fixtures/zk_sizefactor_s1/S1_odd.kmat": "5cb5cfc3a976faa8b8db6a8799ebc3372097833845e38d99e9247c14a86aede3",
+        "test/fixtures/zk_sizefactor_s1/S1_odd__valid_exact.sfq3": "7d8c053239d53b373ae09674c2bd3f1456038c414e54534762ba7592ec9b4515",
+        "test/fixtures/zk_sizefactor_s1/image_id.txt": "d36ea5f76e3417ba6b2a529d8d605c10b9e1f7d96a9ab870df92da3e6d0a1adc",
+        "test/fixtures/zk_sizefactor_s1/receipt.succinct.bin": "d023740714705652b036f85a94f0a0470153882cf260f494867c513d2dc79988",
+        "test/predicate_test.rb": "651e00a5d9ee0174f977bcee4f006431317c39ddc89f7263e68e715726a2462e",
+        "test/prov_check_test.rb": "9800980041ed4f0ac204f2ffddf95a44da8fc992f7f9d63b2b2af14df0d36b77",
+        "test/prov_submit_test.rb": "d8337356763de6b3c309329052757f03ee70180be49c952a485e6f341bb65db7",
+        "test/prov_verify_test.rb": "6726c1cbdb2762d0e15ad533d5efb952505b35f5b9e2baaa1939b176d3af4da7",
+        "test/prov_write_test.rb": "39f06eced1cfe9345ea143d3f15c132d9b8aae9f31c10fcafc8b7503cb9c70c7",
+        "tools/gc_prov_submit.rb": "1557203c907cce1a7b8638b29036e8c4db19fcc7571dfc41f5cf83a211557a05",
+        "zk_verifier/.gitignore": "b53ee26e6ff1da219b0563333a76d2c9ec19eec713d6ee54e11a1edacb0e9f3d",
+        "zk_verifier/Cargo.lock": "957da94ef011d12a54a88dba2a44a1dfca3e2a2e4521945fab89ad9f918929aa",
+        "zk_verifier/Cargo.toml": "44e47a2ce457de5aeb3dba3bad371cb4b8d4e918242b1b2e56d94997800fbef0",
+        "zk_verifier/src/main.rs": "427ed0969b85ed6a9dbdeac7fd0b803f88adcb592a3de099e2e38d400fb79ac3",
+        "zk_verifier/tests/real_receipt.rs": "3e503e0b407ae71d02488ab487a1a6e986280ecd266cdf9321a38afe30cac756"
+      }
+    }
+  },
+  "a": {
+    "tree_sha256": "135d2301cb0b8715d73fa67e7d2aeb5eab536668550e58dde89b40bf7803d381",
+    "file_count": 132,
+    "archive_tree_sha256": "135d2301cb0b8715d73fa67e7d2aeb5eab536668550e58dde89b40bf7803d381",
+    "archive_file_count": 132,
+    "matches_archive": true
+  },
+  "finished_at": "2026-10-13T02:52:50Z",
+  "mcp_server_note": "A running genomics-chain MCP server still holds the code it loaded at start. Restart it before any S4c launch."
+}

@@ -1,0 +1,70 @@
+{
+  "subject_ref": "skill://selfapp/tier4/stage0/rnaseq_two_group_de",
+  "stage": "stage0",
+  "package_digest": "377a0a7d84b3633e1abedb1ca263c041603bd8d2e43cfd3c0351a78de1e898ec",
+  "package_files": [
+    {
+      "relative_path": "SKILL.md",
+      "sha256": "1ffd22ed2bda8505ba113dbcf3d83adb5612a33dffeee1968e613c59ee555b9c"
+    },
+    {
+      "relative_path": "Snakefile",
+      "sha256": "52081281c17237e6e3779892815ed6fcbc606aee4968f80ac3ae666266d12736"
+    },
+    {
+      "relative_path": "params.example.yaml",
+      "sha256": "00909107f2464d69a2de5e47f30c47cda4615086079f945ddaff95582ec8f054"
+    },
+    {
+      "relative_path": "params.schema.json",
+      "sha256": "a4981a8c6df5ae16c2e017749b6c89bb7ecda30452b248cc61e4e300aa304106"
+    },
+    {
+      "relative_path": "provenance.json",
+      "sha256": "83d2e014f550de7249a02c2d6e367394facaccf61c1c8467c8ca1a23bf30ad1c"
+    },
+    {
+      "relative_path": "scripts/deseq2.R",
+      "sha256": "aa01c5980dc9bff4f81ad1ca748388a902c9aa933ff8378f802c80e20bf2d9f9"
+    },
+    {
+      "relative_path": "scripts/tximport.R",
+      "sha256": "5602383799a24d84175ca3674741288f23e6e60d92ddb568458963e389cab6ef"
+    }
+  ],
+  "package_digest_recorded_at": "2026-10-03T10:39:03.885Z",
+  "distiller": {
+    "model": "claude-opus-5-5",
+    "context": "Claude Code subagent (general-purpose), separate from the reference and judge context, 2026-10-03"
+  },
+  "acceptance": {
+    "version": "tier4-acceptance-v1",
+    "sha256": "b119162aaaa15ab32f3ee9e0acca53aed50b7fa3243d949a5b8bce00633a01c2"
+  },
+  "source": {
+    "jobspec_digest": "32eb8da644fdd8ee2df0d5986e1a6d8398a0b1d83416370d25559d376a8b5da1",
+    "result_hash": "227b0657c824fc7750681c17c31ca568b895ecdce90cdbe0f9ce89a74280ad9a",
+    "tier3_record_ref": null
+  },
+  "reversion": {
+    "jobspec_digest": "a2f582d47f350a329b349a3b891c147ea7de6c3b51ef8c3b8f20413fd59309db",
+    "result_hash": "5fafcb27e33f1906120977168d586b920d0c6fc9c063ee507b7fae4d32b43b91",
+    "execution_verdict": "completed",
+    "comparison_verdict": "match_exact",
+    "tier3_record_ref": null,
+    "expected_output_sha256": "22fe3ff699a91e4ded9a3f58fc0996b95c9bff817c294e0421f2fda68e02508a",
+    "expected_output_source": "paper_declared"
+  },
+  "other_data": {
+    "jobspec_digest": "f35b9c2aac017639218d7b229192290bf347f6abe73efb7b31ee0988cda44870",
+    "result_hash": "e011d404e580e94e493faa75c6afbec6f5ee637e91e3d62a0d6ad768cc15aeda",
+    "execution_verdict": "completed",
+    "comparison_verdict": "match_exact",
+    "tier3_record_ref": null,
+    "performed": true,
+    "seed": 589926546,
+    "seed_drawn_at": "2026-10-03T10:39:08.062Z",
+    "reference_sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12",
+    "reference_fixed_at": "2026-10-03T10:45:30.076Z"
+  }
+}

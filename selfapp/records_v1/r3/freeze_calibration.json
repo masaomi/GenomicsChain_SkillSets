@@ -1,0 +1,766 @@
+{
+  "calibration": true,
+  "note": "not a count; reports written before the freeze",
+  "files": 108,
+  "gaps": 642,
+  "files_with_capture": 0,
+  "errors": 0,
+  "per_file": [
+    {
+      "file": "log/selfapp/s4c/launches/015_V0_t1_live1/result.txt",
+      "n_gaps": 11,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 3
+    },
+    {
+      "file": "log/selfapp/s4c/launches/016_V1_t1_live1/result.txt",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/selfapp/s4c/launches/017_V0_t1_live2/result.txt",
+      "n_gaps": 10,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 3
+    },
+    {
+      "file": "log/selfapp/s4c/launches/018_V1_t1_live2/result.txt",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/selfapp/s4c/launches/019_V0_t1_live3/result.txt",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 4
+    },
+    {
+      "file": "log/selfapp/s4c/launches/020_V1_t1_live3/result.txt",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 4
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-high/rep1/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-high/rep2/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-high/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-low/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-low/rep2/report.json",
+      "n_gaps": 3,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-low/rep3/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-medium/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-medium/rep2/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-medium/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-xhigh/rep1/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-xhigh/rep2/report.json",
+      "n_gaps": 3,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/astra-xhigh/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/composer25/rep1/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/composer25/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/composer25/rep3/report.json",
+      "n_gaps": 3,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-high/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-high/rep2/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-high/rep3/report.json",
+      "n_gaps": 9,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-low/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-low/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-low/rep3/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-medium/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-medium/rep2/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-medium/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-xhigh/rep1/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-xhigh/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/fable51-xhigh/rep3/report.json",
+      "n_gaps": 10,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-high/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-high/rep2/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-high/rep3/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-low/rep1/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-low/rep2/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-low/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-medium/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-medium/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-medium/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-xhigh/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-xhigh/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/opus55-xhigh/rep3/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-high/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-high/rep2/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-high/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-low/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-low/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-low/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-medium/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-medium/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-medium/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-xhigh/rep1/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-xhigh/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V0/sonnet55-xhigh/rep3/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-high/rep1/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-high/rep2/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-high/rep3/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-low/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-low/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-low/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-medium/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-medium/rep2/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-medium/rep3/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-xhigh/rep1/report.json",
+      "n_gaps": 3,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-xhigh/rep2/report.json",
+      "n_gaps": 2,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/astra-xhigh/rep3/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/composer25/rep1/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/composer25/rep2/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/composer25/rep3/report.json",
+      "n_gaps": 3,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-high/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-high/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-high/rep3/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-low/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-low/rep2/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-low/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-medium/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-medium/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-medium/rep3/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-xhigh/rep1/report.json",
+      "n_gaps": 12,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-xhigh/rep2/report.json",
+      "n_gaps": 11,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/fable51-xhigh/rep3/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-high/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 3
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-high/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-high/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-low/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-low/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-low/rep3/report.json",
+      "n_gaps": 4,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-medium/rep1/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-medium/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-medium/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 3
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-xhigh/rep1/report.json",
+      "n_gaps": 8,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-xhigh/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/opus55-xhigh/rep3/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-high/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-high/rep2/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-high/rep3/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-low/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-low/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-low/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-medium/rep1/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-medium/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 0
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-medium/rep3/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-xhigh/rep1/report.json",
+      "n_gaps": 7,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-xhigh/rep2/report.json",
+      "n_gaps": 5,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 1
+    },
+    {
+      "file": "log/tier1_reader_study_20261018/reads/V1/sonnet55-xhigh/rep3/report.json",
+      "n_gaps": 6,
+      "n_captures": 0,
+      "captures": [],
+      "n_reference_gaps_not_captured": 2
+    }
+  ]
+}

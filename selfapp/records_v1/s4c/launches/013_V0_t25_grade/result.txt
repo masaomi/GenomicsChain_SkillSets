@@ -1,0 +1,364 @@
+{
+  "predicate_version": "prov-predicate-0.3.7",
+  "pin_strength_version": "pin-strength-0.1.0",
+  "outputs_digest_rule": "gc-outputs-rows-0.1",
+  "grade_overall": "versioned",
+  "grades": {
+    "software": "versioned",
+    "container": "versioned",
+    "environment": "versioned",
+    "inputs": "immutable",
+    "workflow": "immutable",
+    "runtime": "versioned"
+  },
+  "coverage": "6/6",
+  "stages": [
+    {
+      "id": 1,
+      "software": "versioned",
+      "container": "versioned",
+      "grade": "versioned",
+      "items": 2,
+      "own_items": 2,
+      "source": "own"
+    },
+    {
+      "id": 2,
+      "software": "versioned",
+      "container": "versioned",
+      "grade": "versioned",
+      "items": 2,
+      "own_items": 2,
+      "source": "own"
+    },
+    {
+      "id": 3,
+      "software": "versioned",
+      "container": "versioned",
+      "grade": "versioned",
+      "items": 2,
+      "own_items": 2,
+      "source": "own"
+    },
+    {
+      "id": 4,
+      "software": "versioned",
+      "container": "versioned",
+      "grade": "versioned",
+      "items": 5,
+      "own_items": 5,
+      "source": "own"
+    },
+    {
+      "id": 5,
+      "software": "versioned",
+      "container": "versioned",
+      "grade": "versioned",
+      "items": 5,
+      "own_items": 5,
+      "source": "own"
+    },
+    {
+      "id": 6,
+      "software": "versioned",
+      "container": "versioned",
+      "grade": "versioned",
+      "items": 2,
+      "own_items": 2,
+      "source": "own"
+    }
+  ],
+  "reference": {
+    "grade": "immutable",
+    "detection": "heuristic",
+    "count": 1
+  },
+  "workflow_ref": {
+    "kind": null,
+    "tag_like": null,
+    "detection": "heuristic"
+  },
+  "seed": {
+    "recorded": true,
+    "detection": "heuristic"
+  },
+  "counts": {
+    "stages_total": 6,
+    "stages_with_environment": 6,
+    "stages_with_own_environment": 6,
+    "software_total": 10,
+    "software_immutable": 2,
+    "software_versioned": 8,
+    "software_ranged": 0,
+    "software_floating": 0,
+    "software_local_path": 0,
+    "software_absent": 0,
+    "containers_total": 8,
+    "containers_immutable": 0,
+    "containers_versioned": 8,
+    "containers_ranged": 0,
+    "containers_floating": 0,
+    "containers_local_path": 0,
+    "containers_absent": 0,
+    "scripts_total": 1,
+    "scripts_with_checksum": 1,
+    "inputs_total": 10,
+    "inputs_with_checksum": 10,
+    "inputs_internal": 0,
+    "outputs_total": 1,
+    "outputs_with_checksum": 1,
+    "outputs_digest": "547aabe6769e8e0980d609ad6287617882c58bd7331fa2f50a1e3b798b80c1d2",
+    "params_total": 8,
+    "params_count": 8
+  },
+  "items": [
+    {
+      "category": "software",
+      "name": "fastp",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "fastp 1.3.7 — a release name; stable by convention only",
+      "stage": 1
+    },
+    {
+      "category": "software",
+      "name": "salmon",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "salmon 2.8.0 — a release name; stable by convention only",
+      "stage": 2
+    },
+    {
+      "category": "software",
+      "name": "salmon",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "salmon 2.8.0 — a release name; stable by convention only",
+      "stage": 3
+    },
+    {
+      "category": "software",
+      "name": "R",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "R 4.5.3 — a release name; stable by convention only",
+      "stage": 4
+    },
+    {
+      "category": "software",
+      "name": "tximport",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tximport 1.38.2 — a release name; stable by convention only",
+      "stage": 4
+    },
+    {
+      "category": "software",
+      "name": "tximport.R",
+      "locator": "scripts/tximport.R",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": 4
+    },
+    {
+      "category": "software",
+      "name": "R",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "R 4.5.3 — a release name; stable by convention only",
+      "stage": 5
+    },
+    {
+      "category": "software",
+      "name": "DESeq2",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "DESeq2 1.50.2 — a release name; stable by convention only",
+      "stage": 5
+    },
+    {
+      "category": "software",
+      "name": "deseq2.R",
+      "locator": "scripts/deseq2.R",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": 5
+    },
+    {
+      "category": "software",
+      "name": "multiqc",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "multiqc 1.35 — a release name; stable by convention only",
+      "stage": 6
+    },
+    {
+      "category": "container",
+      "name": "fastp",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 1
+    },
+    {
+      "category": "container",
+      "name": "salmon",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 2
+    },
+    {
+      "category": "container",
+      "name": "salmon",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 3
+    },
+    {
+      "category": "container",
+      "name": "R",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 4
+    },
+    {
+      "category": "container",
+      "name": "tximport",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 4
+    },
+    {
+      "category": "container",
+      "name": "R",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 5
+    },
+    {
+      "category": "container",
+      "name": "DESeq2",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 5
+    },
+    {
+      "category": "container",
+      "name": "multiqc",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "tag :1.0 — stable by convention only; a tag can be repointed at new bytes",
+      "stage": 6
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SYNTH-S01.fastq.gz",
+      "locator": "data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SYNTH-S02.fastq.gz",
+      "locator": "data/synthetic_reads/synthetic_SYNTH-S02.fastq.gz",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SYNTH-S03.fastq.gz",
+      "locator": "data/synthetic_reads/synthetic_SYNTH-S03.fastq.gz",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SYNTH-S04.fastq.gz",
+      "locator": "data/synthetic_reads/synthetic_SYNTH-S04.fastq.gz",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SYNTH-S05.fastq.gz",
+      "locator": "data/synthetic_reads/synthetic_SYNTH-S05.fastq.gz",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SYNTH-S06.fastq.gz",
+      "locator": "data/synthetic_reads/synthetic_SYNTH-S06.fastq.gz",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SynthRef_r3.transcripts.fa",
+      "locator": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "synthetic_SynthRef_r3.tx2gene.tsv",
+      "locator": "data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "config.yaml",
+      "locator": "config/config.yaml",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "inputs",
+      "name": "samples.tsv",
+      "locator": "config/samples.tsv",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "workflow",
+      "name": "synthetic_rnaseq_v1",
+      "locator": "Snakefile",
+      "grade": "immutable",
+      "reason": "script carries a checksum",
+      "stage": null
+    },
+    {
+      "category": "runtime",
+      "name": "snakemake",
+      "locator": "synthetic-rnaseq:1.0",
+      "grade": "versioned",
+      "reason": "snakemake 9.27.0 — a release name; stable by convention only",
+      "stage": null
+    },
+    {
+      "category": "reference",
+      "name": "synthetic_SynthRef_r3.transcripts.fa",
+      "locator": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa",
+      "grade": "immutable",
+      "reason": "carries a checksum",
+      "stage": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "record": "self_application S4c — DDC inputs frozen",
+  "bundle": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/ddc_inputs_v1",
+  "written_at": "2026-10-03T06:43:57Z",
+  "inputs_manifest_sha256": "1bbd266757adcced6a66ab7ea270df2a7ce893fa5d75eb948983a9a7dbe93d7a",
+  "file_count": 1598,
+  "tree_sha256_without_manifest": "eb3e8b58071e6063ec38fd6425dd5c0374cfe0e8c03b76486bc50ed951a0fb8b",
+  "tier1": {
+    "V0": {
+      "counted_seq": [
+        15,
+        17,
+        19
+      ],
+      "replayed_seq": 15
+    },
+    "V1": {
+      "counted_seq": [
+        16,
+        18,
+        20
+      ],
+      "replayed_seq": 16
+    }
+  },
+  "commit_c": "549accc9b5b6016ccb906b613ea2ea8da73ad4a6",
+  "script_sha256": "4b920fe61fb2917a61a16ff34c8471c50479574f437d8202692d0aa1f6a3af40"
+}

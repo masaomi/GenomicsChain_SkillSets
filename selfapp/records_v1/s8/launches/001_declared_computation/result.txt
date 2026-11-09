@@ -1,0 +1,171 @@
+{
+  "status": "executed",
+  "execution_verdict": "completed",
+  "comparison_verdict": "match_exact",
+  "run_count": 1,
+  "trust_tier": "self_reported",
+  "verdict_result": {
+    "subject_ref": "selfapp://tier4/stage1/declared_computation",
+    "jobspec_digest": "5b6d000918f599602392ecd36546432336d72525ac49e4145f9fb77a83a1ac3a",
+    "execution_verdict": "completed",
+    "comparison_verdict": "match_exact",
+    "environment_provenance": "authored_by_operator",
+    "inputs_provenance": "operator_supplied",
+    "run_count": 1,
+    "self_consistency": null,
+    "trust_tier": "self_reported",
+    "result_hash": "dd97e807f8a7348139f077fd30a652ae3bcf420cb41cc1c3be527f9874af0b91",
+    "backend_result_hash": null,
+    "container_digest": null,
+    "expected_output_sha256": "cb670b07de56c9da7ea4818257cd87a7ae8b5e365eadb93f76b10e31a6cb6105",
+    "expected_output_source": "paper_declared",
+    "expected_output_validated_by": null,
+    "expected_output_source_citation": "GenomicsChain tiers preprint, working draft v0.2 (2026-10-03), section 8.4, Table 8.4",
+    "expected_output_target": "file:results/verdict_table.tsv",
+    "comparator_id": "exact_sha256",
+    "comparator_version": "0.2.0",
+    "backend_id": "local",
+    "output_files": [
+      {
+        "sha256": "2634f7b586027657dd68b93ff70cfee9dafcf33bb3d96c2acb653fb1a1799f0a",
+        "relative_path": "harness_out/bodies/tier1_report__V0.json",
+        "size_bytes": 11286
+      },
+      {
+        "sha256": "5beebf79ba17cf96aca3e6d1ac2b79b49b942bae3df7ecefbe8abce935ed5af7",
+        "relative_path": "harness_out/bodies/tier1_report__V1.json",
+        "size_bytes": 9596
+      },
+      {
+        "sha256": "57459d1233dec69a417be8d3e3f72cf2fdf0f9bb7465d7c28e6a4df00d600e5b",
+        "relative_path": "harness_out/bodies/tier25_grade__V0.json",
+        "size_bytes": 7377
+      },
+      {
+        "sha256": "a83b44f401c3aa1f2941df68a66e404cea2b51a19a6ce2e416e14407323e6bc1",
+        "relative_path": "harness_out/bodies/tier25_grade__V6.json",
+        "size_bytes": 7868
+      },
+      {
+        "sha256": "9938ab640d2f9bc68fd00af37da1aee007c84d3ef8941dddad894d633df8f7cf",
+        "relative_path": "harness_out/bodies/tier2_adjudication__V0.json",
+        "size_bytes": 8355
+      },
+      {
+        "sha256": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+        "relative_path": "harness_out/bodies/tier2_scan__V0.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+        "relative_path": "harness_out/bodies/tier2_scan__V1.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "aa521e6f5aa0a88306f1010761f239573ad9f1f87da3341f5323295967529f4e",
+        "relative_path": "harness_out/bodies/tier2_scan__V2.json",
+        "size_bytes": 90811
+      },
+      {
+        "sha256": "6cb0c595754480440c23b55cb819b1a8d156d679579c3d4bbb7160ccc49fa9f5",
+        "relative_path": "harness_out/bodies/tier2_scan__V3.json",
+        "size_bytes": 90784
+      },
+      {
+        "sha256": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+        "relative_path": "harness_out/bodies/tier2_scan__V4.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+        "relative_path": "harness_out/bodies/tier2_scan__V5.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+        "relative_path": "harness_out/bodies/tier2_scan__V6.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "ce1b57631c26c84bedc17fe583bf14d177df53590e9223e06e47b82e4c76e436",
+        "relative_path": "harness_out/bodies/tier2_scan__V7.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+        "relative_path": "harness_out/bodies/tier2_scan__V8.json",
+        "size_bytes": 90414
+      },
+      {
+        "sha256": "077f654dec6cd3a5dd14cf60e8f571e7d2c867378bcc6b9585befd4416679bd9",
+        "relative_path": "harness_out/bodies/tier2_scan__genomicschain_C.json",
+        "size_bytes": 183405
+      },
+      {
+        "sha256": "259846bf0a33867cbf5f6b112a763ae7ce73aa40b2e69568e1dc7b44ffceb98a",
+        "relative_path": "harness_out/bodies/tier3_compare__V0.json",
+        "size_bytes": 3174
+      },
+      {
+        "sha256": "72ccf1863ee972c55dfa64708e65471df3cefc8e288bba02cb5cb100ff6f4037",
+        "relative_path": "harness_out/bodies/tier3_compare__V4.json",
+        "size_bytes": 3179
+      },
+      {
+        "sha256": "21b0e7fda21e6c73685a3f0c5122a2273d9b00f0f2472aa12cf710b36fb548eb",
+        "relative_path": "harness_out/bodies/tier3_compare__V5.json",
+        "size_bytes": 3657
+      },
+      {
+        "sha256": "7da5189eb3b4fee82774bc184d81f1938d2f16d5590c1cb4194160b0f081189c",
+        "relative_path": "harness_out/bodies/tier3_compare__V7.json",
+        "size_bytes": 3537
+      },
+      {
+        "sha256": "56bf9e1f20bb2329944b04dc2081333cfd3f80ac6652624efbbae90053098808",
+        "relative_path": "harness_out/environment.json",
+        "size_bytes": 1195
+      },
+      {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "relative_path": "harness_out/errors.json",
+        "size_bytes": 3
+      },
+      {
+        "sha256": "ea0dbeef714e2c7c0b8c9dd3b58d3a7552a815767fb7f35b70dcae850cb5b6ea",
+        "relative_path": "harness_out/loaded_files.txt",
+        "size_bytes": 5508
+      },
+      {
+        "sha256": "03f0798a925a0b522643261d7e21ce5da7ad42b039b994269595d6e00ae474c5",
+        "relative_path": "harness_out/tier1_requests.json",
+        "size_bytes": 457
+      },
+      {
+        "sha256": "cb670b07de56c9da7ea4818257cd87a7ae8b5e365eadb93f76b10e31a6cb6105",
+        "relative_path": "results/verdict_table.tsv",
+        "size_bytes": 2313
+      }
+    ]
+  },
+  "expected_output": {
+    "target": "file:results/verdict_table.tsv",
+    "sha256": "cb670b07de56c9da7ea4818257cd87a7ae8b5e365eadb93f76b10e31a6cb6105",
+    "source": "paper_declared",
+    "source_citation": "GenomicsChain tiers preprint, working draft v0.2 (2026-10-03), section 8.4, Table 8.4"
+  },
+  "jobspec_json": "{\"data\":{},\"env\":{\"checker_packages_tree_sha256\":\"604dc51a241bb3e07f7d2b8bb654f807f2721287bd9a8d331df43c9391436628\",\"note\":\"host Ruby and gems as the operator installed them; the draft names Ruby 3.4.10 and the checker tree\",\"ruby\":\"3.4.10\"},\"pipeline\":{\"command\":[\"bash\",\"-c\",\"ruby /Users/masa/forback/github/GenomicsChain_SkillSets/scripts/selfapp/ddc_harness.rb --checker-root /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets --inputs /Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/ddc_inputs_v1 --out harness_out && mkdir -p results && ruby /Users/masa/forback/github/GenomicsChain_SkillSets/scripts/selfapp/verdict_table.rb harness_out results/verdict_table.tsv\"],\"step_source\":\"prose-methods\",\"workdir\":\"/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s8/tier3_work/declared\"},\"subject_ref\":\"selfapp://tier4/stage1/declared_computation\"}",
+  "backend": {
+    "id": "local",
+    "attestation_kind": "self_reported_hash",
+    "reported_status": "exit=0",
+    "exit_code": 0,
+    "reports_own_result_hash": false
+  },
+  "establishes": "The pipeline ran to completion 1 time(s) in an environment the operator authored, NOT one the paper supplied. The result matched the declared target exactly.",
+  "notes": [
+    "The environment was authored by the operator. A certificate must not describe this run as having used the environment the paper declared.",
+    "Backend reported no independent result hash, so the divergence check did not run. It witnesses transport integrity only, never that a run occurred."
+  ],
+  "next_step": "Pass verdict_result + jobspec_json + expected_output (verbatim, omit if absent) to gc_tier3_submit together with a signed operator envelope."
+}

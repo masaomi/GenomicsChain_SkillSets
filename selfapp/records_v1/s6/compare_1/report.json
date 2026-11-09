@@ -1,0 +1,167 @@
+{
+  "counted": true,
+  "not_counted_because": [],
+  "ruby": [
+    "3.4.10",
+    "3.4.10"
+  ],
+  "gem_differences": {},
+  "platforms_not_compared": [
+    "arm64-darwin23",
+    "aarch64-linux"
+  ],
+  "bodies_total": 19,
+  "bodies_matching": 19,
+  "bodies": [
+    {
+      "body": "tier1_report__V0.json",
+      "sha256_A": "2634f7b586027657dd68b93ff70cfee9dafcf33bb3d96c2acb653fb1a1799f0a",
+      "sha256_T": "2634f7b586027657dd68b93ff70cfee9dafcf33bb3d96c2acb653fb1a1799f0a",
+      "match": true
+    },
+    {
+      "body": "tier1_report__V1.json",
+      "sha256_A": "5beebf79ba17cf96aca3e6d1ac2b79b49b942bae3df7ecefbe8abce935ed5af7",
+      "sha256_T": "5beebf79ba17cf96aca3e6d1ac2b79b49b942bae3df7ecefbe8abce935ed5af7",
+      "match": true
+    },
+    {
+      "body": "tier25_grade__V0.json",
+      "sha256_A": "57459d1233dec69a417be8d3e3f72cf2fdf0f9bb7465d7c28e6a4df00d600e5b",
+      "sha256_T": "57459d1233dec69a417be8d3e3f72cf2fdf0f9bb7465d7c28e6a4df00d600e5b",
+      "match": true
+    },
+    {
+      "body": "tier25_grade__V6.json",
+      "sha256_A": "a83b44f401c3aa1f2941df68a66e404cea2b51a19a6ce2e416e14407323e6bc1",
+      "sha256_T": "a83b44f401c3aa1f2941df68a66e404cea2b51a19a6ce2e416e14407323e6bc1",
+      "match": true
+    },
+    {
+      "body": "tier2_adjudication__V0.json",
+      "sha256_A": "9938ab640d2f9bc68fd00af37da1aee007c84d3ef8941dddad894d633df8f7cf",
+      "sha256_T": "9938ab640d2f9bc68fd00af37da1aee007c84d3ef8941dddad894d633df8f7cf",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V0.json",
+      "sha256_A": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "sha256_T": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V1.json",
+      "sha256_A": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "sha256_T": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V2.json",
+      "sha256_A": "aa521e6f5aa0a88306f1010761f239573ad9f1f87da3341f5323295967529f4e",
+      "sha256_T": "aa521e6f5aa0a88306f1010761f239573ad9f1f87da3341f5323295967529f4e",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V3.json",
+      "sha256_A": "6cb0c595754480440c23b55cb819b1a8d156d679579c3d4bbb7160ccc49fa9f5",
+      "sha256_T": "6cb0c595754480440c23b55cb819b1a8d156d679579c3d4bbb7160ccc49fa9f5",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V4.json",
+      "sha256_A": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "sha256_T": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V5.json",
+      "sha256_A": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "sha256_T": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V6.json",
+      "sha256_A": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "sha256_T": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V7.json",
+      "sha256_A": "ce1b57631c26c84bedc17fe583bf14d177df53590e9223e06e47b82e4c76e436",
+      "sha256_T": "ce1b57631c26c84bedc17fe583bf14d177df53590e9223e06e47b82e4c76e436",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__V8.json",
+      "sha256_A": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "sha256_T": "2514eed9106e165d2ade8bae2f7212ce5732557f40dcfdb8f9b328f401afe609",
+      "match": true
+    },
+    {
+      "body": "tier2_scan__genomicschain_C.json",
+      "sha256_A": "077f654dec6cd3a5dd14cf60e8f571e7d2c867378bcc6b9585befd4416679bd9",
+      "sha256_T": "077f654dec6cd3a5dd14cf60e8f571e7d2c867378bcc6b9585befd4416679bd9",
+      "match": true
+    },
+    {
+      "body": "tier3_compare__V0.json",
+      "sha256_A": "259846bf0a33867cbf5f6b112a763ae7ce73aa40b2e69568e1dc7b44ffceb98a",
+      "sha256_T": "259846bf0a33867cbf5f6b112a763ae7ce73aa40b2e69568e1dc7b44ffceb98a",
+      "match": true
+    },
+    {
+      "body": "tier3_compare__V4.json",
+      "sha256_A": "72ccf1863ee972c55dfa64708e65471df3cefc8e288bba02cb5cb100ff6f4037",
+      "sha256_T": "72ccf1863ee972c55dfa64708e65471df3cefc8e288bba02cb5cb100ff6f4037",
+      "match": true
+    },
+    {
+      "body": "tier3_compare__V5.json",
+      "sha256_A": "21b0e7fda21e6c73685a3f0c5122a2273d9b00f0f2472aa12cf710b36fb548eb",
+      "sha256_T": "21b0e7fda21e6c73685a3f0c5122a2273d9b00f0f2472aa12cf710b36fb548eb",
+      "match": true
+    },
+    {
+      "body": "tier3_compare__V7.json",
+      "sha256_A": "7da5189eb3b4fee82774bc184d81f1938d2f16d5590c1cb4194160b0f081189c",
+      "sha256_T": "7da5189eb3b4fee82774bc184d81f1938d2f16d5590c1cb4194160b0f081189c",
+      "match": true
+    }
+  ],
+  "tier1_requests": [
+    {
+      "variant": "V0",
+      "recorded": "43a9c8a875a720b6e9762d93b637feb72e847391b061c72e21400013c37bfcd1",
+      "replayed_A": "43a9c8a875a720b6e9762d93b637feb72e847391b061c72e21400013c37bfcd1",
+      "replayed_T": "43a9c8a875a720b6e9762d93b637feb72e847391b061c72e21400013c37bfcd1",
+      "match": true
+    },
+    {
+      "variant": "V1",
+      "recorded": "19895e310967e11f5024a7873d9137c74ef2f17d486dee9b9512a8856bb36dc6",
+      "replayed_A": "19895e310967e11f5024a7873d9137c74ef2f17d486dee9b9512a8856bb36dc6",
+      "replayed_T": "19895e310967e11f5024a7873d9137c74ef2f17d486dee9b9512a8856bb36dc6",
+      "match": true
+    }
+  ],
+  "loaded_files_differing": [],
+  "errors": {
+    "A": [],
+    "T": []
+  },
+  "inv_s9": {
+    "source_packages_tree_sha256": "6c6fbd44e5d69fcb329e87b2c5beabd7ad7f6976947dcae66e9f808a06afe0bd",
+    "T_packages_tree_sha256": "6c6fbd44e5d69fcb329e87b2c5beabd7ad7f6976947dcae66e9f808a06afe0bd",
+    "T_loaded_not_in_source": [],
+    "T_packages_not_loaded": [],
+    "holds": true
+  },
+  "inputs_manifest_sha256": [
+    "1bbd266757adcced6a66ab7ea270df2a7ce893fa5d75eb948983a9a7dbe93d7a",
+    "1bbd266757adcced6a66ab7ea270df2a7ce893fa5d75eb948983a9a7dbe93d7a"
+  ],
+  "comparison_body_version": [
+    "comparison-body-0.1.0",
+    "comparison-body-0.1.0"
+  ]
+}

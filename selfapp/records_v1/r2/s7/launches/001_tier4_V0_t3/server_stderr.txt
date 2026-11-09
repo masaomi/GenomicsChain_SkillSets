@@ -1,0 +1,5 @@
+[INFO] Starting KairosChain MCP Server v3.92.0...
+[KairosChain] Data directory was initialized with v3.58.2, current gem is v3.92.0.
+[KairosChain] Run 'system_upgrade command="check"' or 'kairos-chain upgrade' to see available updates.
+[INFO] Workspace root set to: /Users/masa/forback/github/GenomicsChain_SkillSets
+[INFO] KairosChain MCP Server stopped.

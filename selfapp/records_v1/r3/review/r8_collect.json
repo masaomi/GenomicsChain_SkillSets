@@ -1,0 +1,438 @@
+{
+  "status": "ok",
+  "verdict_schema_version": 3,
+  "feedback_text_schema_version": 2,
+  "reference_verdict": "APPROVE",
+  "feedback_text": null,
+  "vote_tally": {
+    "approve_count": 3,
+    "reject_count": 0,
+    "skip_count": 0,
+    "successful_count": 4,
+    "observers_reporting": 4,
+    "threshold": 3,
+    "min_quorum": 2,
+    "rule": "3/4 APPROVE",
+    "excluding_divergent": {
+      "approve_count": 3,
+      "reject_count": 0,
+      "successful_count": 4,
+      "threshold": 3
+    },
+    "denominator_composition": {
+      "observers": [
+        {
+          "role_label": "claude_cli_sonnet5.5",
+          "model": "claude-sonnet-5-5",
+          "model_declared": "claude-sonnet-5-5",
+          "model_observed": "claude-sonnet-5-5",
+          "model_source": "observed",
+          "synthetic": false,
+          "seat": true,
+          "counted": true,
+          "artifact_delivery": "inline",
+          "model_divergence": false
+        },
+        {
+          "role_label": "codex_gpt6-astra",
+          "model": "gpt-6-astra",
+          "model_declared": "gpt-6-astra",
+          "model_source": "declared",
+          "synthetic": false,
+          "seat": true,
+          "counted": true,
+          "artifact_delivery": "inline"
+        },
+        {
+          "role_label": "cursor_composer2.5",
+          "model": "composer-2.5[fast=true]",
+          "model_declared": "composer-2.5[fast=true]",
+          "model_source": "declared",
+          "synthetic": false,
+          "seat": true,
+          "counted": true,
+          "artifact_delivery": "inline"
+        },
+        {
+          "role_label": "claude_team_claude-opus-5-5",
+          "model": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_source": "observed",
+          "synthetic": true,
+          "seat": true,
+          "counted": true,
+          "model_divergence": false
+        },
+        {
+          "role_label": "claude_cli_opus5.5",
+          "model": "claude-opus-5-5",
+          "seat": true,
+          "counted": false,
+          "reason": "persona_occupied",
+          "replaced_by": "claude_team_claude-opus-5-5"
+        }
+      ],
+      "escalation": {
+        "requested": false,
+        "escalated": false,
+        "slots": [],
+        "dispatched": []
+      }
+    },
+    "roster_health": {
+      "seats": 4,
+      "counted": 4,
+      "not_counted": [],
+      "makers": [
+        {
+          "role_label": "claude_cli_sonnet5.5",
+          "maker": "anthropic",
+          "source": "observed"
+        },
+        {
+          "role_label": "codex_gpt6-astra",
+          "maker": "openai",
+          "source": "configured"
+        },
+        {
+          "role_label": "cursor_composer2.5",
+          "maker": "cursor",
+          "source": "configured"
+        },
+        {
+          "role_label": "claude_team_claude-opus-5-5",
+          "maker": "anthropic",
+          "source": "observed"
+        }
+      ],
+      "maker_diversity": "established",
+      "counted_declared": 0
+    }
+  },
+  "reviews": [
+    {
+      "role_label": "claude_cli_sonnet5.5",
+      "provider": "claude_code",
+      "model": "claude-sonnet-5-5",
+      "model_observed": "claude-sonnet-5-5",
+      "model_source": "observed",
+      "model_divergence": false,
+      "synthetic": false,
+      "verdict": "REVISE",
+      "fast_mode_state": "off",
+      "artifact_delivery": "inline",
+      "elapsed_seconds": 158.7,
+      "raw_text_length": 7757,
+      "raw_text_excerpt": "**Overall Verdict**: REVISE\n\nP0 はありません。ただし、修正前の凍結ルールに矛盾が 1 件(P1)あり、前回指摘のうち 4 件が半分しか閉じていません。アーティファクトのテキストだけで評価し、実行結果が必要な箇所は [INFERRED] と記します。\n\n## 新規・未解決の指摘\n\nP1: `registration.script_fixes` は「6 回の起動後は r3_count.rb だけ変更可、登録は維持」と定めるが、`r3_judge.rb --run-all` は r3_count.rb を含む凍結ファイルが 1 つでも凍結 sha と違えば abort する(`changed = freeze['files']...; abort unless changed.empty?`)。r3_count.rb は凍結リストに入っている。手順 7 は count → build → run-all の順で、count.json は r3_count.rb が作る。count.json の段階で数え方の不具合が見つかり r3_count.rb を直すと、judge を起動できなくなる。同じ理由で、登録を外さないはずの design_r3.md、r3_make.rb、rule_examples.json などの変更も judge の起動前には効く。 [consequence: 起動後・judge 前に数え方の不具合を直した操作者は、judge を走らせられず、7 日後に「judge was not run」という非結果で 6 回分の起動を失う。直さずに進めれば、誤った count.json から items を作ることになる] [location: r3_judge.rb --run-all の frozen チェック / expected_r3.json registration.script_fixes・judge.runs]\n\nP2: 前回 #1(chain_verify の成否を MCP テキストの接頭辞 `start_with?('Blockchain Integrity Verified: OK')` で判定)は未解決。失敗側に倒れる(判定不能なら ok=false)ので偽の登録は生じない。一方、kairos-chain のバージョンは起動時にしか確認されず、count 時には再確認されない。起動と count の間に文言が変わると、台帳が正しくても登録が外れる。isError と JSON-RPC error の区別も記録されない。 [consequence: 操作者が正常な台帳で非登録の結果を受け取る] [location: r3_anchor.rb verify]\n\nP2: 前回 #8/#19/#26 は未解決。`scripts/selfapp/.r3_judge_scratch_tmp.rb` は「操作者が凍結前に消す」という口約束のままで、r3_freeze.rb は未凍結の r3 系ファイルを検出も拒否もしない。 [consequence: 凍結名簿にない実行可能スクリプトが残ったまま登録済みの結果が出て、第三者が「凍結物がすべて」と読めなくなる] [location: r3_freeze.rb の frozen リスト / scripts/selfapp/.r3_judge_scratch_tmp.rb]\n\nP2: §6 の「None of them can give a registered result with a different x or y」は、列挙された 3 経路(起動停止、judge 未開始、--run-all の kill)にしか当てはまらない。起動は逐次で、操作者は先行する報告と二次集計を見られる。その後の起動を意図的に失敗させると(kill、ネットワーク断)、`launch_end` は status 付きで記録され result.txt なしも許されるため、`with_failures` の登録済み結果が出る。失敗した run は k に数えられ x・y から外れる。 [consequence: 読者は、先行報告を見たうえで構成が選ばれ得た登録済み結果と、完走した結果を区別できない] [location: design_r3.md §6 \"Finishing the round\"]\n\nP2: 前回 #5 は半分閉じた状態。§6 は、操作者が judge の前に 6 件の報告と count.json を見られることを述べている。しかし、judge を走らせずに(または走らせる前に)二次集計で報告してもカウンターは検出できない、とは書かれていない。7 日の期限は judge アンカーの有無しか見ないため、期限内に judge を走らせた後で別の報告が先に出ていたかどうかは、ledger からは分からない。 [consequence: 読者は judge 前に報告が出ていないことを、約束としても検査としても確認できない] [location: design_r3.md §6 / expected_r3.json k.route]\n\nP2: 前回 #13/#18 は半分閉じた状態。§6 "
+    },
+    {
+      "role_label": "codex_gpt6-astra",
+      "provider": "codex",
+      "model": "gpt-6-astra",
+      "model_source": "declared",
+      "synthetic": false,
+      "verdict": "APPROVE",
+      "artifact_delivery": "inline",
+      "elapsed_seconds": 281.3,
+      "raw_text_length": 6514,
+      "raw_text_excerpt": "**Overall Verdict**: APPROVE\n\nThe round-8 deadline revision resolves the blocking registration inconsistency: the specification and counter use the same freeze-relative deadline, reject late judges, and return `registered: false` after expiry without a judge. No new blocking A–D failure is established by the supplied artifact. Remaining findings are advisory under the review spec.\n\nP1: Ledger verification still accepts a text prefix without checking JSON-RPC errors or MCP `isError`; the artifact does not establish that a structured success field exists [consequence: an error response carrying that prefix could incorrectly satisfy the counter’s ledger-integrity condition] [location: scripts/selfapp/r3_anchor.rb:79]\nP2: The missing-freeze branch still emits `not_registered` without counts or a registration boolean, regardless of whether a freeze anchor exists [location: scripts/selfapp/r3_count.rb:171]\nP2: The scratch judge remains explicitly deferred for removal, and the freeze’s explicit file list does not reject additional unfrozen round-3 scripts [location: scripts/selfapp/r3_freeze.rb:45]\nP2: The revised modification policy still contains “Only r3_count.rb may change after the launches,” followed by provisions permitting other changes without unregistering; qualify the exclusive statement as the counting-script policy [location: selfapp/round3/design_r3.md:105]\nP2: Procedure step 7 still promises that no answer reaches disk until all runs end, without the Codex temporary-home qualification now correctly present in §4 and §6 [location: selfapp/round3/design_r3.md:144]\nP2: The closing-anchor disclosure names stopping the judge after files appear, but does not explicitly describe the launch-output-to-launch_end interval or the corresponding interval before judge_end authenticates the run files [location: selfapp/round3/design_r3.md:133]\nP3: Count-time prompt checks verify the frozen prefix and logged hash, but do not reconstruct the seeded item order; the freeze also omits the Ruby version governing the shuffle [location: scripts/selfapp/r3_count.rb:305]\nP3: The crash examples still omit a launch with a start line but no launch_end anchor, although the counter correctly rejects missing closing anchors for counted reports [location: selfapp/round3/design_r3.md:103]\nP3: Counter wording remains internal keys rather than the specified reporting sentences, leaving sentence rendering to the subsequent reporting step [location: scripts/selfapp/r3_count.rb:403]\nP3: Judge-anchor validation still does not compare its freeze_record_sha256 with the current, freeze-anchor-validated record [location: scripts/selfapp/r3_count.rb:311]\n\nClosure assessment below is based on the supplied text; the referenced scratch-test report and raw verification output were not supplied.\n\n| Prior | Status | Grounds |\n|---|---|---|\n| 1 | Open | Verification still depends solely on the message prefix. |\n| 2 | Closed | Expired deadline without a judge now produces `registered: false`. |\n| 3 | Half-closed | The design contains one wording table, but its exclusive modification sentence remains inconsistent with the following allowances. |\n| 4 | Closed | Both ledger-limit descriptions now explicitly allow rewriting from any block with recomputed hashes. |\n| 5 | Closed | §6 explicitly identifies the procedural commitment and visibility of the secondary count before judging. |\n| 6 | Half-closed | The fixes document reports rerunning the scripts and counter scenarios; the referenced test record and saved verification output cannot be checked from this artifact. |\n| 7 | Open | Missing-freeze handling still omits counts and does not distinguish absence of registration from loss of its record. |\n| 8 | Open | The fixes document expressly leaves scratch removal outstanding; freeze validation does not reject extra scripts. |\n| 9 | Closed | Late judges now fail the registration deadline condition; interim null and deadline boundaries are explicit. |\n| 10 | Closed | §4 and `judge.runs` now qualify script-level secrecy with the Codex-files limitation. |\n| 1"
+    },
+    {
+      "role_label": "cursor_composer2.5",
+      "provider": "cursor",
+      "model": "composer-2.5[fast=true]",
+      "model_source": "declared",
+      "synthetic": false,
+      "verdict": "APPROVE",
+      "artifact_delivery": "inline",
+      "elapsed_seconds": 27.5,
+      "raw_text_length": 6158,
+      "raw_text_excerpt": "**Overall Verdict**: APPROVE\n\nRound 8 fixes address the round-7 P0 (C): the seven-day judge deadline is a registration condition in `expected_r3.json`, enforced in `r3_count.rb` via `judge_anchor_within_deadline`, and `result_wording.order` places `judge_not_run` before generic `not_registered`, so a late judge anchor yields `registered: false` and the dedicated sentence—not a registered x/y result. Pass conditions A–D are met; remaining items are advisory carryovers or disclosure limits already recorded.\n\n## Prior findings (closure)\n\n| # | Status | Grounds |\n|---|--------|---------|\n| 1 | **open** (advisory) | `R3Anchor.verify` still sets `ok` from `text.start_with?('Blockchain Integrity Verified: OK')` (`r3_anchor.rb`); fixes_round7 explicitly not changed. |\n| 2 | **closed** | `registration.until_judged`, `judge_not_run`, and counter: after deadline without anchor, `registered` is `false` (not `null`); interim uses `awaiting_judge`. |\n| 3 | **half-closed** | `registration.authoritative` / `freeze.final` unify post-freeze rules; design §5 table still mirrors `result_wording` (documentation duplication only). |\n| 4 | **closed** | design §6 and `anchors.limit` state rewrite-from-any-block and no external copy. |\n| 5 | **closed** | design §6 “Finishing the round is a commitment, not a lock” names pre-judge visibility of reports and secondary count. |\n| 6 | **half-closed** | Scratch e2e documented in fixes_round7; round-8 claims scripts unchanged since round 7—full re-run with saved `chain_verify` on production ledger not shown in this artifact. |\n| 7 | **open** | Missing `freeze_record.json` still early-exits with `wording: not_registered`, reason only, no run counts (`r3_count.rb` ~lines 168–173). |\n| 8, 19, 26 | **open** | Stray `scripts/selfapp/.r3_judge_scratch_tmp.rb` still “for operator to remove”; `r3_freeze.rb` does not scan/refuse stray unfrozen scripts. |\n| 9, 21, 27 | **closed** | Absolute 2026-11-11 removed; `judge_deadline_days: 7` + ledger `block_timestamp`; late start treated like out-of-window (`judge_not_run` / `!judge_in_time`). |\n| 10, 15, 25 | **closed** | `judge.runs` / design §4 qualify Codex temp-home limit; §5 names `r3_count.rb`; anchors before/after launches and judge stated. |\n| 11, 14, 17, 22 | **closed** | Ledger limits disclosed; unrelated-session blocks can fail registration—stated. |\n| 12 | **closed** | Item order `sha256(\"<gap JSON>:<seq>:<index>\")` in design §4, `judge.items`, and `r3_judge.rb --build`. |\n| 13, 18 | **closed** | Output/anchor windows and deferred judge writes disclosed; `--run-all` holds answers until three runs end. |\n| 16 | **closed** | Single post-freeze rule via `registration.authoritative` and design §5. |\n| 20 | **closed** | `$defer` / `flush_deferred` in `r3_judge.rb --run-all`. |\n| 23 | **closed** | design §6 / fix 4: non-results may follow seeing six reports and secondary count. |\n| 24 | **open** (advisory) | No separate deadline for &lt;6 launches; `incomplete` precedes `judge_not_run` in `order` only. |\n| 28–31 | **open** (P3) | Run order fixed at freeze seeds (not recomputed at count); Ruby version not in freeze record; `anchors.failures` not exhaustive; counter `wording` keys vs full sentences; judge anchor `freeze_record_sha256` not checked at count. |\n\n## Findings (carryover / residual)\n\nP1: `chain_verify` success still inferred from MCP text prefix, not a structured `ok` field [consequence: a kairos-chain upgrade that returns valid integrity under a different message shape makes `ledger_verifies` false and the round permanently “not registered” despite an intact chain] [location: scripts/selfapp/r3_anchor.rb:verify (~lines 88–91 in artifact)]\n\nP2: Early exit when `freeze_record.json` is missing uses generic `not_registered` with no variant counts, same shape as some integrity failures without distinguishing “never frozen” [location: scripts/selfapp/r3_count.rb (~168–173)]\n\nP2: Stray judge scratch path still outside freeze manifest and `r3_freeze.rb` file list [location: fixes_round7.md; scripts/selfapp/r3_freeze.rb fr"
+    },
+    {
+      "role_label": "claude_team_claude-opus-5-5",
+      "provider": "claude_code",
+      "model": "claude-opus-5-5",
+      "model_observed": "claude-opus-5-5",
+      "model_source": "observed",
+      "model_divergence": false,
+      "synthetic": true,
+      "verdict": "APPROVE",
+      "verdict_derivation": "precedence:REJECT>REVISE>APPROVE",
+      "persona_rows": [
+        {
+          "persona": "preregistration_methodologist",
+          "verdict": "APPROVE",
+          "model_observation": {
+            "persona_state": "matching",
+            "agent_id": "ab1810bc6630a9c37",
+            "models": {
+              "claude-opus-5-5": 9
+            },
+            "anomalies": [],
+            "complete": true,
+            "run": 2,
+            "record": "observation-agent_ab1810bc6630a9c37-01793868797453411000-4c009b30.json",
+            "detected_by": "claude_code:subagent_stop"
+          }
+        },
+        {
+          "persona": "measurement_skeptic",
+          "verdict": "APPROVE",
+          "model_observation": {
+            "persona_state": "matching",
+            "agent_id": "ad094b6f3912b0dd7",
+            "models": {
+              "claude-opus-5-5": 10
+            },
+            "anomalies": [],
+            "complete": true,
+            "run": 2,
+            "record": "observation-agent_ad094b6f3912b0dd7-01793868750222249000-256ee2e7.json",
+            "detected_by": "claude_code:subagent_stop"
+          }
+        }
+      ],
+      "binding": "caller_declared",
+      "elapsed_seconds": 0,
+      "raw_text_length": 2241,
+      "raw_text_excerpt": "**Overall Verdict**: APPROVE\n\n## Persona: preregistration_methodologist (verdict: APPROVE)\n\nThe round-7 [P0] is closed: the deadline is relative to frozen_at, sits inside the necessary-and-sufficient registration conditions, and r3_count.rb applies it with the same boundary to the judge anchor's ledger time; a late or never-started judge has one fixed outcome ('not run within 7 days', registered false), so no wording is left to choose after the answers are seen. Every remaining post-result non-result choice is named in §6 and none can produce a registered result with a different x or y. Two leftover statements are small understatements/overclaims fixable by one-line corrections, inside the stated 'author's records only' limit. No finding shows A, B, C or D failing.\n\n**P2**: §6 'Finishing the round' says a non-result may have been chosen after the six reports and count.json were seen; killing --run-all after its files are written, or changing a rule file after the judge, happens after the judge's answers are on disk.\n**P2**: registration.authoritative says no change to a frozen file 'is possible' before and during the launches; r3_launch.rb checks only before and after each launch, so a change made and reverted between checks is not seen.\n**P2**: stray scripts/selfapp/.r3_judge_scratch_tmp.rb still in the tree.\n\n## Persona: measurement_skeptic (verdict: APPROVE)\n\nA and restated B are unchanged from round 7 (same V1b, judge_prompt.md, args, judge procedure; self-test passes). The new deadline condition only adds a registration condition and a wording branch; x and y are still computed from run.json answers and key.json independent of judge_in_time. Text and counter agree on the condition, the strict < bound, the ordering, and registered null before vs false after the deadline; block_timestamp is UTC ISO and parses correctly. Only small naming issues remain; none is a [P0] under A-D.\n\n**P2**: anchors.failures says a judge anchor without run_all_end is reported as 'the judge did not complete' with no exception; for a judge started late that never completed, result_wording.order and the counter give 'not run within 7 days' instead.\n**P2**: stray scripts/selfapp/.r3_judge_scratch_tmp.rb still in the tree.\n"
+    }
+  ],
+  "aggregated_findings": [
+    {
+      "severity": "P1",
+      "issue": "`registration.script_fixes` は「6 回の起動後は r3_count.rb だけ変更可、登録は維持」と定めるが、`r3_judge.rb --run-all` は r3_count.rb を含む凍結ファイルが 1 つでも凍結 sha と違えば abort する(`changed = freeze['files']...; abort unless changed.empty?`)。r3_count.rb は凍結リストに入っている。手順 7 は count → build → run-all の順で、count.json は r3_count.rb が作る。count.json の段階で数え方の不具合が見つかり r3_count.rb を直すと、judge を起動できなくなる。同じ理由で、登録を外さないはずの design_r3.md、r3_make.rb、rule_examples.json などの変更も judge の起動前には効く。 [consequence: 起動後・judge 前に数え方の不具合を直した操作者は、judge を走らせられず、7 日後に「judge was not run」という非結果で 6 回分の起動を失う。直さずに進めれば、誤った count.json から items を作ることになる] [location: r3_judge.rb --run-all の frozen チェック / expected_r3.json registration.script_fixes・judge.runs]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ],
+      "consequence": "起動後・judge 前に数え方の不具合を直した操作者は、judge を走らせられず、7 日後に「judge was not run」という非結果で 6 回分の起動を失う。直さずに進めれば、誤った count.json から items を作ることになる"
+    },
+    {
+      "severity": "P1",
+      "issue": "`chain_verify` success still inferred from MCP text prefix, not a structured `ok` field [consequence: a kairos-chain upgrade that returns valid integrity under a different message shape makes `ledger_verifies` false and the round permanently “not registered” despite an intact chain] [location: scripts/selfapp/r3_anchor.rb:verify (~lines 88–91 in artifact)]",
+      "cited_by": [
+        "cursor_composer2.5"
+      ],
+      "consequence": "a kairos-chain upgrade that returns valid integrity under a different message shape makes `ledger_verifies` false and the round permanently “not registered” despite an intact chain"
+    },
+    {
+      "severity": "P1",
+      "issue": "Ledger verification still accepts a text prefix without checking JSON-RPC errors or MCP `isError`; the artifact does not establish that a structured success field exists [consequence: an error response carrying that prefix could incorrectly satisfy the counter’s ledger-integrity condition] [location: scripts/selfapp/r3_anchor.rb:79]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ],
+      "consequence": "an error response carrying that prefix could incorrectly satisfy the counter’s ledger-integrity condition"
+    },
+    {
+      "severity": "P2",
+      "issue": "§6 の「None of them can give a registered result with a different x or y」は、列挙された 3 経路(起動停止、judge 未開始、--run-all の kill)にしか当てはまらない。起動は逐次で、操作者は先行する報告と二次集計を見られる。その後の起動を意図的に失敗させると(kill、ネットワーク断)、`launch_end` は status 付きで記録され result.txt なしも許されるため、`with_failures` の登録済み結果が出る。失敗した run は k に数えられ x・y から外れる。 [consequence: 読者は、先行報告を見たうえで構成が選ばれ得た登録済み結果と、完走した結果を区別できない] [location: design_r3.md §6 \"Finishing the round\"]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ],
+      "consequence": "読者は、先行報告を見たうえで構成が選ばれ得た登録済み結果と、完走した結果を区別できない"
+    },
+    {
+      "severity": "P2",
+      "issue": "前回 #5 は半分閉じた状態。§6 は、操作者が judge の前に 6 件の報告と count.json を見られることを述べている。しかし、judge を走らせずに(または走らせる前に)二次集計で報告してもカウンターは検出できない、とは書かれていない。7 日の期限は judge アンカーの有無しか見ないため、期限内に judge を走らせた後で別の報告が先に出ていたかどうかは、ledger からは分からない。 [consequence: 読者は judge 前に報告が出ていないことを、約束としても検査としても確認できない] [location: design_r3.md §6 / expected_r3.json k.route]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ],
+      "consequence": "読者は judge 前に報告が出ていないことを、約束としても検査としても確認できない"
+    },
+    {
+      "severity": "P2",
+      "issue": "前回 #13/#18 は半分閉じた状態。§6 は「--run-all の files 書き込み後の kill」だけを名指ししている。launch の `end` 行・result.txt から `launch_end` アンカーまでの窓と、judge の run files から `judge_end` アンカーまでの窓は、設計書に書かれていない。 [consequence: 意図した窓であるにもかかわらず、読者はそこで記録の差し替えが起こり得ることを設計書から読み取れない] [location: design_r3.md §6 / r3_launch.rb の launch_end / r3_judge.rb の judge_end]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ],
+      "consequence": "意図した窓であるにもかかわらず、読者はそこで記録の差し替えが起こり得ることを設計書から読み取れない"
+    },
+    {
+      "severity": "P2",
+      "issue": "anchors.failures says a judge anchor without run_all_end is reported as 'the judge did not complete' with no exception; for a judge started late that never completed, result_wording.order and the counter give 'not run within 7 days' instead.",
+      "cited_by": [
+        "claude_team_claude-opus-5-5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "前回 #1(chain_verify の成否を MCP テキストの接頭辞 `start_with?('Blockchain Integrity Verified: OK')` で判定)は未解決。失敗側に倒れる(判定不能なら ok=false)ので偽の登録は生じない。一方、kairos-chain のバージョンは起動時にしか確認されず、count 時には再確認されない。起動と count の間に文言が変わると、台帳が正しくても登録が外れる。isError と JSON-RPC error の区別も記録されない。 [consequence: 操作者が正常な台帳で非登録の結果を受け取る] [location: r3_anchor.rb verify]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ],
+      "consequence": "操作者が正常な台帳で非登録の結果を受け取る"
+    },
+    {
+      "severity": "P2",
+      "issue": "前回 #8/#19/#26 は未解決。`scripts/selfapp/.r3_judge_scratch_tmp.rb` は「操作者が凍結前に消す」という口約束のままで、r3_freeze.rb は未凍結の r3 系ファイルを検出も拒否もしない。 [consequence: 凍結名簿にない実行可能スクリプトが残ったまま登録済みの結果が出て、第三者が「凍結物がすべて」と読めなくなる] [location: r3_freeze.rb の frozen リスト / scripts/selfapp/.r3_judge_scratch_tmp.rb]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ],
+      "consequence": "凍結名簿にない実行可能スクリプトが残ったまま登録済みの結果が出て、第三者が「凍結物がすべて」と読めなくなる"
+    },
+    {
+      "severity": "P2",
+      "issue": "The revised modification policy still contains “Only r3_count.rb may change after the launches,” followed by provisions permitting other changes without unregistering; qualify the exclusive statement as the counting-script policy [location: selfapp/round3/design_r3.md:105]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "Procedure step 7 still promises that no answer reaches disk until all runs end, without the Codex temporary-home qualification now correctly present in §4 and §6 [location: selfapp/round3/design_r3.md:144]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "The closing-anchor disclosure names stopping the judge after files appear, but does not explicitly describe the launch-output-to-launch_end interval or the corresponding interval before judge_end authenticates the run files [location: selfapp/round3/design_r3.md:133]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "Early exit when `freeze_record.json` is missing uses generic `not_registered` with no variant counts, same shape as some integrity failures without distinguishing “never frozen” [location: scripts/selfapp/r3_count.rb (~168–173)]",
+      "cited_by": [
+        "cursor_composer2.5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "Stray judge scratch path still outside freeze manifest and `r3_freeze.rb` file list [location: fixes_round7.md; scripts/selfapp/r3_freeze.rb frozen list]",
+      "cited_by": [
+        "cursor_composer2.5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "Post-round-6 script e2e on the real ledger with archived `chain_verify` output not evidenced in round-8 artifact (scratch doc only) [location: fixes_round7.md]",
+      "cited_by": [
+        "cursor_composer2.5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "§6 'Finishing the round' says a non-result may have been chosen after the six reports and count.json were seen; killing --run-all after its files are written, or changing a rule file after the judge, happens after the judge's answers are on disk.",
+      "cited_by": [
+        "claude_team_claude-opus-5-5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "registration.authoritative says no change to a frozen file 'is possible' before and during the launches; r3_launch.rb checks only before and after each launch, so a change made and reverted between checks is not seen.",
+      "cited_by": [
+        "claude_team_claude-opus-5-5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "stray scripts/selfapp/.r3_judge_scratch_tmp.rb still in the tree.",
+      "cited_by": [
+        "claude_team_claude-opus-5-5"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "The missing-freeze branch still emits `not_registered` without counts or a registration boolean, regardless of whether a freeze anchor exists [location: scripts/selfapp/r3_count.rb:171]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P2",
+      "issue": "The scratch judge remains explicitly deferred for removal, and the freeze’s explicit file list does not reject additional unfrozen round-3 scripts [location: scripts/selfapp/r3_freeze.rb:45]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "Counter wording remains internal keys rather than the specified reporting sentences, leaving sentence rendering to the subsequent reporting step [location: scripts/selfapp/r3_count.rb:403]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "Judge-anchor validation still does not compare its freeze_record_sha256 with the current, freeze-anchor-validated record [location: scripts/selfapp/r3_count.rb:311]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "前回 #28/#29/#30/#31 は未解決で、いずれも助言レベル。\n- #28: 実行順は count 時に seed から再計算されず、Ruby の版も凍結記録にない(`Array#shuffle(random:)` は Ruby の版に依存し得る)。\n- #29: `anchors.failures` に `launch_end` の欠落が明記されていない(登録条件 3 では効いている)。\n- #30: カウンターの `wording` は内部キーまたは短い断片で、固定文そのものではない。\n- #31: judge アンカーの `freeze_record_sha256` が count 時に照合されない。 [location: r3_judge.rb ordered_ids / r3_count.rb wording・judge_integrity]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "Judge anchor records `freeze_record_sha256` at run time but `judge_integrity` / registration do not re-check it against disk at count [location: scripts/selfapp/r3_count.rb judge_integrity block; scripts/selfapp/r3_judge.rb anchor fields]",
+      "cited_by": [
+        "cursor_composer2.5"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "`judge_anchor_within_deadline` uses strict `< frozen_at + 7 days` while `deadline_passed` uses `>=`; boundary-second behavior differs by one comparison [location: scripts/selfapp/r3_count.rb]",
+      "cited_by": [
+        "cursor_composer2.5"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "前回 #7 は半分閉じた状態。freeze_record.json がないときカウンターは `wording: 'not_registered'` と理由を出すが、結果文言表にはその行がなく、counts も出ない。また freeze 後に launches.jsonl がない場合は `File.readlines` が ENOENT で落ち、「stopped after 0 of 6」という定義済み文言に至らない。同様に、key.json が欠けている場合や、未知の seq の場合の `by_seq[k['seq']]` の nil 参照でもカウンターが落ちる。 [location: r3_count.rb 冒頭・log 読み込み・items_match_reports]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "Count-time prompt checks verify the frozen prefix and logged hash, but do not reconstruct the seeded item order; the freeze also omits the Ruby version governing the shuffle [location: scripts/selfapp/r3_count.rb:305]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "The crash examples still omit a launch with a start line but no launch_end anchor, although the counter correctly rejects missing closing anchors for counted reports [location: selfapp/round3/design_r3.md:103]",
+      "cited_by": [
+        "codex_gpt6-astra"
+      ]
+    },
+    {
+      "severity": "P3",
+      "issue": "§6 は「本ラウンドに台帳の別コピーはない」と言う一方、手順 7 は L2 に保存した凍結記録との照合を挙げる。L2 も同一インスタンス・同一操作者の管理下にあるので、独立した保管先ではない、と一言必要。 [location: design_r3.md §6 \"No external timestamp\" / §7 step 7]",
+      "cited_by": [
+        "claude_cli_sonnet5.5"
+      ]
+    }
+  ],
+  "review_round": 8,
+  "review_type": "design",
+  "artifact_name": "selfapp_round3_prereg_r8",
+  "complexity": "medium",
+  "llm_calls": 3,
+  "persona_count": 2,
+  "orchestrator_model": "claude-opus-5-5",
+  "orchestrator_strategy": "delegate",
+  "persona_model": "claude-opus-5-5",
+  "orchestrator_host": "claude_code",
+  "persona_host": "claude_code",
+  "run_token": "f8ec04fe-6830-4124-8a55-589e791e4f54",
+  "host_detected": {
+    "active_harness": "claude_code",
+    "detection_method": "auto_detect",
+    "confidence": "inferred",
+    "source": "server_detection"
+  },
+  "review_spec": {
+    "path": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/r3/review/review_spec.md",
+    "sha256": "0721915c7b231beb38ebeea46b49811b0056d4bb7a197503e30b74023cf1721e"
+  },
+  "persona_count_declared": 2
+}

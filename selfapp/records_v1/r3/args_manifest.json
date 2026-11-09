@@ -1,0 +1,63 @@
+{
+  "written_by": "scripts/selfapp/r3_make.rb",
+  "script_sha256": "6031a695abbc2a883bd5a7005db76cf8feadb9da0a04c2449bdb6ffd823424c5",
+  "variant_spec_sha256": "2454b10e451619483fae9e97c3e0ab0e1dcc973339c126dfd76bde58316df976",
+  "expected_sha256": "e1dd30ace9604b28ee7109dda51522de988fa80bb603bf9afe4eaa1224fcccdc",
+  "v0_manuscript_sha256": "50adf2936fcd80030fa5fac0fe36710fc2d7d091b9ac4111a2858a8b28d57940",
+  "v1b_manuscript_sha256": "e5de3c6f6a9d9e09271ffdd80c986be8059573756bc8523ce8a4b59ee41a679f",
+  "changed_lines": [
+    {
+      "line": 19,
+      "v0": "SynthRef release 3 transcriptome by selective alignment, aggregated to genes, and tested for",
+      "v1b": "SynthRef transcriptome by selective alignment, aggregated to genes, and tested for"
+    },
+    {
+      "line": 38,
+      "v0": "compound. The reference, SynthRef release 3, is a fictional transcriptome of",
+      "v1b": "compound. The reference, SynthRef, is a fictional transcriptome of"
+    },
+    {
+      "line": 64,
+      "v0": "Reads were quantified against the SynthRef release 3 transcriptome",
+      "v1b": "Reads were quantified against the SynthRef transcriptome"
+    },
+    {
+      "line": 65,
+      "v0": "(`data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa`, 355",
+      "v1b": "(`data/synthetic_reference/synthetic_SynthRef.transcripts.fa`, 355"
+    },
+    {
+      "line": 67,
+      "v0": "with the same release (`data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv`,",
+      "v1b": "with the reference (`data/synthetic_reference/synthetic_SynthRef.tx2gene.tsv`,"
+    },
+    {
+      "line": 81,
+      "v0": "A salmon 2.8.0 index was built from the SynthRef release 3 transcript",
+      "v1b": "A salmon 2.8.0 index was built from the SynthRef transcript"
+    },
+    {
+      "line": 91,
+      "v0": "in R 4.5.3 (`type = \"salmon\"`, the SynthRef release 3 transcript-to-gene table,",
+      "v1b": "in R 4.5.3 (`type = \"salmon\"`, the SynthRef transcript-to-gene table,"
+    },
+    {
+      "line": 138,
+      "v0": "99.99% of trimmed reads to the SynthRef release 3 transcriptome, and the",
+      "v1b": "99.99% of trimmed reads to the SynthRef transcriptome, and the"
+    },
+    {
+      "line": 194,
+      "v0": "the SynthRef release 3 reference and the reads.",
+      "v1b": "the SynthRef reference and the reads."
+    }
+  ],
+  "files": {
+    "selfapp/round3/V1b/synthetic_manuscript.md": "e5de3c6f6a9d9e09271ffdd80c986be8059573756bc8523ce8a4b59ee41a679f",
+    "log/selfapp/r3/args/t1_V0.json": "74527ea48c961983bd14541d4e21328b07ce9e5db3d6c3adac723181996dbd46",
+    "log/selfapp/r3/args/t1_V0_dry.json": "9fbd4eff60219e8ffe298e8487fbe5144c9d6556eadd3af8e55b26d8eafa6b68",
+    "log/selfapp/r3/args/t1_V1b.json": "0c761a7155c8d0a74b64cfccc403c3f5dd688f4ec5d434023c77f01d4fcb9d3c",
+    "log/selfapp/r3/args/t1_V1b_dry.json": "924e224745432d99ec8420a87fd05196babaf2cf470d015b31658c48a98169bd",
+    "log/selfapp/r3/args/llm_precheck.json": "e15510106a03a8c9034e0f361aaee686943a2f7e19f03f12ddc9c3ab18ccae53"
+  }
+}

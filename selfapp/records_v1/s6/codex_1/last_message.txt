@@ -1,0 +1,12 @@
+Completed every required result: source matches the archive byte for byte, Ruby is 3.4.10, all 15 gem versions are exact, and all five packages load successfully. The harness was not run.
+
+Recorded everything in [BUILD_RECORD.md](/build/BUILD_RECORD.md).
+
+Where BUILD.md was silent, I chose:
+
+- `tar` extraction and read-only integrity/version checks.
+- Markdown logging with a Python recorder outside the source tree.
+- Sequential gem installation in table order.
+- Retaining unrelated preinstalled gems.
+
+No incorrect instructions were encountered. One recorder-setup attempt failed because of JavaScript quoting; the corrected retry succeeded without affecting the build.

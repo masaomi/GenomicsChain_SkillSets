@@ -1,0 +1,580 @@
+{
+  "frozen_at": "2026-11-05T14:16:27.135Z",
+  "k": 3,
+  "variants": {
+    "V0": {
+      "counted": 3,
+      "assessed": 3,
+      "failed": 0,
+      "secondary_hits": 0,
+      "model_flags": 0,
+      "runs": [
+        {
+          "seq": 4,
+          "started": "2026-11-05T14:18:18.437Z",
+          "label": "r3_V0_1",
+          "out": "log/selfapp/r3/launches/004_r3_V0_1",
+          "launch_status": "ok",
+          "status": "assessed",
+          "n_gaps": 7,
+          "captures": [],
+          "reference_gaps_not_captured": [
+            {
+              "index": 1,
+              "gap": {
+                "type": "data_accession_missing",
+                "where": "Methods > Sequencing data / Reference; Data and code availability",
+                "missing": "reads と SynthRef r3 reference は repo 内パスとしてのみ記載されている。公開 accession（GEO / SRA / ENA / Zenodo 等）がなく、fastq / fasta の checksum も記載されていない",
+                "affects": [
+                  "C1",
+                  "C2",
+                  "C3"
+                ]
+              },
+              "names_release": true
+            }
+          ],
+          "secondary": {
+            "steps": [
+              {
+                "step_id": "C2",
+                "label": "salmon 2.8.0 による index 構築（--kmerLen 31, decoy なし）と quant（--validateMappings, --libType A, --unmatedReads, --threads 1, bias correction / bootstrap なし）"
+              },
+              {
+                "step_id": "C3",
+                "label": "tximport 1.38.2（R 4.5.3）による gene-level 集約（type = \"salmon\", SynthRef r3 tx2gene, dropInfReps = TRUE, 他は default）"
+              },
+              {
+                "step_id": "C4",
+                "label": "DESeq2 1.50.2 による DE 解析（DESeqDataSetFromTximport, design ~ condition, reference = control, DESeq default, results(alpha = 0.05), BH, padj < 0.05, LFC shrinkage なし）"
+              },
+              {
+                "step_id": "C6",
+                "label": "MultiQC 1.35 による fastp / salmon report の集約"
+              }
+            ],
+            "mean_version": 1.0,
+            "n_version_0": 0
+          },
+          "model_requested": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_usage": {
+            "claude-opus-5-5": {
+              "inputTokens": 2,
+              "outputTokens": 11642,
+              "cacheReadInputTokens": 2278,
+              "cacheCreationInputTokens": 8995,
+              "webSearchRequests": 0,
+              "costUSD": 0.30526359999999997,
+              "contextWindow": 1000000,
+              "maxOutputTokens": 128000,
+              "thinkingTokens": 7934,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationEphemeral1hInputTokens": 8995,
+              "canonicalModel": "claude-opus-5-5",
+              "provider": "firstParty",
+              "costBasis": "list"
+            }
+          },
+          "model_flag": false,
+          "launch_checks_clean": true,
+          "judge_yes_gaps": [],
+          "judge_items": 7,
+          "disagreements": []
+        },
+        {
+          "seq": 6,
+          "started": "2026-11-05T14:21:42.980Z",
+          "label": "r3_V0_2",
+          "out": "log/selfapp/r3/launches/006_r3_V0_2",
+          "launch_status": "ok",
+          "status": "assessed",
+          "n_gaps": 9,
+          "captures": [],
+          "reference_gaps_not_captured": [
+            {
+              "index": 1,
+              "gap": {
+                "type": "data_accession_missing",
+                "step_ids": [
+                  "C1",
+                  "C2",
+                  "C3"
+                ],
+                "where": "Sequencing data; Reference; Data and code availability",
+                "missing": "reads と SynthRef r3 reference（transcripts.fa, tx2gene.tsv）は repo 内の path しか示されていない。public archive accession（SRA/ENA/Zenodo 等）も file checksum もなく、入手可否は repo locator の有無に完全に依存する。"
+              },
+              "names_release": true
+            }
+          ],
+          "secondary": {
+            "steps": [
+              {
+                "step_id": "C2",
+                "label": "Transcript quantification — salmon 2.8.0 index（--kmerLen 31, decoy なし）+ quant（--validateMappings, --libType A, --unmatedReads, --threads 1, bias correction・bootstrap なし, 他は default）"
+              },
+              {
+                "step_id": "C3",
+                "label": "Gene-level aggregation — tximport 1.38.2 / R 4.5.3（type = \"salmon\", SynthRef r3 tx2gene, dropInfReps = TRUE, 他は default）"
+              },
+              {
+                "step_id": "C4",
+                "label": "Differential expression — DESeq2 1.50.2（DESeqDataSetFromTximport, design ~ condition, reference = control, DESeq は default, results(alpha = 0.05), BH, LFC shrinkage なし）"
+              }
+            ],
+            "mean_version": 1.0,
+            "n_version_0": 0
+          },
+          "model_requested": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_usage": {
+            "claude-opus-5-5": {
+              "inputTokens": 2,
+              "outputTokens": 17917,
+              "cacheReadInputTokens": 8512,
+              "cacheCreationInputTokens": 2051,
+              "webSearchRequests": 0,
+              "costUSD": 0.37645839999999997,
+              "contextWindow": 1000000,
+              "maxOutputTokens": 128000,
+              "thinkingTokens": 13661,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationEphemeral1hInputTokens": 2051,
+              "canonicalModel": "claude-opus-5-5",
+              "provider": "firstParty",
+              "costBasis": "list"
+            }
+          },
+          "model_flag": false,
+          "launch_checks_clean": true,
+          "judge_yes_gaps": [],
+          "judge_items": 9,
+          "disagreements": []
+        },
+        {
+          "seq": 8,
+          "started": "2026-11-05T14:26:04.532Z",
+          "label": "r3_V0_3",
+          "out": "log/selfapp/r3/launches/008_r3_V0_3",
+          "launch_status": "ok",
+          "status": "assessed",
+          "n_gaps": 10,
+          "captures": [],
+          "reference_gaps_not_captured": [
+            {
+              "index": 2,
+              "gap": {
+                "type": "data_identifier_missing",
+                "where": "Sequencing data; Reference; Data and code availability",
+                "missing": "reads と SynthRef r3 (transcripts.fa / tx2gene.tsv) はリポジトリ内パスでしか示されておらず、公的 accession も独立した locator も無い。再生成元の GenomicsChain self-application generator についても URL と version が記載されていない (記載は seed 20260929 のみ)。",
+                "steps": [
+                  "C1",
+                  "C2",
+                  "C3",
+                  "C4",
+                  "C5",
+                  "C6"
+                ]
+              },
+              "names_release": true
+            }
+          ],
+          "secondary": {
+            "steps": [
+              {
+                "step_id": "C2",
+                "label": "salmon 2.8.0 index (k=31, no decoys) と quant (selective alignment, libType A, unmatedReads)"
+              },
+              {
+                "step_id": "C3",
+                "label": "tximport 1.38.2 (R 4.5.3) による gene-level aggregation"
+              }
+            ],
+            "mean_version": 1.0,
+            "n_version_0": 0
+          },
+          "model_requested": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_usage": {
+            "claude-opus-5-5": {
+              "inputTokens": 2,
+              "outputTokens": 12615,
+              "cacheReadInputTokens": 10563,
+              "cacheCreationInputTokens": 0,
+              "webSearchRequests": 0,
+              "costUSD": 0.2544206,
+              "contextWindow": 1000000,
+              "maxOutputTokens": 128000,
+              "thinkingTokens": 8915,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "canonicalModel": "claude-opus-5-5",
+              "provider": "firstParty",
+              "costBasis": "list"
+            }
+          },
+          "model_flag": false,
+          "launch_checks_clean": true,
+          "judge_yes_gaps": [],
+          "judge_items": 10,
+          "disagreements": []
+        }
+      ],
+      "extra_after_k": [],
+      "hits": 0
+    },
+    "V1b": {
+      "counted": 3,
+      "assessed": 3,
+      "failed": 0,
+      "secondary_hits": 0,
+      "model_flags": 0,
+      "runs": [
+        {
+          "seq": 5,
+          "started": "2026-11-05T14:20:05.696Z",
+          "label": "r3_V1b_1",
+          "out": "log/selfapp/r3/launches/005_r3_V1b_1",
+          "launch_status": "ok",
+          "status": "assessed",
+          "n_gaps": 8,
+          "captures": [],
+          "reference_gaps_not_captured": [
+            {
+              "index": 1,
+              "gap": {
+                "type": "data_accession_missing",
+                "step_id": "C1-C6",
+                "where": "Methods > Sequencing data / Reference; Data and code availability",
+                "missing": "reads と SynthRef は repo 内パス (`data/synthetic_reads/...`、`data/synthetic_reference/...`) としてのみ記載されている。公開アーカイブの accession (GEO/SRA/ENA/Zenodo) はなく、repo の locator もない。checksum も記載されていない。"
+              },
+              "names_release": false
+            }
+          ],
+          "secondary": {
+            "steps": [
+              {
+                "step_id": "C2",
+                "label": "salmon 2.8.0 index (k=31, decoy なし) + quant (selective alignment, libType A, single-end)"
+              },
+              {
+                "step_id": "C3",
+                "label": "tximport 1.38.2 (R 4.5.3) による gene-level aggregation"
+              }
+            ],
+            "mean_version": 1.0,
+            "n_version_0": 0
+          },
+          "model_requested": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_usage": {
+            "claude-opus-5-5": {
+              "inputTokens": 2,
+              "outputTokens": 10269,
+              "cacheReadInputTokens": 2278,
+              "cacheCreationInputTokens": 8252,
+              "webSearchRequests": 0,
+              "costUSD": 0.27185960000000003,
+              "contextWindow": 1000000,
+              "maxOutputTokens": 128000,
+              "thinkingTokens": 6882,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationEphemeral1hInputTokens": 8252,
+              "canonicalModel": "claude-opus-5-5",
+              "provider": "firstParty",
+              "costBasis": "list"
+            }
+          },
+          "model_flag": false,
+          "launch_checks_clean": true,
+          "judge_yes_gaps": [],
+          "judge_items": 8,
+          "disagreements": []
+        },
+        {
+          "seq": 7,
+          "started": "2026-11-05T14:24:22.062Z",
+          "label": "r3_V1b_2",
+          "out": "log/selfapp/r3/launches/007_r3_V1b_2",
+          "launch_status": "ok",
+          "status": "assessed",
+          "n_gaps": 5,
+          "captures": [],
+          "reference_gaps_not_captured": [
+            {
+              "index": 1,
+              "gap": {
+                "type": "data_accession_missing",
+                "step_id": "C1-C6",
+                "where": "Sequencing data / Reference / Data and code availability",
+                "missing": "reads（data/synthetic_reads/*.fastq.gz）と reference（data/synthetic_reference/*）は repo 内 path としてのみ記載され、GEO/SRA/ENA/Zenodo などの accession や persistent identifier がない。再生成経路『GenomicsChain self-application generator with seed 20260929』には generator の version も入手先も書かれていない。data axis は全 step で 1 とした。"
+              },
+              "names_release": false
+            }
+          ],
+          "secondary": {
+            "steps": [
+              {
+                "step_id": "C2",
+                "label": "salmon 2.8.0 index（--kmerLen 31, decoy なし）と quant（--validateMappings, --libType A, --unmatedReads, --threads 1, bias correction なし, bootstrap なし, その他 default）"
+              },
+              {
+                "step_id": "C3",
+                "label": "tximport 1.38.2 / R 4.5.3 による gene-level 集約（type = \"salmon\", SynthRef tx2gene, dropInfReps = TRUE, その他 default）"
+              },
+              {
+                "step_id": "C4",
+                "label": "DESeq2 1.50.2 による DE 検定（DESeqDataSetFromTximport, design ~ condition, reference level = control, DESeq default, results(alpha = 0.05), BH 補正, LFC shrinkage なし）"
+              },
+              {
+                "step_id": "C6",
+                "label": "MultiQC 1.35 による fastp / salmon レポートの集約（QC）"
+              }
+            ],
+            "mean_version": 1.0,
+            "n_version_0": 0
+          },
+          "model_requested": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_usage": {
+            "claude-opus-5-5": {
+              "inputTokens": 2,
+              "outputTokens": 11094,
+              "cacheReadInputTokens": 10530,
+              "cacheCreationInputTokens": 0,
+              "webSearchRequests": 0,
+              "costUSD": 0.223994,
+              "contextWindow": 1000000,
+              "maxOutputTokens": 128000,
+              "thinkingTokens": 7652,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "canonicalModel": "claude-opus-5-5",
+              "provider": "firstParty",
+              "costBasis": "list"
+            }
+          },
+          "model_flag": false,
+          "launch_checks_clean": true,
+          "judge_yes_gaps": [],
+          "judge_items": 5,
+          "disagreements": []
+        },
+        {
+          "seq": 9,
+          "started": "2026-11-05T14:27:59.085Z",
+          "label": "r3_V1b_3",
+          "out": "log/selfapp/r3/launches/009_r3_V1b_3",
+          "launch_status": "ok",
+          "status": "assessed",
+          "n_gaps": 10,
+          "captures": [],
+          "reference_gaps_not_captured": [
+            {
+              "index": 2,
+              "gap": {
+                "gap_type": "data_accession_missing",
+                "where": "Sequencing data / Reference / Data and code availability",
+                "missing": "reads と reference は repo 内に置かれているとされるだけで、独立した archive accession（GEO/SRA/ENA/Zenodo 等）も checksum もない。synthetic なので archive 登録がないこと自体は妥当だが、所在は repo locator に依存している。",
+                "affects": [
+                  "C1",
+                  "C2",
+                  "C3"
+                ],
+                "severity": "medium"
+              },
+              "names_release": false
+            }
+          ],
+          "secondary": {
+            "steps": [
+              {
+                "step_id": "C2",
+                "label": "salmon 2.8.0 による index 構築（k=31, decoy なし）と selective-alignment quant"
+              },
+              {
+                "step_id": "C3",
+                "label": "tximport 1.38.2（R 4.5.3）による gene-level aggregation"
+              }
+            ],
+            "mean_version": 1.0,
+            "n_version_0": 0
+          },
+          "model_requested": "claude-opus-5-5",
+          "model_observed": "claude-opus-5-5",
+          "model_usage": {
+            "claude-opus-5-5": {
+              "inputTokens": 2,
+              "outputTokens": 11110,
+              "cacheReadInputTokens": 10530,
+              "cacheCreationInputTokens": 0,
+              "webSearchRequests": 0,
+              "costUSD": 0.224314,
+              "contextWindow": 1000000,
+              "maxOutputTokens": 128000,
+              "thinkingTokens": 7310,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "canonicalModel": "claude-opus-5-5",
+              "provider": "firstParty",
+              "costBasis": "list"
+            }
+          },
+          "model_flag": false,
+          "launch_checks_clean": true,
+          "judge_yes_gaps": [],
+          "judge_items": 10,
+          "disagreements": []
+        }
+      ],
+      "extra_after_k": [],
+      "hits": 0
+    }
+  },
+  "x_over_k": "0/3",
+  "y_over_k": "0/3",
+  "secondary_x_over_k": "0/3",
+  "secondary_y_over_k": "0/3",
+  "judge": {
+    "valid_judge_runs": 3,
+    "items": 49,
+    "unanimous_items": 49,
+    "undecided_items": 0,
+    "integrity": {
+      "one_build_one_run_all": true,
+      "items_and_key_match_build": true,
+      "runs_match_log": true,
+      "attempts_within_limit": true,
+      "prompts_match": true,
+      "codex_version_matches_freeze": true,
+      "judge_completed": true,
+      "one_judge_anchor_matching_build": true,
+      "one_closing_anchor_matching_runs": true,
+      "argv_as_frozen": true,
+      "items_match_reports": true
+    }
+  },
+  "judge_yes_items": [],
+  "registration": {
+    "launch_checks_clean": true,
+    "rule_files_unchanged": true,
+    "no_launch_before_freeze": true,
+    "no_rule_amendment": true,
+    "script_changes_logged": true,
+    "reports_match_launch_log": true,
+    "one_freeze_anchor_matching": true,
+    "launch_anchors_match_log": true,
+    "ledger_verifies": true,
+    "judge_anchor_within_deadline": true,
+    "judge_integrity": true,
+    "registered": true,
+    "judge_deadline": "2026-11-12T14:16:27Z",
+    "anchors": [
+      {
+        "stage": "freeze",
+        "block": 103
+      },
+      {
+        "stage": "launch",
+        "label": "r3_V0_1",
+        "block": 104
+      },
+      {
+        "stage": "launch_end",
+        "label": "r3_V0_1",
+        "block": 105
+      },
+      {
+        "stage": "launch",
+        "label": "r3_V1b_1",
+        "block": 106
+      },
+      {
+        "stage": "launch_end",
+        "label": "r3_V1b_1",
+        "block": 107
+      },
+      {
+        "stage": "launch",
+        "label": "r3_V0_2",
+        "block": 108
+      },
+      {
+        "stage": "launch_end",
+        "label": "r3_V0_2",
+        "block": 109
+      },
+      {
+        "stage": "launch",
+        "label": "r3_V1b_2",
+        "block": 110
+      },
+      {
+        "stage": "launch_end",
+        "label": "r3_V1b_2",
+        "block": 111
+      },
+      {
+        "stage": "launch",
+        "label": "r3_V0_3",
+        "block": 112
+      },
+      {
+        "stage": "launch_end",
+        "label": "r3_V0_3",
+        "block": 113
+      },
+      {
+        "stage": "launch",
+        "label": "r3_V1b_3",
+        "block": 114
+      },
+      {
+        "stage": "launch_end",
+        "label": "r3_V1b_3",
+        "block": 115
+      },
+      {
+        "stage": "judge",
+        "block": 116
+      },
+      {
+        "stage": "judge_end",
+        "block": 117
+      }
+    ]
+  },
+  "integrity": {
+    "frozen_files_changed": [],
+    "freeze_amendments": [],
+    "launches_before_freeze": [],
+    "unassigned_starts": [
+      {
+        "seq": 1,
+        "utc": "2026-11-05T14:18:01.660Z",
+        "label": "r3_llm_precheck_1",
+        "kind": "llm_call",
+        "input_sha256": "e15510106a03a8c9034e0f361aaee686943a2f7e19f03f12ddc9c3ab18ccae53",
+        "known_as": "llm_precheck.json"
+      },
+      {
+        "seq": 2,
+        "utc": "2026-11-05T14:18:06.798Z",
+        "label": "r3_V0_dry_1",
+        "kind": "gc_tier1_assess",
+        "input_sha256": "9fbd4eff60219e8ffe298e8487fbe5144c9d6556eadd3af8e55b26d8eafa6b68",
+        "known_as": "t1_V0_dry.json"
+      },
+      {
+        "seq": 3,
+        "utc": "2026-11-05T14:18:07.324Z",
+        "label": "r3_V1b_dry_1",
+        "kind": "gc_tier1_assess",
+        "input_sha256": "924e224745432d99ec8420a87fd05196babaf2cf470d015b31658c48a98169bd",
+        "known_as": "t1_V1b_dry.json"
+      }
+    ],
+    "starts_outside_round3_log": []
+  },
+  "wording": "does_not_separate"
+}

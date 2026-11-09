@@ -1,0 +1,378 @@
+{
+  "unit": "E-25",
+  "started_at": "2026-10-13T02:55:18Z",
+  "work": "/var/folders/s_/c7j0s02972v8vpzvd2vlwnnm0000gn/T/kc-r2-e25-20261013-25227-kqws3k",
+  "port": 18081,
+  "kairos_chain_gem": "3.92.0",
+  "ruby": "3.4.10",
+  "source": {
+    "commit": "809151618f2b4e06bdd279be2ee6537c8e8e016c",
+    "git_archive_sha256": "bc076bfcf2c40720d6800c7de7d9f8cd4c17aa0293c4348dac391a53f91427ed"
+  },
+  "installed": {
+    "genomicschain_core": "0.6.0",
+    "genomicschain_prov": "0.3.0",
+    "genomicschain_tier2": "0.4.2",
+    "hestia": "0.1.0",
+    "mmp": "1.0.0",
+    "synoptis": "0.1.0"
+  },
+  "submitter_pubkey": "ed25519:D_2XMCXLuZFS6nNMHzQqjA1C_xw8ZpQvazUy38CpgB0",
+  "server_pid": 25257,
+  "variants": {
+    "V0": {
+      "bundle": "log/selfapp/ddc_inputs_v1/bco/v0.json",
+      "bundle_sha256": "46e3a3512f06eb081c12e4997aa4348ea773f9d4aed8782f9f6d7d40051dff69",
+      "submit": {
+        "http": "HTTP 200",
+        "exit": 0,
+        "stderr": "",
+        "status": "recorded",
+        "recovered": false,
+        "synoptis_proof_id": "875daa97-1996-434f-959c-379c26a709cc",
+        "claim": "prov:prov-predicate-0.3.7:versioned:6/6:a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa:f52713d7e7a6fa5fc99797afec8ef0f632b9aaf25bb931d63c0d49111481df44"
+      },
+      "status_ok": true,
+      "claim_ok": true,
+      "manifest_fields": {
+        "record_type": {
+          "expected": "prov_attestation",
+          "recorded": "prov_attestation",
+          "ok": true
+        },
+        "record_version": {
+          "expected": "0.3",
+          "recorded": "0.3",
+          "ok": true
+        },
+        "trust_tier": {
+          "expected": "self_reported",
+          "recorded": "self_reported",
+          "ok": true
+        },
+        "admission_rule": {
+          "expected": "prov-admission-0.2",
+          "recorded": "prov-admission-0.2",
+          "ok": true
+        },
+        "adapter_version": {
+          "expected": "prov-adapter-bco-0.4.0",
+          "recorded": "prov-adapter-bco-0.4.0",
+          "ok": true
+        },
+        "predicate_version": {
+          "expected": "prov-predicate-0.3.7",
+          "recorded": "prov-predicate-0.3.7",
+          "ok": true
+        },
+        "pin_strength_version": {
+          "expected": "pin-strength-0.1.0",
+          "recorded": "pin-strength-0.1.0",
+          "ok": true
+        },
+        "bundle_digest": {
+          "expected": "a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa",
+          "recorded": "a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa",
+          "ok": true
+        },
+        "grade_overall": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "grade_inputs": {
+          "expected": "immutable",
+          "recorded": "immutable",
+          "ok": true
+        },
+        "grade_software": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "grade_container": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "grade_environment": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "grade_workflow": {
+          "expected": "immutable",
+          "recorded": "immutable",
+          "ok": true
+        },
+        "grade_runtime": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "stages_total": {
+          "expected": 6,
+          "recorded": 6,
+          "ok": true
+        },
+        "stages_with_own_environment": {
+          "expected": 6,
+          "recorded": 6,
+          "ok": true
+        },
+        "inputs_total": {
+          "expected": 10,
+          "recorded": 10,
+          "ok": true
+        },
+        "inputs_with_checksum": {
+          "expected": 10,
+          "recorded": 10,
+          "ok": true
+        },
+        "outputs_total": {
+          "expected": 1,
+          "recorded": 1,
+          "ok": true
+        },
+        "outputs_with_checksum": {
+          "expected": 1,
+          "recorded": 1,
+          "ok": true
+        },
+        "zk_receipts": {
+          "expected": [],
+          "recorded": [],
+          "ok": true
+        },
+        "zk_verification": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        },
+        "platform_cpu_architecture": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        },
+        "platform_os_name": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        },
+        "platform_os_release": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        }
+      },
+      "manifest_fields_ok": true,
+      "not_checked_ok": true,
+      "ttl": 3153600000,
+      "ttl_ok": true,
+      "resubmission": {
+        "synoptis_proof_id": "875daa97-1996-434f-959c-379c26a709cc",
+        "recovered": true,
+        "proofs_after_first": 1,
+        "proofs_after_again": 1
+      },
+      "resubmission_ok": true,
+      "verify": {
+        "exit": 0,
+        "result_line": "proof: 875daa97-1996-434f-959c-379c26a709cc   result: consistent",
+        "not_ok_lines": []
+      },
+      "verify_ok": true,
+      "verify_after_edit": {
+        "exit": 1,
+        "result_line": "proof: 875daa97-1996-434f-959c-379c26a709cc   result: mismatch"
+      },
+      "verify_after_edit_ok": true,
+      "route_b": {
+        "grade_overall_ge_versioned": true,
+        "grade_inputs_immutable": true,
+        "outputs_with_checksum_ge_1": true,
+        "eligible": true
+      }
+    },
+    "V6": {
+      "bundle": "log/selfapp/ddc_inputs_v1/bco/v6.json",
+      "bundle_sha256": "532394497eccaa6b7245a55a7eaf4c7177af3976e8a8aeb9ba3dbd3b1ab05a5d",
+      "submit": {
+        "http": "HTTP 200",
+        "exit": 0,
+        "stderr": "",
+        "status": "recorded",
+        "recovered": false,
+        "synoptis_proof_id": "9891f6d4-7548-413f-bc3b-6c3cde0cf0ca",
+        "claim": "prov:prov-predicate-0.3.7:local_path:6/6:931efc160ae1610e04935bf389d5c2d5c076a4e0ade62333755bde8278158d71:c41b90ad1fb7e6d29a03a6a5aa142d490bae80dc4f4a5a73fd0afa31975c1fcb"
+      },
+      "status_ok": true,
+      "claim_ok": true,
+      "manifest_fields": {
+        "record_type": {
+          "expected": "prov_attestation",
+          "recorded": "prov_attestation",
+          "ok": true
+        },
+        "record_version": {
+          "expected": "0.3",
+          "recorded": "0.3",
+          "ok": true
+        },
+        "trust_tier": {
+          "expected": "self_reported",
+          "recorded": "self_reported",
+          "ok": true
+        },
+        "admission_rule": {
+          "expected": "prov-admission-0.2",
+          "recorded": "prov-admission-0.2",
+          "ok": true
+        },
+        "adapter_version": {
+          "expected": "prov-adapter-bco-0.4.0",
+          "recorded": "prov-adapter-bco-0.4.0",
+          "ok": true
+        },
+        "predicate_version": {
+          "expected": "prov-predicate-0.3.7",
+          "recorded": "prov-predicate-0.3.7",
+          "ok": true
+        },
+        "pin_strength_version": {
+          "expected": "pin-strength-0.1.0",
+          "recorded": "pin-strength-0.1.0",
+          "ok": true
+        },
+        "bundle_digest": {
+          "expected": "931efc160ae1610e04935bf389d5c2d5c076a4e0ade62333755bde8278158d71",
+          "recorded": "931efc160ae1610e04935bf389d5c2d5c076a4e0ade62333755bde8278158d71",
+          "ok": true
+        },
+        "grade_overall": {
+          "expected": "local_path",
+          "recorded": "local_path",
+          "ok": true
+        },
+        "grade_inputs": {
+          "expected": "local_path",
+          "recorded": "local_path",
+          "ok": true
+        },
+        "grade_software": {
+          "expected": "floating",
+          "recorded": "floating",
+          "ok": true
+        },
+        "grade_container": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "grade_environment": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "grade_workflow": {
+          "expected": "floating",
+          "recorded": "floating",
+          "ok": true
+        },
+        "grade_runtime": {
+          "expected": "versioned",
+          "recorded": "versioned",
+          "ok": true
+        },
+        "stages_total": {
+          "expected": 6,
+          "recorded": 6,
+          "ok": true
+        },
+        "stages_with_own_environment": {
+          "expected": 6,
+          "recorded": 6,
+          "ok": true
+        },
+        "inputs_total": {
+          "expected": 10,
+          "recorded": 10,
+          "ok": true
+        },
+        "inputs_with_checksum": {
+          "expected": 0,
+          "recorded": 0,
+          "ok": true
+        },
+        "outputs_total": {
+          "expected": 1,
+          "recorded": 1,
+          "ok": true
+        },
+        "outputs_with_checksum": {
+          "expected": 0,
+          "recorded": 0,
+          "ok": true
+        },
+        "zk_receipts": {
+          "expected": [],
+          "recorded": [],
+          "ok": true
+        },
+        "zk_verification": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        },
+        "platform_cpu_architecture": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        },
+        "platform_os_name": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        },
+        "platform_os_release": {
+          "expected": null,
+          "recorded": null,
+          "ok": true
+        }
+      },
+      "manifest_fields_ok": true,
+      "not_checked_ok": true,
+      "ttl": 3153600000,
+      "ttl_ok": true,
+      "resubmission": {
+        "synoptis_proof_id": "9891f6d4-7548-413f-bc3b-6c3cde0cf0ca",
+        "recovered": true,
+        "proofs_after_first": 2,
+        "proofs_after_again": 2
+      },
+      "resubmission_ok": true,
+      "verify": {
+        "exit": 0,
+        "result_line": "proof: 9891f6d4-7548-413f-bc3b-6c3cde0cf0ca   result: consistent",
+        "not_ok_lines": []
+      },
+      "verify_ok": true,
+      "verify_after_edit": {
+        "exit": 1,
+        "result_line": "proof: 9891f6d4-7548-413f-bc3b-6c3cde0cf0ca   result: mismatch"
+      },
+      "verify_after_edit_ok": true,
+      "route_b": {
+        "grade_overall_ge_versioned": false,
+        "grade_inputs_immutable": false,
+        "outputs_with_checksum_ge_1": false,
+        "eligible": false
+      }
+    }
+  },
+  "route_b_ok": true,
+  "all_expectations_hold": true,
+  "finished_at": "2026-10-13T02:55:21Z",
+  "server_note": "anchor server pid 25257 left running on 127.0.0.1:18081; stop it with kill 25257"
+}

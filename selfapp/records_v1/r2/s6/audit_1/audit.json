@@ -1,0 +1,10 @@
+{
+  "events": "log/selfapp/r2/s6/codex_1/events.jsonl",
+  "events_sha256": "550d10c72d054e51e32ad84c4970d6f83ccdf984c9db60133f881dd289382b9b",
+  "commands": 28,
+  "network_touching": 9,
+  "allowed_gem_installs": 9,
+  "flagged": [],
+  "blinding_held": true,
+  "rule": "design §14: only `gem install <name> -v <version>` may touch the network; the check reads recorded commands only and cannot see what the model already knew"
+}

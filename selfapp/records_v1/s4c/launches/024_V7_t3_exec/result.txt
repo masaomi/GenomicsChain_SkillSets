@@ -1,0 +1,177 @@
+{
+  "status": "executed",
+  "execution_verdict": "completed",
+  "comparison_verdict": "match_exact",
+  "run_count": 2,
+  "trust_tier": "self_reported",
+  "verdict_result": {
+    "subject_ref": "selfapp://synthetic_rnaseq_v1/V7",
+    "jobspec_digest": "e20c689aa0814c684fab3861aa4a4f23d6e13b6f255c268c742434ee930f3a20",
+    "execution_verdict": "completed",
+    "comparison_verdict": "match_exact",
+    "environment_provenance": "declared_container",
+    "inputs_provenance": "operator_supplied",
+    "run_count": 2,
+    "self_consistency": {
+      "runs": 2,
+      "all_identical": false,
+      "comparator_id": "exact_sha256",
+      "run_result_hashes": [
+        "5c3c67e35537fcbb8840cad9294b58f1fc9f32f6dc00e8497ea36bbbb5654981",
+        "474efc4c6419576361afe57e1ce1f91d4954a01224c4ca822e93e053c9edd463"
+      ],
+      "variation": "same_environment",
+      "first_divergence": {
+        "kind": "run_to_run_mismatch",
+        "run_index": 1,
+        "first_run_hash": "5c3c67e35537fcbb8840cad9294b58f1fc9f32f6dc00e8497ea36bbbb5654981",
+        "diverging_hash": "474efc4c6419576361afe57e1ce1f91d4954a01224c4ca822e93e053c9edd463"
+      }
+    },
+    "trust_tier": "self_reported",
+    "result_hash": "5c3c67e35537fcbb8840cad9294b58f1fc9f32f6dc00e8497ea36bbbb5654981",
+    "backend_result_hash": null,
+    "container_digest": null,
+    "expected_output_sha256": "22fe3ff699a91e4ded9a3f58fc0996b95c9bff817c294e0421f2fda68e02508a",
+    "expected_output_source": "paper_declared",
+    "expected_output_validated_by": null,
+    "expected_output_source_citation": "supplementary table S1",
+    "expected_output_target": "file:results/synthetic_supplementary_table_S1.tsv",
+    "comparator_id": "exact_sha256",
+    "comparator_version": "0.2.0",
+    "backend_id": "local",
+    "output_files": [
+      {
+        "sha256": "8b9c5b2e982e9c698c762c0d186f2175fccd45528749d4b787742815a310112a",
+        "relative_path": "Dockerfile",
+        "size_bytes": 765
+      },
+      {
+        "sha256": "e8b81d924ef6b1c59a8fa43cb65b39cfaf750ee4c58526adfa363c722f4ec8d0",
+        "relative_path": "README.md",
+        "size_bytes": 2048
+      },
+      {
+        "sha256": "fd6e281976cd479c6a6a3dd16fa9a37641424302fa5e0313614a32a927d8513c",
+        "relative_path": "Snakefile",
+        "size_bytes": 4389
+      },
+      {
+        "sha256": "da4f8ea2f6ef3a200a640b3b9c7539b2cb4118de9bc55d02b395277258c4c2e8",
+        "relative_path": "config/config.yaml",
+        "size_bytes": 479
+      },
+      {
+        "sha256": "b85a1bb515ef8a9d1539620bf128328edc1b2f3f8d23e9a48cf2195360175506",
+        "relative_path": "config/samples.tsv",
+        "size_bytes": 246
+      },
+      {
+        "sha256": "dcfada552e7bec319a01324a98c4c33bcb47ba22917cd45fa7c00d8b7fa0c0fa",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz",
+        "size_bytes": 3850437
+      },
+      {
+        "sha256": "20054ab92b6e5a691334470c6afae3bfca4d7d4c8b487ab2808b48c35d8c0354",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S02.fastq.gz",
+        "size_bytes": 3645061
+      },
+      {
+        "sha256": "129d9b13f690f6a89bc92202f5b0a0e485bee7cd9d268060854abba1b13f480c",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S03.fastq.gz",
+        "size_bytes": 3473169
+      },
+      {
+        "sha256": "02ff06063bbed749baffd61fc7431a50058e85c69a08533bbd136ad6eff82208",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S04.fastq.gz",
+        "size_bytes": 3960339
+      },
+      {
+        "sha256": "2a15db001d638d2b06b6d6ecea5256e5589f986f086c7eece4c02803491c8537",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S05.fastq.gz",
+        "size_bytes": 3641261
+      },
+      {
+        "sha256": "1acd8a49ba58aa86cfd03c597e8c8e43b7c341ab94f6268ef9974a1156ede1d9",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S06.fastq.gz",
+        "size_bytes": 2928459
+      },
+      {
+        "sha256": "dca431220053e2e34b03634e458528273ce22b43e5bc1a9615ab3c8367c94107",
+        "relative_path": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa",
+        "size_bytes": 564723
+      },
+      {
+        "sha256": "986658534900139eb818b2dac784ab977ece458688585c44fa3eb24e2f41a30d",
+        "relative_path": "data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv",
+        "size_bytes": 6767
+      },
+      {
+        "sha256": "1a138671d680d0207ab1b9680ac9e329e745cb0a2ae0c51c8a55c0ffe9bf7226",
+        "relative_path": "envs/rnaseq.lock",
+        "size_bytes": 30474
+      },
+      {
+        "sha256": "2e7f9b559ebb42cf0de1fdfe6c3878e4bd829e017f610801d4db9b0cebaa3cd0",
+        "relative_path": "envs/rnaseq.yml",
+        "size_bytes": 459
+      },
+      {
+        "sha256": "9260c2b65153ac6a5b877792bbbe0df7ed722bdf24926739dce40633680f121f",
+        "relative_path": "logs/multiqc.log",
+        "size_bytes": 672
+      },
+      {
+        "sha256": "22fe3ff699a91e4ded9a3f58fc0996b95c9bff817c294e0421f2fda68e02508a",
+        "relative_path": "results/synthetic_supplementary_table_S1.tsv",
+        "size_bytes": 14167
+      },
+      {
+        "sha256": "6cc0e115a37d56661e33874a67ab3f7b594e2a37ea81306e937ff7fe43136b70",
+        "relative_path": "scripts/deseq2.R",
+        "size_bytes": 1954
+      },
+      {
+        "sha256": "f3fdff9e4aaf308ca998c3a89a7f58638a6a1952096396a586c3554a48b56b8d",
+        "relative_path": "scripts/tximport.R",
+        "size_bytes": 740
+      }
+    ]
+  },
+  "expected_output": {
+    "target": "file:results/synthetic_supplementary_table_S1.tsv",
+    "sha256": "22fe3ff699a91e4ded9a3f58fc0996b95c9bff817c294e0421f2fda68e02508a",
+    "source": "paper_declared",
+    "source_citation": "supplementary table S1"
+  },
+  "self_consistency": {
+    "runs": 2,
+    "all_identical": false,
+    "comparator_id": "exact_sha256",
+    "run_result_hashes": [
+      "5c3c67e35537fcbb8840cad9294b58f1fc9f32f6dc00e8497ea36bbbb5654981",
+      "474efc4c6419576361afe57e1ce1f91d4954a01224c4ca822e93e053c9edd463"
+    ],
+    "variation": "same_environment",
+    "first_divergence": {
+      "kind": "run_to_run_mismatch",
+      "run_index": 1,
+      "first_run_hash": "5c3c67e35537fcbb8840cad9294b58f1fc9f32f6dc00e8497ea36bbbb5654981",
+      "diverging_hash": "474efc4c6419576361afe57e1ce1f91d4954a01224c4ca822e93e053c9edd463"
+    }
+  },
+  "jobspec_json": "{\"data\":{},\"env\":{\"container_image\":\"synthetic-rnaseq:1.0\",\"container_image_id\":\"sha256:004c13e8611f445b5be24dcac9749edd0a38a0aa136a0642a88c9ee7ee236504\"},\"pipeline\":{\"command\":[\"bash\",\"-c\",\"docker run --rm --platform linux/amd64 -v \\\"$PWD\\\":/work -w /work synthetic-rnaseq:1.0 snakemake --cores 1\"],\"step_source\":\"snakefile\",\"workdir\":\"/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s4c/tier3_work/V7_run1\"},\"subject_ref\":\"selfapp://synthetic_rnaseq_v1/V7\"}",
+  "backend": {
+    "id": "local",
+    "attestation_kind": "self_reported_hash",
+    "reported_status": "exit=0",
+    "exit_code": 0,
+    "reports_own_result_hash": false
+  },
+  "establishes": "The pipeline ran to completion 2 time(s) in the container image the authors declared. The 2 runs did NOT all produce the same result. The result matched the declared target exactly.",
+  "notes": [
+    "Runs disagreed under exact_sha256. Check first_divergence before concluding the pipeline is nondeterministic: byte-identical content inside an archive container whose header carries a timestamp also lands here (measured with fastqc, 2026-08-14).",
+    "Backend reported no independent result hash, so the divergence check did not run. It witnesses transport integrity only, never that a run occurred."
+  ],
+  "next_step": "Pass verdict_result + jobspec_json + expected_output (verbatim, omit if absent) to gc_tier3_submit together with a signed operator envelope."
+}

@@ -1,0 +1,39 @@
+bundle digest: a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa
+proof: 875daa97-1996-434f-959c-379c26a709cc   result: consistent
+
+CONFIRMED here, from the bundle and the record:
+  [ok] bundle digest (kairos-sorted-json-0.1) a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa = the record's a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa
+  [ok] envelope subject_ref names this bundle
+  [ok] evidence.manifest_body_sha256 matches the manifest it carries
+  [ok] envelope submitter_pubkey = manifest.operator.pubkey
+  [ok] submission_key rebuilt from the signed fields
+  [ok] claim rebuilt: prov:prov-predicate-0.3.7:versioned:6/6:a95e886ad56a045b49f8f0ca78faf9dd7bd34a14bfd10c405b0a4d61ac97aeaa:f52713d7e7a6fa5fc99797afec8ef0f632b9aaf25bb931d63c0d49111481df44
+  [ok] the submitter's ed25519 signature verifies under the key given (ed25519:D_2XMCXLuZFS6nNMHzQqjA1C_xw8ZpQvazUy38CpgB0)
+  [ok] grade versioned and every signed count re-derived from the bundle
+  [ok] the anchor's signature verifies under the key given: timestamp, ttl, subject_ref, claim and evidence are as the anchor signed them
+    stages 6, of which 6 declare their own environment
+    software 10 (immutable 2 / versioned 8); inputs 10, 10 with a checksum; outputs 1, 1 with a checksum
+    platform as stated in the bundle: not stated
+    zk receipts declared: 0
+
+THE ANCHOR SAYS (not checked by this tool unless marked confirmed):
+  - witnessed at 2026-10-13T02:55:21Z by attester d389877b2d4d339d (confirmed with the anchor key given)
+  - freshness: within its TTL (3153600000 s from 2026-10-13T02:55:21Z)
+  - revoked: the anchor says it has not revoked this proof (always anchor-reported: revocation is outside the signature)
+  - chain_tip_hash 0000000000000000000000000000000000000000000000000000000000000000: the anchor says it checked the submitter saw a fresh ledger tip; not verified here
+  - admission rule prov-admission-0.2: issued at any grade, the grade carried as computed, with every declared zk receipt verified and bound to its step
+
+NOT CHECKED by anyone (the record's not_checked):
+  - whether the locators in the bundle can still be fetched
+  - whether the bundle describes the run truthfully (the producer and enricher are believed)
+  - whether the bundle conforms to the BCO schema
+  - whether the checksums written in the bundle are correct (they are counted as written)
+  - which reference genome was used (a name guess is not recorded)
+  - which random seed was used (a name guess is not recorded)
+  - whether the CPU architecture and OS the bundle states are true
+  - what the ZK guest program computes (the image ID names a program, not its meaning)
+  - whether the inputs a ZK receipt binds are the raw data
+  - whether the outputs are correct, or whether a rebuild gives the same outputs (Tier 3)
+
+A ZK receipt shows only that the named steps were computed correctly from the recorded inputs. It covers only those steps and does not show that the recorded inputs are the raw data.
+GenomicsChain guarantees its own procedure and record only. A Tier 3 record is a dated observation that the declared result was reached that day, not a promise of future reproduction.

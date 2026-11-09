@@ -1,0 +1,17 @@
+{
+  "what": "Tier 4 stage 1: the computation the draft declares (tier4_acceptance_v1.json stage_1.reversion_check)",
+  "declared_at": "2026-10-03T12:24:54.931Z",
+  "draft": "docs/preprint/genomicschain_tiers_preprint_20261003_v0_2/preprint.md",
+  "draft_sha256": "7c622589ca27cd15cd2161c64534a02ec9ec584e7e5d3934711771bef21a176e",
+  "section": "8.4",
+  "citation": "GenomicsChain tiers preprint, working draft v0.2 (2026-10-03), section 8.4, Table 8.4",
+  "target": "file:results/verdict_table.tsv",
+  "table_sha256": "cb670b07de56c9da7ea4818257cd87a7ae8b5e365eadb93f76b10e31a6cb6105",
+  "computation": {
+    "harness": "scripts/selfapp/ddc_harness.rb at 549accc",
+    "table": "scripts/selfapp/verdict_table.rb at 15d0656",
+    "bundle_inputs_manifest_sha256": "1bbd266757adcced6a66ab7ea270df2a7ce893fa5d75eb948983a9a7dbe93d7a",
+    "checker_packages_tree_sha256": "604dc51a241bb3e07f7d2b8bb654f807f2721287bd9a8d331df43c9391436628"
+  },
+  "declared_by": "main context (not the stage-1 distiller)"
+}

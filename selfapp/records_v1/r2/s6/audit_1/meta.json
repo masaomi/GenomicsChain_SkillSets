@@ -1,0 +1,17 @@
+{
+  "step": "audit",
+  "n": 1,
+  "started_at": "2026-10-13T02:59:12.546Z",
+  "script_sha256": "a5e777f25c053043372a8fcc23c0270580a92aa7e48d3850e944f62319970424",
+  "audit": {
+    "events": "log/selfapp/r2/s6/codex_1/events.jsonl",
+    "events_sha256": "550d10c72d054e51e32ad84c4970d6f83ccdf984c9db60133f881dd289382b9b",
+    "commands": 28,
+    "network_touching": 9,
+    "allowed_gem_installs": 9,
+    "blinding_held": true,
+    "rule": "design §14: only `gem install <name> -v <version>` may touch the network; the check reads recorded commands only and cannot see what the model already knew",
+    "flagged_count": 0
+  },
+  "finished_at": "2026-10-13T02:59:12.547Z"
+}

@@ -1,0 +1,5 @@
+Carry out /given/BUILD.md in this container. It is the complete task; read it first and follow it exactly.
+
+Work in /build. When you are done, reply with a short summary: what you did, whether every result
+required by BUILD.md was reached, and every point where BUILD.md was silent or wrong and what you
+chose there. The same points must be in /build/BUILD_RECORD.md.

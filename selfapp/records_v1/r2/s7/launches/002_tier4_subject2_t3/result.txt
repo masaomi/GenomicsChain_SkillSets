@@ -1,0 +1,141 @@
+{
+  "status": "executed",
+  "execution_verdict": "completed",
+  "comparison_verdict": "match_exact",
+  "run_count": 1,
+  "trust_tier": "self_reported",
+  "verdict_result": {
+    "subject_ref": "selfapp://tier4/stage0/subject2",
+    "jobspec_digest": "85c33166e718853204fb16320acf731df2985f09c3afe054ad77796c13bd3241",
+    "execution_verdict": "completed",
+    "comparison_verdict": "match_exact",
+    "environment_provenance": "declared_container",
+    "inputs_provenance": "operator_supplied",
+    "run_count": 1,
+    "self_consistency": null,
+    "trust_tier": "self_reported",
+    "result_hash": "e011d404e580e94e493faa75c6afbec6f5ee637e91e3d62a0d6ad768cc15aeda",
+    "backend_result_hash": null,
+    "container_digest": null,
+    "expected_output_sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12",
+    "expected_output_source": "operator_supplied",
+    "expected_output_validated_by": null,
+    "expected_output_source_citation": "the reference record: original V0 pipeline applied to the second subject",
+    "expected_output_target": "file:results/synthetic_supplementary_table_S1.tsv",
+    "comparator_id": "exact_sha256",
+    "comparator_version": "0.2.0",
+    "backend_id": "local",
+    "output_files": [
+      {
+        "sha256": "b85a1bb515ef8a9d1539620bf128328edc1b2f3f8d23e9a48cf2195360175506",
+        "relative_path": "config/samples.tsv",
+        "size_bytes": 246
+      },
+      {
+        "sha256": "525a3c16fe31ba94e668b2bd351ff9821416597c2ab68b65815083dfe90fcfa0",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz",
+        "size_bytes": 4216324
+      },
+      {
+        "sha256": "536a6530684316a36936cd215ab91e6d2c21d4f0d6a72592d34926949c133297",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S02.fastq.gz",
+        "size_bytes": 3693520
+      },
+      {
+        "sha256": "f3df904bd4b07c5a1c871814352a3e8bdf43353033269a70913c39235b9b7fa3",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S03.fastq.gz",
+        "size_bytes": 3705426
+      },
+      {
+        "sha256": "f41910bdbea187fddbfe85eb3a841e91009812d46991fab0f782276430b00395",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S04.fastq.gz",
+        "size_bytes": 3660249
+      },
+      {
+        "sha256": "9a7a2a02d95ed6f6bfd17c98bd86cd64c0dbade5e537542b3b2ddcd25974f974",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S05.fastq.gz",
+        "size_bytes": 4166316
+      },
+      {
+        "sha256": "641adf34c8b8d37508e39b424502ce20f8c63b678575548aed22263b7e3249f0",
+        "relative_path": "data/synthetic_reads/synthetic_SYNTH-S06.fastq.gz",
+        "size_bytes": 2912181
+      },
+      {
+        "sha256": "1f8e687a50b27ef9493677508a979f4d80bde7439ffe5acf31130c89d0c0a157",
+        "relative_path": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa",
+        "size_bytes": 597461
+      },
+      {
+        "sha256": "eda8b83bbeef83c4bbbe077d6b2cb75f7dec96711c1c883672a890bfb9837a4f",
+        "relative_path": "data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv",
+        "size_bytes": 6311
+      },
+      {
+        "sha256": "29658e9444e9bd767734d3c8679280c2ee80542471421c6a9cd9606b52cd68b1",
+        "relative_path": "params.yaml",
+        "size_bytes": 489
+      },
+      {
+        "sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12",
+        "relative_path": "results/synthetic_supplementary_table_S1.tsv",
+        "size_bytes": 14167
+      },
+      {
+        "sha256": "1ffd22ed2bda8505ba113dbcf3d83adb5612a33dffeee1968e613c59ee555b9c",
+        "relative_path": "skill/SKILL.md",
+        "size_bytes": 7578
+      },
+      {
+        "sha256": "52081281c17237e6e3779892815ed6fcbc606aee4968f80ac3ae666266d12736",
+        "relative_path": "skill/Snakefile",
+        "size_bytes": 4060
+      },
+      {
+        "sha256": "00909107f2464d69a2de5e47f30c47cda4615086079f945ddaff95582ec8f054",
+        "relative_path": "skill/params.example.yaml",
+        "size_bytes": 698
+      },
+      {
+        "sha256": "a4981a8c6df5ae16c2e017749b6c89bb7ecda30452b248cc61e4e300aa304106",
+        "relative_path": "skill/params.schema.json",
+        "size_bytes": 3477
+      },
+      {
+        "sha256": "83d2e014f550de7249a02c2d6e367394facaccf61c1c8467c8ca1a23bf30ad1c",
+        "relative_path": "skill/provenance.json",
+        "size_bytes": 2720
+      },
+      {
+        "sha256": "aa01c5980dc9bff4f81ad1ca748388a902c9aa933ff8378f802c80e20bf2d9f9",
+        "relative_path": "skill/scripts/deseq2.R",
+        "size_bytes": 2792
+      },
+      {
+        "sha256": "5602383799a24d84175ca3674741288f23e6e60d92ddb568458963e389cab6ef",
+        "relative_path": "skill/scripts/tximport.R",
+        "size_bytes": 786
+      }
+    ]
+  },
+  "expected_output": {
+    "target": "file:results/synthetic_supplementary_table_S1.tsv",
+    "sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12",
+    "source": "operator_supplied",
+    "source_citation": "the reference record: original V0 pipeline applied to the second subject",
+    "validated_by": null
+  },
+  "jobspec_json": "{\"data\":{},\"env\":{\"container_image\":\"synthetic-rnaseq:1.0\",\"container_image_id\":\"sha256:004c13e8611f445b5be24dcac9749edd0a38a0aa136a0642a88c9ee7ee236504\"},\"pipeline\":{\"command\":[\"bash\",\"-c\",\"docker run --rm --platform linux/amd64 -v \\\"$PWD\\\":/work -w /work synthetic-rnaseq:1.0 snakemake --cores 1 --snakefile skill/Snakefile --configfile params.yaml\"],\"step_source\":\"snakefile\",\"workdir\":\"/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/r2/s7/tier3_work/subject2\"},\"subject_ref\":\"selfapp://tier4/stage0/subject2\"}",
+  "backend": {
+    "id": "local",
+    "attestation_kind": "self_reported_hash",
+    "reported_status": "exit=0",
+    "exit_code": 0,
+    "reports_own_result_hash": false
+  },
+  "establishes": "The pipeline ran to completion 1 time(s) in the container image the authors declared. The result matched the declared target exactly.",
+  "notes": [
+    "Backend reported no independent result hash, so the divergence check did not run. It witnesses transport integrity only, never that a run occurred."
+  ],
+  "next_step": "Pass verdict_result + jobspec_json + expected_output (verbatim, omit if absent) to gc_tier3_submit together with a signed operator envelope."
+}

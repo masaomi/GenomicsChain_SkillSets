@@ -1,0 +1,66 @@
+{
+  "what": "Bitcoin block attestation of the round-2 fixed set, checked after `ots upgrade` (timestamp boundary of selfapp/round2/expected.json rules.timestamp_boundary)",
+  "upgraded_at_utc": "2026-10-13T02:50Z (ots upgrade: Success! Timestamp complete)",
+  "checked_at_utc": "2026-10-13T02:51:47Z",
+  "file": "selfapp/round2/fixed_set.json",
+  "file_sha256": "af00a08df012ea160628f49e30a9717e6eb6c0994da5fc33f69b4af36b12938f",
+  "proof": {
+    "path": "selfapp/round2/fixed_set.json.ots",
+    "pending_sha256": "e04528a1f8b89c6540c02d912225cd36b940ddd9e692a79f6d5fa064222219c0",
+    "pending_commit": "5d77e4c",
+    "upgraded_sha256": "1d84d26b0d583433c6b773b4286c842f472dc283c3e5ad10b8ada592aee200cc",
+    "upgraded_bytes": 3984,
+    "client": "opentimestamps-client 0.7.2 (hash-pinned venv, log/selfapp/s3/ots_client/)",
+    "submitted_utc": "2026-10-12T17:28:36Z"
+  },
+  "method": "As round 1: attested messages taken from the upgraded proof with the client library (all_attestations(), BitcoinBlockHeaderAttestation, message byte-reversed to display order) and compared with merkle_root of the block at that height from two explorers (script /tmp/ots_check_r2/check.py, copied beside this record). `ots verify` not used: no Bitcoin node.",
+  "attestations": [
+    {
+      "calendar": "alice.btc.calendar.opentimestamps.org",
+      "height": 971126,
+      "block_hash": "0000000000000000000064400b574bdff620e4728df35e805650d0d360ba6044",
+      "merkle_root": "17bc26fc44a5c78ed9ee36b7198720237f504511b555bc7c2e83efc218b60cb8",
+      "header_time_utc": "2026-10-12T18:37:44Z",
+      "median_time_past_utc": "2026-10-12T17:34:37Z",
+      "merkle_root_matches": {
+        "mempool.space": true,
+        "blockstream.info": true
+      },
+      "block_hash_agrees": true
+    },
+    {
+      "calendar": "bob.btc.calendar.opentimestamps.org",
+      "height": 971130,
+      "block_hash": "000000000000000000015011b8741c77cd0c62cc7a60caaa3bbf977623106ab2",
+      "merkle_root": "fb32640c3379380801d1b26027ee2a3919393c5355c5b54ffdcd2ba46857092d",
+      "header_time_utc": "2026-10-12T19:12:05Z",
+      "median_time_past_utc": "2026-10-12T18:31:21Z",
+      "merkle_root_matches": {
+        "mempool.space": true,
+        "blockstream.info": true
+      },
+      "block_hash_agrees": true
+    },
+    {
+      "calendar": "btc.calendar.catallaxy.com",
+      "height": 971147,
+      "block_hash": "000000000000000000011c0cd41820a6be7717f1b96453c947fce566320ef4ce",
+      "merkle_root": "6fcaa88f0abb3ea95c8a591950da7b54246e7834513c22282a5a87e80538cb74",
+      "header_time_utc": "2026-10-12T22:38:46Z",
+      "median_time_past_utc": "2026-10-12T21:47:21Z",
+      "merkle_root_matches": {
+        "mempool.space": true,
+        "blockstream.info": true
+      },
+      "block_hash_agrees": true
+    }
+  ],
+  "no_bitcoin_attestation_yet": [
+    "finney.calendar.eternitywall.com"
+  ],
+  "earliest": {
+    "height": 971126,
+    "header_time_utc": "2026-10-12T18:37:44Z"
+  },
+  "boundary": "Reached at 2026-10-13T02:50Z (proof complete). No checker of C' had been launched against selfapp/ or log/selfapp/ddc_inputs_v1/ before this point (orchestrator statement; the e2e of 10-12 used other bundles)."
+}

@@ -1,0 +1,13 @@
+{
+  "corrects": [
+    "log/selfapp/s8/declaration.json computation.checker_packages_tree_sha256",
+    "log/selfapp/s8/args/declared_computation.json env.checker_packages_tree_sha256 (part of that run's jobspec)"
+  ],
+  "recorded_value": "604dc51a241bb3e07f7d2b8bb654f807f2721287bd9a8d331df43c9391436628",
+  "what_it_is": "tree hash of the whole .kairos/skillsets directory (every installed SkillSet), not of the five checker packages",
+  "correct_value": "6c6fbd44e5d69fcb329e87b2c5beabd7ad7f6976947dcae66e9f808a06afe0bd",
+  "correct_value_rule": "DdcCommon.tree_sha256(DdcCommon.package_files(root)) — the rule ddc_harness.rb records and the draft cites",
+  "effect": "label only: the Tier-3 comparison (the table sha256) does not read it; the declared run's own harness_out/environment.json records the correct value 6c6fbd44…",
+  "found_by": "the stage-1 distiller, reported 2026-10-03; confirmed by the main context",
+  "recorded_at": "2026-10-03T12:36:26.454Z"
+}

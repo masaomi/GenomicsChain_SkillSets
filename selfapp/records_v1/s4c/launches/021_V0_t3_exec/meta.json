@@ -1,0 +1,19 @@
+{
+  "seq": 21,
+  "label": "V0_t3_exec",
+  "kind": "gc_tier3_execute",
+  "started_at": "2026-10-03T06:22:17.098Z",
+  "input_file": "log/selfapp/s4c/args/t3_V0.json",
+  "input_sha256": "7f979b3e97145b900526b7b69a9e02955d86efdca0b1673e6a86658496f45be4",
+  "data_dir": "/Users/masa/forback/github/GenomicsChain_SkillSets/.kairos",
+  "launcher_sha256": "1ccc0683a2e58a51afec148dd6a84c25d17fd4900e79424633366cbf43e80b7d",
+  "ruby": "3.4.10",
+  "server_pid": 19298,
+  "server_info": {
+    "name": "kairos-chain",
+    "version": "3.88.0"
+  },
+  "result_sha256": "d1556dc743a474c5aaa1887b222316ae2c3b84e8fc2fa10be12f4bf02af65d31",
+  "finished_at": "2026-10-03T06:28:26.126Z",
+  "status": "ok"
+}

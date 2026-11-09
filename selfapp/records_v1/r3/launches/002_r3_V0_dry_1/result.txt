@@ -1,0 +1,19 @@
+{
+  "status": "dry_run",
+  "gates": "ok",
+  "would_commit": {
+    "rubric_hash": "4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1",
+    "assessed_at": "2026-11-04",
+    "funnel_stage": "stage1-prose-only",
+    "b1_manifest_hash": "8a4f2a8b8bdb55d7c6b2088047393156766213b2e837eed7bd683f859d260a90",
+    "rubric_hash_matches_corpus": true
+  },
+  "sources": [
+    {
+      "kind": "paper_text",
+      "ref": "synthetic_manuscript.md"
+    }
+  ],
+  "schema_validator": "json_schemer",
+  "note": "No LLM call, no report. b1_manifest_hash above is what phase 1 would commit."
+}

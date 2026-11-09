@@ -1,0 +1,19 @@
+{
+  "step": "compare",
+  "n": 1,
+  "started_at": "2026-10-13T02:59:49.932Z",
+  "script_sha256": "a5e777f25c053043372a8fcc23c0270580a92aa7e48d3850e944f62319970424",
+  "ddc_runs_entry": {
+    "utc": "2026-10-13T02:59:49.932Z",
+    "kind": "compare",
+    "reads": [
+      "log/selfapp/r2/harness_A_1",
+      "log/selfapp/r2/s6/harness_1/harness_T_1"
+    ],
+    "source_tree": "log/selfapp/r2/c_prime_parts (the unpacked parts-only archive of C')",
+    "out": "log/selfapp/r2/s6/compare_1/report.json"
+  },
+  "exit": 0,
+  "stderr": "",
+  "finished_at": "2026-10-13T02:59:50.013Z"
+}

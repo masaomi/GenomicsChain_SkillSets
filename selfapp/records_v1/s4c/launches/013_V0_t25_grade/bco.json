@@ -1,0 +1,581 @@
+{
+  "object_id": "urn:uuid:ddf8f6e7-b31b-4695-bc10-2465c8d80bce",
+  "spec_version": "https://w3id.org/ieee/ieee-2791-schema/2791object.json",
+  "etag": "b23ab98d22561246dc8c17d01c1ab93b6ce948096d87a6105171d1cc7655b1d5",
+  "provenance_domain": {
+    "name": "synthetic_rnaseq_v1",
+    "version": "1.0",
+    "license": "UNLICENSED",
+    "created": "2026-09-30T13:20:51Z",
+    "modified": "2026-09-30T13:20:51Z",
+    "contributors": [],
+    "review": []
+  },
+  "usability_domain": [
+    "SYNTHETIC — FICTIONAL STUDY. Differential expression of a fictional compound on a fictional cell line; the author's run of the GenomicsChain self-application subject (Docker route, snakemake --cores 1)."
+  ],
+  "extension_domain": [
+    {
+      "extension_schema": "https://genomicschain.ch/schemas/bco_extension_genomicschain_v0_1.json",
+      "genomicschain_extension": {
+        "producer": {
+          "name": "gc_prov_write",
+          "version": "prov-writer-0.1.0"
+        },
+        "checksums": [
+          {
+            "uri": ".work/fastp/SYNTH-S01.json",
+            "sha256": "5a1f661e08220e2649cd21b232f563408475b0129b7aed4c276fafdf4c38aaf9"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S02.json",
+            "sha256": "f1832bbbf7c72b0ac6039be82e8b171747bd9afa19d4d6dd3c6eedd10274045c"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S03.json",
+            "sha256": "b989e1a2e59285248912135a6b2b95f4c046c5664ca110f058b32d6c59ec1624"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S04.json",
+            "sha256": "c59e2a242316b6c532b6a6ebfa28dac2aeeaee93a14660c22199684a7b25afcd"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S05.json",
+            "sha256": "621a57bda6a4d3174829a6c326caa1d320d818b3aca6b64583e143b526abb1f2"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S06.json",
+            "sha256": "3d9a0d7156d1891f30ffb629446ba5914220dcaa6a8d9f337a6cd0a1f4d60c2f"
+          },
+          {
+            "uri": ".work/multiqc/multiqc_report.html",
+            "sha256": "82404d394d67d4a466642938d9a0e1a3ead2eba913414154ac186e60fdf9a7cd"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S01/quant.sf",
+            "sha256": "4258086a7b0806f5d60ab3310821de712d019af488a227b78cb97ef204a79e40"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S02/quant.sf",
+            "sha256": "ffa52cc847c670b21d64da2f76f6775ebc680fa2cad258dd7110e05e0439d9a3"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S03/quant.sf",
+            "sha256": "edf04f5bb050d59664616833747723a8ba1d48de0f10c4e208d2be0355a688e0"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S04/quant.sf",
+            "sha256": "de366d2e2b64bd5bb7ba1938d15976cbd77fd783bbd2049e43f8643bfc27e7dd"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S05/quant.sf",
+            "sha256": "2509c6ec64b46cccaafeb05cc209466eb3bb853a5f8253f8cda1a4c93936f2bf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S06/quant.sf",
+            "sha256": "961e3d6203c525ab65a2ccb7713e52a1c357474e7d8d1696ad2151a3a70a021e"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S01.fastq.gz",
+            "sha256": "d605b4398b2d66a7f58e2655f38f9f9ce6b71286ae49fc4d9a4ac0b06093d508"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S02.fastq.gz",
+            "sha256": "30fbce5904f328bf157d64a6c235f76405eee9a15e4360118d320b79cd054916"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S03.fastq.gz",
+            "sha256": "f365909e760828cb7bfd8791bd739ad26f706fcb744e0d2584bd90704e210cdf"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S04.fastq.gz",
+            "sha256": "ae28e18a5ee3de193988e7058a404c3d81037d7b2edffd4b0a5efdf4dae32c73"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S05.fastq.gz",
+            "sha256": "2db0feb8c7324345c7357f8842fc6b9de62eccd8001774a848e6e464d9611433"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S06.fastq.gz",
+            "sha256": "e36e56aaeb54dc50ecd31a9782b73ee4dfc231f302b6ef92f67d77106799dc22"
+          },
+          {
+            "uri": ".work/tximport/txi.rds",
+            "sha256": "6a4c9cab037d3d489d93c8762d7c955e662e862e9d6c443925499d0eb1024462"
+          },
+          {
+            "uri": "Snakefile",
+            "sha256": "ec19d36c980253824a2259c23641c37dc48436576a0a58825c6fd83c639690af"
+          },
+          {
+            "uri": "config/config.yaml",
+            "sha256": "da4f8ea2f6ef3a200a640b3b9c7539b2cb4118de9bc55d02b395277258c4c2e8"
+          },
+          {
+            "uri": "config/samples.tsv",
+            "sha256": "b85a1bb515ef8a9d1539620bf128328edc1b2f3f8d23e9a48cf2195360175506"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz",
+            "sha256": "dcfada552e7bec319a01324a98c4c33bcb47ba22917cd45fa7c00d8b7fa0c0fa"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S02.fastq.gz",
+            "sha256": "20054ab92b6e5a691334470c6afae3bfca4d7d4c8b487ab2808b48c35d8c0354"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S03.fastq.gz",
+            "sha256": "129d9b13f690f6a89bc92202f5b0a0e485bee7cd9d268060854abba1b13f480c"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S04.fastq.gz",
+            "sha256": "02ff06063bbed749baffd61fc7431a50058e85c69a08533bbd136ad6eff82208"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S05.fastq.gz",
+            "sha256": "2a15db001d638d2b06b6d6ecea5256e5589f986f086c7eece4c02803491c8537"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S06.fastq.gz",
+            "sha256": "1acd8a49ba58aa86cfd03c597e8c8e43b7c341ab94f6268ef9974a1156ede1d9"
+          },
+          {
+            "uri": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa",
+            "sha256": "dca431220053e2e34b03634e458528273ce22b43e5bc1a9615ab3c8367c94107"
+          },
+          {
+            "uri": "data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv",
+            "sha256": "986658534900139eb818b2dac784ab977ece458688585c44fa3eb24e2f41a30d"
+          },
+          {
+            "uri": "results/synthetic_supplementary_table_S1.tsv",
+            "sha256": "22fe3ff699a91e4ded9a3f58fc0996b95c9bff817c294e0421f2fda68e02508a"
+          },
+          {
+            "uri": "scripts/deseq2.R",
+            "sha256": "6cc0e115a37d56661e33874a67ab3f7b594e2a37ea81306e937ff7fe43136b70"
+          },
+          {
+            "uri": "scripts/tximport.R",
+            "sha256": "f3fdff9e4aaf308ca998c3a89a7f58638a6a1952096396a586c3554a48b56b8d"
+          }
+        ]
+      }
+    }
+  ],
+  "description_domain": {
+    "keywords": [
+      "synthetic",
+      "fictional",
+      "rna-seq",
+      "differential-expression"
+    ],
+    "pipeline_steps": [
+      {
+        "step_number": 1,
+        "name": "trim",
+        "description": "adapter and quality filtering per sample",
+        "input_list": [
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S02.fastq.gz"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S03.fastq.gz"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S04.fastq.gz"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S05.fastq.gz"
+          },
+          {
+            "uri": "data/synthetic_reads/synthetic_SYNTH-S06.fastq.gz"
+          }
+        ],
+        "output_list": [
+          {
+            "uri": ".work/trimmed/SYNTH-S01.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S02.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S03.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S04.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S05.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S06.fastq.gz"
+          }
+        ],
+        "prerequisite": [
+          {
+            "name": "fastp",
+            "version": "1.3.7",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          }
+        ]
+      },
+      {
+        "step_number": 2,
+        "name": "salmon_index",
+        "description": "transcriptome index, k = 31",
+        "input_list": [
+          {
+            "uri": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa"
+          }
+        ],
+        "output_list": [
+          {
+            "uri": ".work/salmon_index"
+          }
+        ],
+        "prerequisite": [
+          {
+            "name": "salmon",
+            "version": "2.8.0",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          }
+        ]
+      },
+      {
+        "step_number": 3,
+        "name": "salmon_quant",
+        "description": "selective-alignment quantification per sample",
+        "input_list": [
+          {
+            "uri": ".work/trimmed/SYNTH-S01.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S02.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S03.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S04.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S05.fastq.gz"
+          },
+          {
+            "uri": ".work/trimmed/SYNTH-S06.fastq.gz"
+          }
+        ],
+        "output_list": [
+          {
+            "uri": ".work/salmon/SYNTH-S01/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S02/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S03/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S04/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S05/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S06/quant.sf"
+          }
+        ],
+        "prerequisite": [
+          {
+            "name": "salmon",
+            "version": "2.8.0",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          }
+        ]
+      },
+      {
+        "step_number": 4,
+        "name": "tximport",
+        "description": "transcript-to-gene aggregation",
+        "input_list": [
+          {
+            "uri": ".work/salmon/SYNTH-S01/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S02/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S03/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S04/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S05/quant.sf"
+          },
+          {
+            "uri": ".work/salmon/SYNTH-S06/quant.sf"
+          },
+          {
+            "uri": "data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv"
+          },
+          {
+            "uri": "config/samples.tsv"
+          }
+        ],
+        "output_list": [
+          {
+            "uri": ".work/tximport/txi.rds"
+          }
+        ],
+        "prerequisite": [
+          {
+            "name": "R",
+            "version": "4.5.3",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          },
+          {
+            "name": "tximport",
+            "version": "1.38.2",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          },
+          {
+            "name": "tximport.R",
+            "uri": {
+              "uri": "scripts/tximport.R"
+            }
+          }
+        ]
+      },
+      {
+        "step_number": 5,
+        "name": "deseq2",
+        "description": "DESeq2 treated vs control and a label-permutation check",
+        "input_list": [
+          {
+            "uri": ".work/tximport/txi.rds"
+          },
+          {
+            "uri": "config/samples.tsv"
+          }
+        ],
+        "output_list": [
+          {
+            "uri": "results/synthetic_supplementary_table_S1.tsv"
+          }
+        ],
+        "prerequisite": [
+          {
+            "name": "R",
+            "version": "4.5.3",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          },
+          {
+            "name": "DESeq2",
+            "version": "1.50.2",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          },
+          {
+            "name": "deseq2.R",
+            "uri": {
+              "uri": "scripts/deseq2.R"
+            }
+          }
+        ]
+      },
+      {
+        "step_number": 6,
+        "name": "report",
+        "description": "QC report",
+        "input_list": [
+          {
+            "uri": ".work/fastp/SYNTH-S01.json"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S02.json"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S03.json"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S04.json"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S05.json"
+          },
+          {
+            "uri": ".work/fastp/SYNTH-S06.json"
+          }
+        ],
+        "output_list": [
+          {
+            "uri": ".work/multiqc/multiqc_report.html"
+          }
+        ],
+        "prerequisite": [
+          {
+            "name": "multiqc",
+            "version": "1.35",
+            "uri": {
+              "uri": "synthetic-rnaseq:1.0"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "execution_domain": {
+    "script": [
+      {
+        "uri": {
+          "uri": "Snakefile"
+        }
+      }
+    ],
+    "script_driver": "snakemake",
+    "software_prerequisites": [
+      {
+        "name": "snakemake",
+        "version": "9.27.0",
+        "uri": {
+          "uri": "synthetic-rnaseq:1.0"
+        }
+      }
+    ],
+    "external_data_endpoints": [],
+    "environment_variables": {}
+  },
+  "parametric_domain": [
+    {
+      "param": "adapter_sequence",
+      "value": "AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC",
+      "step": 1
+    },
+    {
+      "param": "qualified_quality_phred",
+      "value": "20",
+      "step": 1
+    },
+    {
+      "param": "length_required",
+      "value": "30",
+      "step": 1
+    },
+    {
+      "param": "kmerLen",
+      "value": "31",
+      "step": 2
+    },
+    {
+      "param": "libType",
+      "value": "A",
+      "step": 3
+    },
+    {
+      "param": "padj_threshold",
+      "value": "0.05",
+      "step": 5
+    },
+    {
+      "param": "permutation_draws",
+      "value": "200",
+      "step": 5
+    },
+    {
+      "param": "permutation_seed",
+      "value": "20260929",
+      "step": 5
+    }
+  ],
+  "io_domain": {
+    "input_subdomain": [
+      {
+        "uri": {
+          "uri": "data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz",
+          "sha1_checksum": "a4d4cdbf078272e0e87a75f4908908160b514a7b"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reads/synthetic_SYNTH-S02.fastq.gz",
+          "sha1_checksum": "123938aa52e221dd4e9c0f8aeb113ce25077dc6a"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reads/synthetic_SYNTH-S03.fastq.gz",
+          "sha1_checksum": "73e7d5493c973aaceb3b37fd30d46f4462900dc9"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reads/synthetic_SYNTH-S04.fastq.gz",
+          "sha1_checksum": "d7b312c0e2832b1fea3a676d3a241c4c6596f110"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reads/synthetic_SYNTH-S05.fastq.gz",
+          "sha1_checksum": "e318f7ecec50f92b7bdc8149ec5b2010e01c886f"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reads/synthetic_SYNTH-S06.fastq.gz",
+          "sha1_checksum": "f19676a8a304d178f85cf491794118f2e5218f1f"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa",
+          "sha1_checksum": "7c93e0b89d95ac7320a64c5638cc995ef8b91216"
+        }
+      },
+      {
+        "uri": {
+          "uri": "data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv",
+          "sha1_checksum": "1821f4994b5959c50f993c7eaf9bd8784e6599d4"
+        }
+      },
+      {
+        "uri": {
+          "uri": "config/config.yaml",
+          "sha1_checksum": "b2739c4ccc9ed44471138538657b02c006d8d99d"
+        }
+      },
+      {
+        "uri": {
+          "uri": "config/samples.tsv",
+          "sha1_checksum": "c483fe963c701da26526fe1a96b131ac53ff56a1"
+        }
+      }
+    ],
+    "output_subdomain": [
+      {
+        "uri": {
+          "uri": "results/synthetic_supplementary_table_S1.tsv",
+          "sha1_checksum": "f876c5e464705c644b342bf5221031ac81c89d13"
+        }
+      }
+    ]
+  },
+  "error_domain": {}
+}

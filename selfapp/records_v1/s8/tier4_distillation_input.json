@@ -1,0 +1,70 @@
+{
+  "subject_ref": "skill://selfapp/tier4/stage1/deterministic_tiers_verdict_table",
+  "stage": "stage1",
+  "package_digest": "4b26227db3d630d9d7f94682794ed2a4a18cd686156c58394911ced9c8acb23a",
+  "package_files": [
+    {
+      "relative_path": "SKILL.md",
+      "sha256": "518c35daaddac28a0205e060d0a3dfe094c39ec9d58395fc12fe9299cf66d625"
+    },
+    {
+      "relative_path": "bin/plan_variants.rb",
+      "sha256": "0b06e4a7f4fb63cd4bf6bfa31760e7237dd5905fb8b8feb90e6817e032a40252"
+    },
+    {
+      "relative_path": "bin/run.rb",
+      "sha256": "1c0f5f45250d899f620099590876ffa03d924b0fd415eb6cb360a9cc8aa111ea"
+    },
+    {
+      "relative_path": "params.example.json",
+      "sha256": "51037436864a72484471b153176e101466ef664489f7a28aa4370a8dc4c90dd6"
+    },
+    {
+      "relative_path": "params.schema.json",
+      "sha256": "0e315e5ccc7d50227cf90d41a542d5a642b44219ffde0e22076e5ce4428f9a31"
+    },
+    {
+      "relative_path": "provenance.json",
+      "sha256": "4fc6519397d94fa237632b06b437a7183a6a6c5c56927e9f42bed8cc458b2301"
+    },
+    {
+      "relative_path": "vendor/ddc_common.rb",
+      "sha256": "b2157892390ed26e9b1758f179180e1703cc68adf34258c62824860d00395ed5"
+    },
+    {
+      "relative_path": "vendor/ddc_harness.rb",
+      "sha256": "a1b787c7e302480cd21d437c70271054dd036311a3ebb999b8e5125c863dfa5b"
+    },
+    {
+      "relative_path": "vendor/verdict_table.rb",
+      "sha256": "f3e7e2a6466bd1fb2bd6b4b6bf137effc8e4e4ac8d989803bd7bf4ad4c8e81be"
+    }
+  ],
+  "package_digest_recorded_at": "2026-10-03T12:36:38.661Z",
+  "distiller": {
+    "model": "claude-opus-5-5",
+    "context": "Claude Code subagent (general-purpose), separate from the declaring and judging context, 2026-10-03"
+  },
+  "acceptance": {
+    "version": "tier4-acceptance-v1",
+    "sha256": "b119162aaaa15ab32f3ee9e0acca53aed50b7fa3243d949a5b8bce00633a01c2"
+  },
+  "source": {
+    "jobspec_digest": "5b6d000918f599602392ecd36546432336d72525ac49e4145f9fb77a83a1ac3a",
+    "result_hash": "dd97e807f8a7348139f077fd30a652ae3bcf420cb41cc1c3be527f9874af0b91",
+    "tier3_record_ref": null
+  },
+  "reversion": {
+    "jobspec_digest": "99a7231db2ed8e5162a4ecc7880c4a8573ea4ff3e555cb8d9eae558302dc7b34",
+    "result_hash": "8a83656f22dfd397494e031ed434e7dd8b41a9e46741082077d50d161aa86975",
+    "execution_verdict": "completed",
+    "comparison_verdict": "match_exact",
+    "tier3_record_ref": null,
+    "expected_output_sha256": "cb670b07de56c9da7ea4818257cd87a7ae8b5e365eadb93f76b10e31a6cb6105",
+    "expected_output_source": "paper_declared"
+  },
+  "other_data": {
+    "performed": false,
+    "reason": "not performed in v0.1 (design D11, O-11; tier4_acceptance_v1.json stage_1.other_data_check)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-10-03T10:39:08.329Z",
+  "finished_at": "2026-10-03T10:39:43.220Z",
+  "seed": 589926546,
+  "ruby": "3.4.10",
+  "command": [
+    "/Users/masa/.rbenv/versions/3.4.10/bin/ruby",
+    "selfapp/generator/bin/generate.rb",
+    "--seed",
+    "589926546",
+    "--pins",
+    "selfapp/pins_v0.json",
+    "--lock",
+    "selfapp/pins_v0.lock",
+    "--out",
+    "log/selfapp/s7/subject2"
+  ],
+  "stdout": "subject /Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s7/subject2/synthetic_rnaseq_v1\n  files 18, subject_tree_sha256 43454094020814f93006f7b172534f4e9e55a5494910fee6b94b7ae0295d993f\n  generator daf3a8efe8ffca93a6ea90b95a44252d3f181b7f7679c9f2797b453c868e291d, pins resolved for V0 f1b059948563\ntruth   /Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s7/subject2/synthetic_truth_v1.json (outside the subject)\n",
+  "generator_tree_sha256": "daf3a8efe8ffca93a6ea90b95a44252d3f181b7f7679c9f2797b453c868e291d",
+  "manifest_seed": 589926546,
+  "config": {
+    "genes": 200,
+    "de_up": 10,
+    "de_down": 10,
+    "replicates": 3,
+    "reads_per_sample": 100000,
+    "adapter_fraction": 0.02,
+    "permutation_draws": 200
+  },
+  "subject_tree_sha256": "880074887159f0a11b02782b29eec03e047d6ae8a2d3156b0d5385d9a319294c"
+}

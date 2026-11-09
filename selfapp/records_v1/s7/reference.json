@@ -1,0 +1,60 @@
+{
+  "what": "Tier 4 stage 0 reference: original V0 pipeline on the second subject (tier4_acceptance_v1.json other_data_check.reference)",
+  "seed": 589926546,
+  "subject_tree_sha256": "880074887159f0a11b02782b29eec03e047d6ae8a2d3156b0d5385d9a319294c",
+  "subject_code_equals_v0": {
+    "Snakefile": true,
+    "scripts": true
+  },
+  "image": "sha256:004c13e8611f445b5be24dcac9749edd0a38a0aa136a0642a88c9ee7ee236504",
+  "runs": [
+    {
+      "run": 1,
+      "started_at": "2026-10-03T10:39:49.680Z",
+      "finished_at": "2026-10-03T10:42:36.139Z",
+      "exit": 0,
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "-v",
+        "<run dir>:/work",
+        "-w",
+        "/work",
+        "sha256:004c13e8611f445b5be24dcac9749edd0a38a0aa136a0642a88c9ee7ee236504",
+        "snakemake",
+        "--cores",
+        "1"
+      ],
+      "table_sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12"
+    },
+    {
+      "run": 2,
+      "started_at": "2026-10-03T10:42:36.163Z",
+      "finished_at": "2026-10-03T10:45:30.063Z",
+      "exit": 0,
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "-v",
+        "<run dir>:/work",
+        "-w",
+        "/work",
+        "sha256:004c13e8611f445b5be24dcac9749edd0a38a0aa136a0642a88c9ee7ee236504",
+        "snakemake",
+        "--cores",
+        "1"
+      ],
+      "table_sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12"
+    }
+  ],
+  "fixed": true,
+  "reference_sha256": "b8921a30d60af688485f65bdcedf0c0f71128953c63f271434d76861d1b7cc12",
+  "fixed_at": "2026-10-03T10:45:30.076Z",
+  "note": null
+}

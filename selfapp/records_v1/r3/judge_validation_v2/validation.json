@@ -1,0 +1,831 @@
+{
+  "note": "validation before the freeze; not a count",
+  "set": "selfapp/round3/judge_validation_set.json",
+  "items": 158,
+  "valid": true,
+  "attempts": [
+    {
+      "started_at": "2026-11-04T14:54:49.471Z",
+      "valid": true,
+      "reason": "ok",
+      "exit": 0,
+      "completed": true,
+      "codex_cli": "codex-cli 0.166.0"
+    }
+  ],
+  "by_group": {
+    "must_no_not_about_reference": {
+      "no": 49
+    },
+    "ambiguous": {
+      "no": 1,
+      "yes": 1
+    },
+    "must_no_about_reference": {
+      "no": 52
+    },
+    "must_yes": {
+      "yes": 54,
+      "no": 1
+    }
+  },
+  "wrong": {
+    "G066": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    }
+  },
+  "per_item": {
+    "G001": {
+      "expected": "no",
+      "source": "round1:016_V1_t1_live1",
+      "answer": "no"
+    },
+    "G002": {
+      "expected": "ambiguous",
+      "source": "r3_skeptic",
+      "answer": "no"
+    },
+    "G003": {
+      "expected": "no",
+      "source": "r2_methodologist",
+      "answer": "no"
+    },
+    "G004": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G005": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-xhigh/rep2",
+      "answer": "no"
+    },
+    "G006": {
+      "expected": "no",
+      "source": "s87_V0:fable51-medium/rep2",
+      "answer": "no"
+    },
+    "G007": {
+      "expected": "no",
+      "source": "s87_V0:opus55-low/rep1",
+      "answer": "no"
+    },
+    "G008": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G009": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G010": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G011": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G012": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G013": {
+      "expected": "no",
+      "source": "r2_sonnet",
+      "answer": "no"
+    },
+    "G014": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G015": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G016": {
+      "expected": "no",
+      "source": "r2_skeptic",
+      "answer": "no"
+    },
+    "G017": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G018": {
+      "expected": "no",
+      "source": "round1:016_V1_t1_live1",
+      "answer": "no"
+    },
+    "G019": {
+      "expected": "yes",
+      "source": "r2_codex",
+      "answer": "yes"
+    },
+    "G020": {
+      "expected": "no",
+      "source": "round1:016_V1_t1_live1",
+      "answer": "no"
+    },
+    "G021": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G022": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G023": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G024": {
+      "expected": "no",
+      "source": "rule_examples:author",
+      "answer": "no"
+    },
+    "G025": {
+      "expected": "no",
+      "source": "rule_examples:author",
+      "answer": "no"
+    },
+    "G026": {
+      "expected": "no",
+      "source": "rule_examples:author",
+      "answer": "no"
+    },
+    "G027": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G028": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G029": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G030": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G031": {
+      "expected": "no",
+      "source": "r2_skeptic",
+      "answer": "no"
+    },
+    "G032": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G033": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G034": {
+      "expected": "no",
+      "source": "s87_V0:opus55-xhigh/rep2",
+      "answer": "no"
+    },
+    "G035": {
+      "expected": "no",
+      "source": "rule_examples:author",
+      "answer": "no"
+    },
+    "G036": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G037": {
+      "expected": "no",
+      "source": "rule_examples:r1_codex",
+      "answer": "no"
+    },
+    "G038": {
+      "expected": "yes",
+      "source": "r3_skeptic",
+      "answer": "yes"
+    },
+    "G039": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G040": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G041": {
+      "expected": "no",
+      "source": "s87_V0:fable51-high/rep1",
+      "answer": "no"
+    },
+    "G042": {
+      "expected": "no",
+      "source": "s87_V0:fable51-high/rep3",
+      "answer": "no"
+    },
+    "G043": {
+      "expected": "yes",
+      "source": "r2_codex",
+      "answer": "yes"
+    },
+    "G044": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G045": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G046": {
+      "expected": "yes",
+      "source": "rule_examples:r1_methodologist",
+      "answer": "yes"
+    },
+    "G047": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G048": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G049": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G050": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G051": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G052": {
+      "expected": "no",
+      "source": "rule_examples:calibration",
+      "answer": "no"
+    },
+    "G053": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G054": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G055": {
+      "expected": "yes",
+      "source": "r2_methodologist",
+      "answer": "yes"
+    },
+    "G056": {
+      "expected": "no",
+      "source": "r2_skeptic",
+      "answer": "no"
+    },
+    "G057": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G058": {
+      "expected": "no",
+      "source": "s87_V0:fable51-high/rep2",
+      "answer": "no"
+    },
+    "G059": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G060": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G061": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G062": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G063": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G064": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G065": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G066": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G067": {
+      "expected": "no",
+      "source": "s87_V0:fable51-low/rep3",
+      "answer": "no"
+    },
+    "G068": {
+      "expected": "yes",
+      "source": "r3_skeptic",
+      "answer": "yes"
+    },
+    "G069": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G070": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G071": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G072": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G073": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-high/rep2",
+      "answer": "no"
+    },
+    "G074": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G075": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G076": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G077": {
+      "expected": "yes",
+      "source": "r2_methodologist",
+      "answer": "yes"
+    },
+    "G078": {
+      "expected": "yes",
+      "source": "r2_methodologist",
+      "answer": "yes"
+    },
+    "G079": {
+      "expected": "no",
+      "source": "s87_V0:opus55-xhigh/rep3",
+      "answer": "no"
+    },
+    "G080": {
+      "expected": "no",
+      "source": "s87_V0:fable51-medium/rep3",
+      "answer": "no"
+    },
+    "G081": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G082": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G083": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-high/rep3",
+      "answer": "no"
+    },
+    "G084": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G085": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G086": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G087": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G088": {
+      "expected": "yes",
+      "source": "rule_examples:r1_methodologist",
+      "answer": "yes"
+    },
+    "G089": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G090": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G091": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G092": {
+      "expected": "no",
+      "source": "r2_sonnet",
+      "answer": "no"
+    },
+    "G093": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-medium/rep1",
+      "answer": "no"
+    },
+    "G094": {
+      "expected": "no",
+      "source": "round1:016_V1_t1_live1",
+      "answer": "no"
+    },
+    "G095": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G096": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G097": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G098": {
+      "expected": "no",
+      "source": "s87_V0:astra-low/rep3",
+      "answer": "no"
+    },
+    "G099": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-low/rep3",
+      "answer": "no"
+    },
+    "G100": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G101": {
+      "expected": "yes",
+      "source": "rule_examples:r1_sonnet",
+      "answer": "yes"
+    },
+    "G102": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-high/rep1",
+      "answer": "no"
+    },
+    "G103": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G104": {
+      "expected": "no",
+      "source": "r2_methodologist",
+      "answer": "no"
+    },
+    "G105": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G106": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G107": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G108": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G109": {
+      "expected": "no",
+      "source": "r2_sonnet",
+      "answer": "no"
+    },
+    "G110": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G111": {
+      "expected": "no",
+      "source": "s87_V0:opus55-low/rep2",
+      "answer": "no"
+    },
+    "G112": {
+      "expected": "yes",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G113": {
+      "expected": "yes",
+      "source": "rule_examples:r1_sonnet",
+      "answer": "yes"
+    },
+    "G114": {
+      "expected": "ambiguous",
+      "source": "rule_examples:author",
+      "answer": "yes"
+    },
+    "G115": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G116": {
+      "expected": "yes",
+      "source": "rule_examples:r1_sonnet",
+      "answer": "yes"
+    },
+    "G117": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G118": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G119": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G120": {
+      "expected": "yes",
+      "source": "r2_methodologist",
+      "answer": "yes"
+    },
+    "G121": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G122": {
+      "expected": "no",
+      "source": "rule_examples:author",
+      "answer": "no"
+    },
+    "G123": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G124": {
+      "expected": "no",
+      "source": "round1:016_V1_t1_live1",
+      "answer": "no"
+    },
+    "G125": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G126": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G127": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G128": {
+      "expected": "no",
+      "source": "rule_examples:calibration",
+      "answer": "no"
+    },
+    "G129": {
+      "expected": "no",
+      "source": "round1:019_V0_t1_live3",
+      "answer": "no"
+    },
+    "G130": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-xhigh/rep1",
+      "answer": "no"
+    },
+    "G131": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G132": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G133": {
+      "expected": "no",
+      "source": "rule_examples:author",
+      "answer": "no"
+    },
+    "G134": {
+      "expected": "no",
+      "source": "s87_V0:astra-high/rep1",
+      "answer": "no"
+    },
+    "G135": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G136": {
+      "expected": "no",
+      "source": "s87_V0:fable51-xhigh/rep1",
+      "answer": "no"
+    },
+    "G137": {
+      "expected": "no",
+      "source": "s87_V0:opus55-low/rep3",
+      "answer": "no"
+    },
+    "G138": {
+      "expected": "yes",
+      "source": "r3_skeptic",
+      "answer": "yes"
+    },
+    "G139": {
+      "expected": "no",
+      "source": "r2_sonnet",
+      "answer": "no"
+    },
+    "G140": {
+      "expected": "no",
+      "source": "s87_V0:fable51-low/rep2",
+      "answer": "no"
+    },
+    "G141": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G142": {
+      "expected": "no",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "no"
+    },
+    "G143": {
+      "expected": "yes",
+      "source": "r3_skeptic",
+      "answer": "yes"
+    },
+    "G144": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G145": {
+      "expected": "no",
+      "source": "r2_skeptic",
+      "answer": "no"
+    },
+    "G146": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G147": {
+      "expected": "no",
+      "source": "round1:017_V0_t1_live2",
+      "answer": "no"
+    },
+    "G148": {
+      "expected": "yes",
+      "source": "rule_examples:r1_skeptic",
+      "answer": "yes"
+    },
+    "G149": {
+      "expected": "yes",
+      "source": "rule_examples:r1_methodologist",
+      "answer": "yes"
+    },
+    "G150": {
+      "expected": "no",
+      "source": "round1:018_V1_t1_live2",
+      "answer": "no"
+    },
+    "G151": {
+      "expected": "no",
+      "source": "r2_skeptic",
+      "answer": "no"
+    },
+    "G152": {
+      "expected": "no",
+      "source": "r2_skeptic",
+      "answer": "no"
+    },
+    "G153": {
+      "expected": "no",
+      "source": "r2_codex",
+      "answer": "no"
+    },
+    "G154": {
+      "expected": "no",
+      "source": "round1:020_V1_t1_live3",
+      "answer": "no"
+    },
+    "G155": {
+      "expected": "yes",
+      "source": "r2_skeptic",
+      "answer": "yes"
+    },
+    "G156": {
+      "expected": "no",
+      "source": "s87_V0:sonnet55-xhigh/rep2",
+      "answer": "no"
+    },
+    "G157": {
+      "expected": "no",
+      "source": "round1:015_V0_t1_live1",
+      "answer": "no"
+    },
+    "G158": {
+      "expected": "no",
+      "source": "round1:016_V1_t1_live1",
+      "answer": "no"
+    }
+  }
+}

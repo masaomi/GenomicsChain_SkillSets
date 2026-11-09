@@ -1,0 +1,19 @@
+{
+  "seq": 1,
+  "label": "declared_computation",
+  "kind": "gc_tier3_execute",
+  "started_at": "2026-10-03T12:24:55.260Z",
+  "input_file": "/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/s8/args/declared_computation.json",
+  "input_sha256": "2f20c5d45fd890aa81d111e6b0bb47ff6b9663d954cb5a7cb0d12bb61bd9f274",
+  "data_dir": "/Users/masa/forback/github/GenomicsChain_SkillSets/.kairos",
+  "launcher_sha256": "1ccc0683a2e58a51afec148dd6a84c25d17fd4900e79424633366cbf43e80b7d",
+  "ruby": "3.4.10",
+  "server_pid": 14230,
+  "server_info": {
+    "name": "kairos-chain",
+    "version": "3.88.0"
+  },
+  "result_sha256": "81e09389e728e7a58a297a48b23d4a718454c86ee67a408b4bc76e34ebf7c88b",
+  "finished_at": "2026-10-03T12:24:57.051Z",
+  "status": "ok"
+}

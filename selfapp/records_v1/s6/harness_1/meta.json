@@ -1,0 +1,17 @@
+{
+  "step": "harness",
+  "n": 1,
+  "started_at": "2026-10-03T08:59:18.110Z",
+  "script_sha256": "3663d5032ba35edca3f25d8702f68d637982541a4b1e0d6351ca4226f42d7536",
+  "ddc_runs_entry": {
+    "utc": "2026-10-03T08:59:18.266Z",
+    "kind": "harness_T",
+    "checker_root": "/build/source in image sha256:09f15b3880c2dba9f6efca17e367aa9f97b7b720dd776e1a3345d8277fac2814",
+    "inputs_manifest_sha256": "1bbd266757adcced6a66ab7ea270df2a7ce893fa5d75eb948983a9a7dbe93d7a",
+    "out": "log/selfapp/s6/harness_1/harness_T_1",
+    "resolution": "plain ruby, no bundler, gems as installed in the image"
+  },
+  "exit": 0,
+  "stderr": "",
+  "finished_at": "2026-10-03T09:00:17.371Z"
+}

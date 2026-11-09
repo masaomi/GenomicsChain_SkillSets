@@ -1,0 +1,12 @@
+[
+  {
+    "variant": "V0",
+    "recorded_request_sha256": "43a9c8a875a720b6e9762d93b637feb72e847391b061c72e21400013c37bfcd1",
+    "replayed_request_sha256": "43a9c8a875a720b6e9762d93b637feb72e847391b061c72e21400013c37bfcd1"
+  },
+  {
+    "variant": "V1",
+    "recorded_request_sha256": "19895e310967e11f5024a7873d9137c74ef2f17d486dee9b9512a8856bb36dc6",
+    "replayed_request_sha256": "19895e310967e11f5024a7873d9137c74ef2f17d486dee9b9512a8856bb36dc6"
+  }
+]

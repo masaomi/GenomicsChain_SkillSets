@@ -1,0 +1,27 @@
+{
+  "what": "Tier 4 stage 1 Skill package digest (recorded before the reversion check)",
+  "recorded_at": "2026-10-03T12:36:38.661Z",
+  "package": "selfapp/tier4/stage1/skill",
+  "rule": "DdcCommon.tree_sha256(DdcCommon.tree_files(package))",
+  "package_digest": "4b26227db3d630d9d7f94682794ed2a4a18cd686156c58394911ced9c8acb23a",
+  "files": {
+    "SKILL.md": "518c35daaddac28a0205e060d0a3dfe094c39ec9d58395fc12fe9299cf66d625",
+    "bin/plan_variants.rb": "0b06e4a7f4fb63cd4bf6bfa31760e7237dd5905fb8b8feb90e6817e032a40252",
+    "bin/run.rb": "1c0f5f45250d899f620099590876ffa03d924b0fd415eb6cb360a9cc8aa111ea",
+    "params.example.json": "51037436864a72484471b153176e101466ef664489f7a28aa4370a8dc4c90dd6",
+    "params.schema.json": "0e315e5ccc7d50227cf90d41a542d5a642b44219ffde0e22076e5ce4428f9a31",
+    "provenance.json": "4fc6519397d94fa237632b06b437a7183a6a6c5c56927e9f42bed8cc458b2301",
+    "vendor/ddc_common.rb": "b2157892390ed26e9b1758f179180e1703cc68adf34258c62824860d00395ed5",
+    "vendor/ddc_harness.rb": "a1b787c7e302480cd21d437c70271054dd036311a3ebb999b8e5125c863dfa5b",
+    "vendor/verdict_table.rb": "f3e7e2a6466bd1fb2bd6b4b6bf137effc8e4e4ac8d989803bd7bf4ad4c8e81be"
+  },
+  "package_condition": {
+    "rule": "no file has the declared table sha256 cb670b07… and no file equals a comparison body",
+    "holds": true
+  },
+  "distiller": {
+    "context": "Claude Code subagent (general-purpose), model claude-opus-5-5, 2026-10-03, ~602 s, 40 tool uses",
+    "own_digest_report": "4b26227db3d630d9d7f94682794ed2a4a18cd686156c58394911ced9c8acb23a",
+    "ddc_runs_appended": 3
+  }
+}

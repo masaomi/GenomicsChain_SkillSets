@@ -1,0 +1,12 @@
+[INFO] Starting KairosChain MCP Server v3.100.0...
+[KairosChain] Data directory was initialized with v3.99.0, current gem is v3.100.0.
+[KairosChain] Run 'system_upgrade command="check"' or 'kairos-chain upgrade' to see available updates.
+[INFO] Workspace root set to: /Users/masa/forback/github/GenomicsChain_SkillSets
+[PluginProjector] WARNING: non-standard hook command 'd="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}"; f="$d/skillsets/agent/hooks/agent_hook.rb"; i=$(cat); if [ -f "$f" ] && command -v ruby >/dev/null 2>&1; then o=$(printf '%s\n' "$i" | ruby "$f") && { [ -z "$o" ] || printf '%s\n' "$o"; exit 0; }; fi; s=$(printf '%s\n' "$i" | sed -n 's/"session_id"[[:space:]]*:[[:space:]]*"\([A-Za-z0-9_.-]*\)".*/"\1/p' | sed 's/.*"//' | head -n 1); if [ -n "$s" ] && [ -f "$d/storage/agent/bindings/$s" ]; then echo "agent guard unavailable in a session bound to a run ($d)" >&2; exit 2; fi; exit 0' from agent. Review for safety.
+[PluginProjector] WARNING: non-standard hook command 'f="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}/skillsets/agent/hooks/agent_hook.rb"; [ -f "$f" ] || exit 0; ruby "$f"' from agent. Review for safety.
+[PluginProjector] WARNING: non-standard hook command 'f="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}/skillsets/agent/hooks/agent_hook.rb"; [ -f "$f" ] || exit 0; ruby "$f"' from agent. Review for safety.
+[PluginProjector] WARNING: non-standard hook command 'f="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}/skillsets/agent/hooks/agent_hook.rb"; [ -f "$f" ] || exit 0; ruby "$f"' from agent. Review for safety.
+[PluginProjector] WARNING: non-standard hook command 'f="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}/skillsets/agent/hooks/agent_hook.rb"; [ -f "$f" ] || exit 0; ruby "$f"' from agent. Review for safety.
+[PluginProjector] WARNING: non-standard hook command 'f="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}/skillsets/agent/hooks/agent_hook.rb"; [ -f "$f" ] || exit 0; ruby "$f"' from agent. Review for safety.
+[PluginProjector] WARNING: non-standard hook command 'f="${KAIROS_DATA_DIR:-$CLAUDE_PROJECT_DIR/.kairos}/skillsets/agent/hooks/agent_hook.rb"; [ -f "$f" ] || exit 0; ruby "$f"' from agent. Review for safety.
+[INFO] KairosChain MCP Server stopped.

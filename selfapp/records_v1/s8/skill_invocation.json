@@ -1,0 +1,7 @@
+{
+  "written_by": "main context (judge), from SKILL.md § Working directory and invocation",
+  "command": "ruby skill/bin/run.rb --checker-root /Users/masa/forback/github/GenomicsChain_SkillSets/.kairos/skillsets --params params.json",
+  "files": {
+    "params.json": "{\n  \"subject_generation\": {\n    \"generator_dir\": \"/Users/masa/forback/github/GenomicsChain_SkillSets/selfapp/generator\",\n    \"variant_spec\": \"/Users/masa/forback/github/GenomicsChain_SkillSets/selfapp/variants_v1.json\",\n    \"make_variants\": \"/Users/masa/forback/github/GenomicsChain_SkillSets/scripts/selfapp/make_variants.rb\"\n  },\n  \"input_bundle\": \"/Users/masa/forback/github/GenomicsChain_SkillSets/log/selfapp/ddc_inputs_v1\"\n}\n"
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "r6-1",
+    "severity": "P1",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "`R3Anchor.verify` は chain_verify の出力が `\"Blockchain Integrity Verified: OK\"` で始まることに依存しているが、実インスタンスで ok=true になることを示す記録が成果物にない [INFERRED]。文字列が違うと `ledger_verifies` が常に false になる。`r3_anchor.rb` は rule_files で凍結されるため、凍結後に直せない。この条件は台帳全体を対象とするので、他セッションが書いたブロックの不具合でも不登録になる [consequence: 操作者が課金される 6 回の起動と判定を終えた後で「Round 3 was not counted as registered」となり、改ざんと無関係な理由で全体が無効になる] [location: scripts/selfapp/r3_anchor.rb verify / scripts/selfapp/r3_count.rb ledger 条件]",
+    "consequence": "操作者が課金される 6 回の起動と判定を終えた後で「Round 3 was not counted as registered」となり、改ざんと無関係な理由で全体が無効になる"
+  },
+  {
+    "id": "r6-2",
+    "severity": "P1",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "The disk-secrecy claim remains stronger than the enforcement: Codex receives a writable temporary home during each attempt; deletion happens afterward. [INFERRED] Based on the disclosed scratch finding that these homes contain Codex log databases, answer-bearing data may remain readable during an active attempt, before all three runs finish. Deferring the script’s writes does not establish the promised secrecy boundary. [consequence: the operator may inspect an early answer and selectively stop the execution, undermining criterion C] [location: selfapp/round3/design_r3.md:79]",
+    "consequence": "the operator may inspect an early answer and selectively stop the execution, undermining criterion C"
+  },
+  {
+    "id": "r6-3",
+    "severity": "P1",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "Advisory: The counter never compares the judge anchor’s `key_sha256` with the build or current key; it checks only the anchored items and script hashes. For identical gaps receiving different votes, swapping their key assignments and updating the unanchored build-log key hash preserves the exact bijection and report-equality checks. [consequence: an operator can change which counted runs receive positive votes without changing the anchored answers, potentially changing x and y] [location: scripts/selfapp/r3_count.rb:299]",
+    "consequence": "an operator can change which counted runs receive positive votes without changing the anchored answers, potentially changing x and y"
+  },
+  {
+    "id": "r6-4",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "設計 §5 は「発射後に変えてよいのは `r3_count.rb` だけ」と言うが、count 時の `rule_files` は expected_r3.json、judge_prompt、V1b、args、4 スクリプトだけである。`design_r3.md`、`r3_make.rb`、`rule_examples.json`、検証セットが発射後に変わっても `registered` は落ちず、`integrity.frozen_files_changed` に載るだけになる。結果文の表は design_r3.md にも複製されている [location: scripts/selfapp/r3_count.rb rule_files; design_r3.md §5]"
+  },
+  {
+    "id": "r6-5",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "C (new): nothing commits the judge to being run after the six launches; 'the judge has not started: not reported' allows withholding the round after seeing reports and the secondary count.",
+    "note": "the round-6 P0 (methodologist persona), aggregated as P2"
+  },
+  {
+    "id": "r6-6",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "C (new): short windows between writing outputs (run.json, result.txt) and writing closing anchors; a watcher can kill the script to turn a registered result into not registered."
+  },
+  {
+    "id": "r6-7",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "汚れた作業ファイル `scripts/selfapp/.r3_judge_scratch_tmp.rb` が残っており、設計にも freeze にも現れない。判定役を実項目に対して走らせられる複製の可能性があるが、設計 §6 の「by commitment」の範囲に明記されておらず、`r3_freeze.rb` も未凍結の r3 系ファイルの存在を拒否しない [location: selfapp/round3/design_r3.md §6; scripts/selfapp/r3_freeze.rb]"
+  },
+  {
+    "id": "r6-8",
+    "severity": "P2",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "`one_attempt` に `ensure` がなく、`Open3.popen3` などで例外が出ると一時 `CODEX_HOME` と作業ディレクトリが残る。#3 の修正は正常終了経路でしか効かず、残った一時ディレクトリには Codex のログ DB(回答が入りうる)が残る [location: scripts/selfapp/r3_judge.rb one_attempt]"
+  },
+  {
+    "id": "r6-9",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "D (new): §4 omits closing anchors; §6 tail-cut sentence not updated."
+  },
+  {
+    "id": "r6-10",
+    "severity": "P2",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "Advisory: Temporary-directory cleanup is not protected by `ensure`; an exception or interruption before the two `remove_entry` calls bypasses cleanup, contrary to the unconditional removal claim. [location: scripts/selfapp/r3_judge.rb:147]"
+  },
+  {
+    "id": "r6-11",
+    "severity": "P2",
+    "cited_by": [
+      "claude_team_claude-opus-5-5"
+    ],
+    "issue": "D (carryover): §6 still says a cut would remove other sessions' blocks and that a changed block is detected; the last block can be rewritten like a tail cut."
+  },
+  {
+    "id": "r6-12",
+    "severity": "P2",
+    "cited_by": [
+      "codex_gpt6-astra"
+    ],
+    "issue": "Advisory: A freeze anchor without a freeze record is specified to produce a not-registered outcome, but the counter unconditionally reads `freeze_record.json` before examining anchors; that crash state instead raises a file error and produces no registration result. [location: scripts/selfapp/r3_count.rb:171]"
+  },
+  {
+    "id": "r6-13",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "再試行すると、前の attempt が無効だったことが `attempt_start` 行の数から run 3 終了前に分かる。回答や一致は漏れないが、設計の「何も読めない」という文言より広く漏れる [location: scripts/selfapp/r3_judge.rb judge_run]"
+  },
+  {
+    "id": "r6-14",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "`--run-all` 中に例外が起きると、メモリ上の DEFERRED(完了済みの回答)が失われ、judge anchor だけが残って「judge did not complete」で固定される。設計は固定済みだが、`at_exit` で flush すれば回復できる [location: scripts/selfapp/r3_judge.rb --run-all]"
+  },
+  {
+    "id": "r6-15",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "設計は順序を「`Array#shuffle` と `Random.new(seed_i)`」とだけ書くが、実装は `ids.sort.shuffle(...)` である。第二者が再現するには「ソート済み id」の明記が要る(run.json に order は記録される) [location: selfapp/round3/expected_r3.json judge.runs]"
+  },
+  {
+    "id": "r6-16",
+    "severity": "P3",
+    "cited_by": [
+      "claude_cli_sonnet5.5"
+    ],
+    "issue": "tail-cut の限界の文は「他セッションが書いた場合のみ見える」とあるが、誰がどこで見るのかが成果物に書かれていない。また launch_end anchor の欠落は固定済みの crash 状態の列挙に載っていない(registration 条件 3 でカバーされ、一般の不登録文になる) [location: design_r3.md §5-§6; expected_r3.json anchors.failures]"
+  }
+]

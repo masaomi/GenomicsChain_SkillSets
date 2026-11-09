@@ -1,0 +1,19 @@
+{
+  "step": "compare",
+  "n": 1,
+  "started_at": "2026-10-03T09:00:27.663Z",
+  "script_sha256": "3663d5032ba35edca3f25d8702f68d637982541a4b1e0d6351ca4226f42d7536",
+  "ddc_runs_entry": {
+    "utc": "2026-10-03T09:00:27.664Z",
+    "kind": "compare",
+    "reads": [
+      "log/selfapp/s5/harness_A_1",
+      "log/selfapp/s6/harness_1/harness_T_1"
+    ],
+    "source_tree": "log/selfapp/ddc_inputs_v1/genomicschain_c (the unpacked archive of C)",
+    "out": "log/selfapp/s6/compare_1/report.json"
+  },
+  "exit": 0,
+  "stderr": "",
+  "finished_at": "2026-10-03T09:00:27.749Z"
+}

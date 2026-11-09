@@ -1,0 +1,1431 @@
+{
+  "record": "self_application S-1 — installed checker before any reinstall",
+  "design": {
+    "path": "docs/design/self_application_design_v0_1.md",
+    "version": "0.1.5",
+    "sha256": "270d4a82dccaba0161ffd7cc983c13a771b8111a8bdcd1779e48d827a4316129"
+  },
+  "recorded_at": "2026-09-29T16:14:57Z",
+  "head_commit": "ece3856092f2b9f9d7f2772561177c88f7172a82",
+  "source_worktree_status_for_packages": "clean",
+  "install_root": ".kairos/skillsets",
+  "hashing_rule": "regular files incl. dot files; lines \"<sha256>  <relpath>\\n\" sorted bytewise; tree_sha256 = sha256 of the lines; HEAD side from git blobs; symlinks listed, not followed",
+  "recorder": {
+    "script": "scripts/selfapp/s_minus_1_record.rb",
+    "script_sha256": "82f751587ac1b4e140fcecd132798b7fe04e5d4e556303aa9a0a1d145f8a0390",
+    "ruby": "3.4.10",
+    "platform": "arm64-darwin23"
+  },
+  "scope_note": "Shows difference between the installed copies and HEAD. It does not show that the installed copies correspond to any published commit, and it does not identify which files a run loads.",
+  "packages": {
+    "genomicschain_core": {
+      "installed_version": "0.5.0",
+      "head_version": "0.5.0",
+      "installed": {
+        "file_count": 38,
+        "tree_sha256": "1c910ec8d94264cc82c7a8e1be563f8ee52c75b76a92efaab8b504405a2cfeb4",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "config/genomicschain_core.anchor.yml.example",
+            "sha256": "9d886bb183deb5dbc31b0afda8e46debb7a61c2d87809e4724ae38a317268c01",
+            "size": 437
+          },
+          {
+            "path": "config/genomicschain_core.off-anchor.yml.example",
+            "sha256": "f0ff7eaf56a549647c6a5e9036d9f4dc36ea59512fef46b5ce977ef131e404f9",
+            "size": 195
+          },
+          {
+            "path": "config/genomicschain_core.yml",
+            "sha256": "2f0227cd023b31875e455fe5348acfa445d22edb1f3037e5b01b1717bd5b7f84",
+            "size": 685
+          },
+          {
+            "path": "lib/genomicschain_core.rb",
+            "sha256": "b0cb4fca6ec8da445c04c493f186970637569a5833a06cb0d620a7dac1e9eee4",
+            "size": 1075
+          },
+          {
+            "path": "lib/genomicschain_core/anchor_profile_registration.rb",
+            "sha256": "062d1a8d0fec04b6f3e2d28b61530e28b3bf1073e5419232cf6f3e678b4beec5",
+            "size": 1747
+          },
+          {
+            "path": "lib/genomicschain_core/attestation/synoptis_attestor.rb",
+            "sha256": "4a859f698ee4fdd5cabc47eabac532c1d1baeb914b1ef95b35a2e52d60c24710",
+            "size": 6799
+          },
+          {
+            "path": "lib/genomicschain_core/b1_manifest_hash.rb",
+            "sha256": "7bab83089385ee78c657588aa364f007ac0c4b80f10d33faff1624795ee6fc2b",
+            "size": 1751
+          },
+          {
+            "path": "lib/genomicschain_core/config.rb",
+            "sha256": "71a46b872938b0c9459538e1b1ece49dd22b894658d475b7d902b599501d9251",
+            "size": 1222
+          },
+          {
+            "path": "lib/genomicschain_core/manifest.rb",
+            "sha256": "f6f2b787d2d4d9e4ab0a808c8f434d466aaddac20d2e849a42921f97d9a420e8",
+            "size": 30478
+          },
+          {
+            "path": "lib/genomicschain_core/manifest/signer.rb",
+            "sha256": "aca83c63b131f4143f32343928227dec593b23957c2f11e39d9c21bcf01789cf",
+            "size": 8255
+          },
+          {
+            "path": "lib/genomicschain_core/proof_lookup.rb",
+            "sha256": "27f2f1eb7a54b05fd39c752f6187866d47a5b8e7e9d52b197ee58dd40912ac9b",
+            "size": 1565
+          },
+          {
+            "path": "lib/genomicschain_core/report_content_hash.rb",
+            "sha256": "e8916bcd03a681bfad5beee543ff121e2f658fdead198e8552728cfe43a99976",
+            "size": 1275
+          },
+          {
+            "path": "lib/genomicschain_core/submit_core.rb",
+            "sha256": "92b9c5ff38f531bd40c6000725065f27436fe1b06581f9fa0e83e274e7749666",
+            "size": 10439
+          },
+          {
+            "path": "lib/genomicschain_core/tier1_submit.rb",
+            "sha256": "a1f742c20b48e2cb712b3671c60f221a10b6edebee7d9ec46e8278b2c145775b",
+            "size": 1655
+          },
+          {
+            "path": "lib/genomicschain_core/tier2_submit.rb",
+            "sha256": "a4932e81592ca24286dc43d38202f52a7b0c38b74531860c304aa494ac5d202b",
+            "size": 1910
+          },
+          {
+            "path": "lib/genomicschain_core/tier3_submit.rb",
+            "sha256": "b19781ef5352d73df5cd6948ff6e17ba6942ea4167a648fe7101fa93f0a98680",
+            "size": 2076
+          },
+          {
+            "path": "lib/genomicschain_core/tip_source.rb",
+            "sha256": "ed0ed7ec3ffa05952e3b9a8bbbe56ff56ee6fdbeddf3092ffb4d4a0cb3c90421",
+            "size": 2595
+          },
+          {
+            "path": "lib/genomicschain_core/verdict_spec/tier1.rb",
+            "sha256": "d6d851ed43a16dda9d77c8973363157a741783bc9ed72a2323d6ece31a91d9cd",
+            "size": 6763
+          },
+          {
+            "path": "lib/genomicschain_core/verdict_spec/tier2.rb",
+            "sha256": "82e3bc417ece3c91eb6bbdaa2b13dfcad7a6a71d73afa48c336756ca08d791fb",
+            "size": 13818
+          },
+          {
+            "path": "lib/genomicschain_core/verdict_spec/tier3.rb",
+            "sha256": "90f4bdb4436120d0fab3d4c7d56a0184677aa3dc1e0e5d80e499003dca1a17bd",
+            "size": 7851
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "c21356bd65ca4cb7d4378ae8efeb57bcc6457b78d088aa400eaa74b2256a307e",
+            "size": 1505
+          },
+          {
+            "path": "schemas/report_schema_v0_2_6.submit_gate.json",
+            "sha256": "72f328f39fc4dfe04aa637e9928289e10deb8e96ae5db2405be7dc9b9174940c",
+            "size": 8039
+          },
+          {
+            "path": "schemas/tier1_report.schema.json",
+            "sha256": "423798b780cc424aba456b391cfc14b17ebd190ab2b659ce77168f0441c8cd76",
+            "size": 2724
+          },
+          {
+            "path": "schemas/tier2_adjudication.schema.json",
+            "sha256": "d2b7a6af49c48403ed982056db87e18c024a6cbde5da716ab2d613017e5d2844",
+            "size": 5961
+          },
+          {
+            "path": "schemas/tier3_verdict.schema.json",
+            "sha256": "46d6eae67f580fed69b287e8413279f891716d630f7cd5fff7a67f9151a2ad2d",
+            "size": 13950
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "a52b3657040e3277d2fbc643bb38e7775a44d6655ae1b367277b134375e06578",
+            "size": 844
+          },
+          {
+            "path": "test/b1_manifest_hash_test.rb",
+            "sha256": "a9eee4ce115db378fcf18db5c1a3f2741ad6ff175b9d146f369a8dbceb16955e",
+            "size": 1718
+          },
+          {
+            "path": "test/canonical_json_test.rb",
+            "sha256": "d337fbb0cee1e2b7d58ad7ee7fc56ac7128a9857acf8165e7e45a29fecc7712c",
+            "size": 1269
+          },
+          {
+            "path": "test/proofs_sandbox.rb",
+            "sha256": "52ce35dfcdea70a07795e5aeab8e8157d1aca902bab8c9df8b50f6e5c40dbae6",
+            "size": 934
+          },
+          {
+            "path": "test/synoptis_attestor_signing_test.rb",
+            "sha256": "a95b62880975c7d65482dfd37c0e29afd38c291c6402950737fb3e5952515e62",
+            "size": 25618
+          },
+          {
+            "path": "test/tier1_submit_test.rb",
+            "sha256": "15ea66e4d1f1f1ca787f90efb241229bbe23932bad97a4ebd77bb3b998c66df0",
+            "size": 14262
+          },
+          {
+            "path": "test/tier2_submit_test.rb",
+            "sha256": "3d6195c58d4f4a1d1a7993b2a4327a3185969c6cf86f05acc299121d2dce424d",
+            "size": 15149
+          },
+          {
+            "path": "test/tier3_submit_test.rb",
+            "sha256": "0270cd16c73ffed5f5fd4e93a6c1cf7e1d7e0f2f8de5687591034ec708dc5e09",
+            "size": 17112
+          },
+          {
+            "path": "test/tip_source_test.rb",
+            "sha256": "a494888a23b31691fcbc6e1a7a7403eb2f3c5e1a5a59a57149cbc61c09f5fa26",
+            "size": 2817
+          },
+          {
+            "path": "test/topology_test.rb",
+            "sha256": "1356732a03507e02a2a807d5ccc216c47ee9a683d830ad083337d3ea5ca6975e",
+            "size": 10993
+          },
+          {
+            "path": "tools/gc_tier1_submit.rb",
+            "sha256": "4e7e3066009727801f75a33a83d1a2c801eddf99135e0858286b140d5b084c48",
+            "size": 7780
+          },
+          {
+            "path": "tools/gc_tier2_submit.rb",
+            "sha256": "05f737cf2b6c895a8b72423704377900fecb50494f4eb4f5afa53860c1509f3c",
+            "size": 11242
+          },
+          {
+            "path": "tools/gc_tier3_submit.rb",
+            "sha256": "f14214dc8f1c4a89066c720552b0f78d6435b09c567950411df53c815907f2f9",
+            "size": 12109
+          }
+        ]
+      },
+      "head": {
+        "file_count": 39,
+        "tree_sha256": "57f3621aae9ee3e9d52ddc5e4cf4aa9f78d45d1b330160c228cc2694291e366f",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "config/genomicschain_core.anchor.yml.example",
+            "sha256": "9d886bb183deb5dbc31b0afda8e46debb7a61c2d87809e4724ae38a317268c01",
+            "size": 437
+          },
+          {
+            "path": "config/genomicschain_core.off-anchor.yml.example",
+            "sha256": "f0ff7eaf56a549647c6a5e9036d9f4dc36ea59512fef46b5ce977ef131e404f9",
+            "size": 195
+          },
+          {
+            "path": "config/genomicschain_core.yml",
+            "sha256": "2f0227cd023b31875e455fe5348acfa445d22edb1f3037e5b01b1717bd5b7f84",
+            "size": 685
+          },
+          {
+            "path": "lib/genomicschain_core.rb",
+            "sha256": "b0cb4fca6ec8da445c04c493f186970637569a5833a06cb0d620a7dac1e9eee4",
+            "size": 1075
+          },
+          {
+            "path": "lib/genomicschain_core/anchor_profile_registration.rb",
+            "sha256": "062d1a8d0fec04b6f3e2d28b61530e28b3bf1073e5419232cf6f3e678b4beec5",
+            "size": 1747
+          },
+          {
+            "path": "lib/genomicschain_core/attestation/synoptis_attestor.rb",
+            "sha256": "4a859f698ee4fdd5cabc47eabac532c1d1baeb914b1ef95b35a2e52d60c24710",
+            "size": 6799
+          },
+          {
+            "path": "lib/genomicschain_core/b1_manifest_hash.rb",
+            "sha256": "7bab83089385ee78c657588aa364f007ac0c4b80f10d33faff1624795ee6fc2b",
+            "size": 1751
+          },
+          {
+            "path": "lib/genomicschain_core/config.rb",
+            "sha256": "71a46b872938b0c9459538e1b1ece49dd22b894658d475b7d902b599501d9251",
+            "size": 1222
+          },
+          {
+            "path": "lib/genomicschain_core/manifest.rb",
+            "sha256": "f6f2b787d2d4d9e4ab0a808c8f434d466aaddac20d2e849a42921f97d9a420e8",
+            "size": 30478
+          },
+          {
+            "path": "lib/genomicschain_core/manifest/signer.rb",
+            "sha256": "aca83c63b131f4143f32343928227dec593b23957c2f11e39d9c21bcf01789cf",
+            "size": 8255
+          },
+          {
+            "path": "lib/genomicschain_core/proof_lookup.rb",
+            "sha256": "27f2f1eb7a54b05fd39c752f6187866d47a5b8e7e9d52b197ee58dd40912ac9b",
+            "size": 1565
+          },
+          {
+            "path": "lib/genomicschain_core/report_content_hash.rb",
+            "sha256": "e8916bcd03a681bfad5beee543ff121e2f658fdead198e8552728cfe43a99976",
+            "size": 1275
+          },
+          {
+            "path": "lib/genomicschain_core/submit_core.rb",
+            "sha256": "92b9c5ff38f531bd40c6000725065f27436fe1b06581f9fa0e83e274e7749666",
+            "size": 10439
+          },
+          {
+            "path": "lib/genomicschain_core/tier1_submit.rb",
+            "sha256": "a1f742c20b48e2cb712b3671c60f221a10b6edebee7d9ec46e8278b2c145775b",
+            "size": 1655
+          },
+          {
+            "path": "lib/genomicschain_core/tier2_submit.rb",
+            "sha256": "a4932e81592ca24286dc43d38202f52a7b0c38b74531860c304aa494ac5d202b",
+            "size": 1910
+          },
+          {
+            "path": "lib/genomicschain_core/tier3_submit.rb",
+            "sha256": "b19781ef5352d73df5cd6948ff6e17ba6942ea4167a648fe7101fa93f0a98680",
+            "size": 2076
+          },
+          {
+            "path": "lib/genomicschain_core/tip_source.rb",
+            "sha256": "ed0ed7ec3ffa05952e3b9a8bbbe56ff56ee6fdbeddf3092ffb4d4a0cb3c90421",
+            "size": 2595
+          },
+          {
+            "path": "lib/genomicschain_core/verdict_spec/tier1.rb",
+            "sha256": "d6d851ed43a16dda9d77c8973363157a741783bc9ed72a2323d6ece31a91d9cd",
+            "size": 6763
+          },
+          {
+            "path": "lib/genomicschain_core/verdict_spec/tier2.rb",
+            "sha256": "82e3bc417ece3c91eb6bbdaa2b13dfcad7a6a71d73afa48c336756ca08d791fb",
+            "size": 13818
+          },
+          {
+            "path": "lib/genomicschain_core/verdict_spec/tier3.rb",
+            "sha256": "90f4bdb4436120d0fab3d4c7d56a0184677aa3dc1e0e5d80e499003dca1a17bd",
+            "size": 7851
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "c21356bd65ca4cb7d4378ae8efeb57bcc6457b78d088aa400eaa74b2256a307e",
+            "size": 1505
+          },
+          {
+            "path": "schemas/report_schema_v0_2_6.submit_gate.json",
+            "sha256": "72f328f39fc4dfe04aa637e9928289e10deb8e96ae5db2405be7dc9b9174940c",
+            "size": 8039
+          },
+          {
+            "path": "schemas/tier1_report.schema.json",
+            "sha256": "423798b780cc424aba456b391cfc14b17ebd190ab2b659ce77168f0441c8cd76",
+            "size": 2724
+          },
+          {
+            "path": "schemas/tier2_adjudication.schema.json",
+            "sha256": "d2b7a6af49c48403ed982056db87e18c024a6cbde5da716ab2d613017e5d2844",
+            "size": 5961
+          },
+          {
+            "path": "schemas/tier3_verdict.schema.json",
+            "sha256": "46d6eae67f580fed69b287e8413279f891716d630f7cd5fff7a67f9151a2ad2d",
+            "size": 13950
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "a52b3657040e3277d2fbc643bb38e7775a44d6655ae1b367277b134375e06578",
+            "size": 844
+          },
+          {
+            "path": "test/b1_manifest_hash_test.rb",
+            "sha256": "a9eee4ce115db378fcf18db5c1a3f2741ad6ff175b9d146f369a8dbceb16955e",
+            "size": 1718
+          },
+          {
+            "path": "test/canonical_json_test.rb",
+            "sha256": "d337fbb0cee1e2b7d58ad7ee7fc56ac7128a9857acf8165e7e45a29fecc7712c",
+            "size": 1269
+          },
+          {
+            "path": "test/proofs_sandbox.rb",
+            "sha256": "52ce35dfcdea70a07795e5aeab8e8157d1aca902bab8c9df8b50f6e5c40dbae6",
+            "size": 934
+          },
+          {
+            "path": "test/submit_client_test.rb",
+            "sha256": "9e953d58f5fd43d90970b9bd37a57a6dac66f439887c7803e4cd430dfcd38c27",
+            "size": 7264
+          },
+          {
+            "path": "test/synoptis_attestor_signing_test.rb",
+            "sha256": "a95b62880975c7d65482dfd37c0e29afd38c291c6402950737fb3e5952515e62",
+            "size": 25618
+          },
+          {
+            "path": "test/tier1_submit_test.rb",
+            "sha256": "15ea66e4d1f1f1ca787f90efb241229bbe23932bad97a4ebd77bb3b998c66df0",
+            "size": 14262
+          },
+          {
+            "path": "test/tier2_submit_test.rb",
+            "sha256": "3d6195c58d4f4a1d1a7993b2a4327a3185969c6cf86f05acc299121d2dce424d",
+            "size": 15149
+          },
+          {
+            "path": "test/tier3_submit_test.rb",
+            "sha256": "0270cd16c73ffed5f5fd4e93a6c1cf7e1d7e0f2f8de5687591034ec708dc5e09",
+            "size": 17112
+          },
+          {
+            "path": "test/tip_source_test.rb",
+            "sha256": "a494888a23b31691fcbc6e1a7a7403eb2f3c5e1a5a59a57149cbc61c09f5fa26",
+            "size": 2817
+          },
+          {
+            "path": "test/topology_test.rb",
+            "sha256": "1356732a03507e02a2a807d5ccc216c47ee9a683d830ad083337d3ea5ca6975e",
+            "size": 10993
+          },
+          {
+            "path": "tools/gc_tier1_submit.rb",
+            "sha256": "4e7e3066009727801f75a33a83d1a2c801eddf99135e0858286b140d5b084c48",
+            "size": 7780
+          },
+          {
+            "path": "tools/gc_tier2_submit.rb",
+            "sha256": "05f737cf2b6c895a8b72423704377900fecb50494f4eb4f5afa53860c1509f3c",
+            "size": 11242
+          },
+          {
+            "path": "tools/gc_tier3_submit.rb",
+            "sha256": "f14214dc8f1c4a89066c720552b0f78d6435b09c567950411df53c815907f2f9",
+            "size": 12109
+          }
+        ]
+      },
+      "diff": {
+        "identical": 38,
+        "differing": [],
+        "only_installed": [],
+        "only_head": [
+          "test/submit_client_test.rb"
+        ]
+      }
+    },
+    "genomicschain_tier1": {
+      "installed_version": "0.2.1",
+      "head_version": "0.2.1",
+      "installed": {
+        "file_count": 98,
+        "tree_sha256": "0a586f5f8159467d4b326d6307b0e9f558d85c1337f0bc97eb0016740014a929",
+        "symlinks": [],
+        "files": [
+          {
+            "path": ".kairos/.kairos_meta.yml",
+            "sha256": "3ca5e3d134b59dde2723b03dae254f702691751838ea0e59c40b548906e3b3bf",
+            "size": 4546
+          },
+          {
+            "path": ".kairos/config/safety.yml",
+            "sha256": "53b2c8621132e39acd90ddfae56cc1c790790571e1f2791b238cffd653ad6217",
+            "size": 202
+          },
+          {
+            "path": ".kairos/config/tool_metadata.yml",
+            "sha256": "453283b3d03a2fdc4440133bc2b5534607a65dc2886bcc8bf420221245137560",
+            "size": 1008
+          },
+          {
+            "path": ".kairos/knowledge/context_graph_recall/context_graph_recall.md",
+            "sha256": "d3fc4ad4b10b7aab455363d61598d282f3762ae6a7d13143001e26739a4b49b6",
+            "size": 14646
+          },
+          {
+            "path": ".kairos/knowledge/design_to_implementation_workflow/design_to_implementation_workflow.md",
+            "sha256": "9ae6a5c44ae02c2b170eb0811d65e966ee72cf8e19c90312b4f8aeb935e9397a",
+            "size": 10174
+          },
+          {
+            "path": ".kairos/knowledge/example_knowledge/example_knowledge.md",
+            "sha256": "a0cc946548ff44c19f1ae8bfdbee3eafec041bb3a2efe332fc0e78e5c239d4d3",
+            "size": 1182
+          },
+          {
+            "path": ".kairos/knowledge/example_knowledge/references/README.md",
+            "sha256": "92528e7d3ec55fce55d42b86fec26cb5bd51cf2ece1ba74211a29c778f67dd91",
+            "size": 336
+          },
+          {
+            "path": ".kairos/knowledge/example_knowledge/scripts/example_script.sh",
+            "sha256": "61ffc8036d82ea6d3eefa75e6ed2c86ef0c786a2d7f9f67a2b03c310379a86eb",
+            "size": 233
+          },
+          {
+            "path": ".kairos/knowledge/goal_setting_heuristic/goal_setting_heuristic.md",
+            "sha256": "7f709fd096afb27d817e5868175bb2db3826af67af582f8087019bdf9cca4061",
+            "size": 14963
+          },
+          {
+            "path": ".kairos/knowledge/hestiachain_meeting_place/hestiachain_meeting_place.md",
+            "sha256": "03710d866769779279a6f8b35fd63aaf2014f3840e966d93ea49cdb568a9bc99",
+            "size": 8045
+          },
+          {
+            "path": ".kairos/knowledge/hestiachain_meeting_place_jp/hestiachain_meeting_place_jp.md",
+            "sha256": "0856109e1fdc02b025dee4186f808e4c19b7b5d3d8a8fccda887fbf439cdc707",
+            "size": 7813
+          },
+          {
+            "path": ".kairos/knowledge/instance_session_protocol/instance_session_protocol.md",
+            "sha256": "5dd17ab8c35dda5f785f250649e01a001957311743b2d2755e042a134e078629",
+            "size": 6244
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_capability_boundary/kairoschain_capability_boundary.md",
+            "sha256": "3ced5745285a1fc22525f87752daa08032dd4e428d2d14f66057f83bf637cd28",
+            "size": 8927
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_design/kairoschain_design.md",
+            "sha256": "ee984faebefba50c3d8efdef49617b610f42f0848b6809d47a67e564051622bc",
+            "size": 6982
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_design_jp/kairoschain_design_jp.md",
+            "sha256": "9d394ce2fa2997e14e70dd304ac3c41a0b40d5b3046766eb5f0ec252a486b28e",
+            "size": 7669
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_development_pitfalls/kairoschain_development_pitfalls.md",
+            "sha256": "671df79064ba44a43872e388ebc44d6b74b55a8dd0fa5234127c25023b8e9e1a",
+            "size": 7848
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_faq/kairoschain_faq.md",
+            "sha256": "2fa5d013a8e4436c8617a43f663912e0fbc0c18da2b457a9bad9ee86a20da578",
+            "size": 58484
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_faq_jp/kairoschain_faq_jp.md",
+            "sha256": "389ff47582666a1910f1f043151f667198c2fe4c44caf0da977aded810f2d5d0",
+            "size": 65222
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_operations/kairoschain_operations.md",
+            "sha256": "05dd5cd67d0b2635adfa34a5a4faaaf07b18c21999bddb6d40a731dce5cf44e6",
+            "size": 12400
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_operations_jp/kairoschain_operations_jp.md",
+            "sha256": "acbf424a8f506f471eb7f175783614b1463467f57c227da516fd69d1afe21365",
+            "size": 15606
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_philosophy/kairoschain_philosophy.md",
+            "sha256": "83aa0ab528117f52453bdf5411d64f523b3d646c5f2374d5abcb5e8fc569036c",
+            "size": 9850
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_philosophy_jp/kairoschain_philosophy_jp.md",
+            "sha256": "acddf8a01d0f60e34bc854fb3bfc239d547494bde2e048b5ddadaae607e846c2",
+            "size": 11192
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_setup/kairoschain_setup.md",
+            "sha256": "0624fff8c8a5f337566344da6655a92c4a47c8410917218d428de2383d5a289a",
+            "size": 42994
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_setup_jp/kairoschain_setup_jp.md",
+            "sha256": "dd6c9992059eb3d724f34d79e504ffef462c53c957ef73266a7a1c80dedf42e5",
+            "size": 50336
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_usage/kairoschain_usage.md",
+            "sha256": "248f95d3bf7d726dc69a813506a6ec3fc65096407951334d27f855b9684cff7d",
+            "size": 14742
+          },
+          {
+            "path": ".kairos/knowledge/kairoschain_usage_jp/kairoschain_usage_jp.md",
+            "sha256": "849070b6dea91440035f3fefb52b5871f1fb0fe02a3e61be8e3a2308d1cc4cde",
+            "size": 17288
+          },
+          {
+            "path": ".kairos/knowledge/l1_health_guide/l1_health_guide.md",
+            "sha256": "af13fb2648410b4d8af96d2a00004287da9d7accc9a83784f9b7b84fd998cf6a",
+            "size": 6210
+          },
+          {
+            "path": ".kairos/knowledge/layer_placement_guide/layer_placement_guide.md",
+            "sha256": "d29155f9616ee244ecf607db82aa735bbceb81c54293bb7cda1af37d9a866f7c",
+            "size": 5483
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/cross_evaluation.md.erb",
+            "sha256": "581d2ea932908a4f5a9aa8d32bfb7c7236ca75a077d74847afc0554d9896fa80",
+            "size": 1204
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/cross_evaluation_philosophy.md.erb",
+            "sha256": "ed9be5786820764b90a67f27380446c334f78e1a33b1b229a0f067b4a66adc0a",
+            "size": 2948
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/incompleteness_report.md.erb",
+            "sha256": "87d902bcdaf1b53a6e359687143161471f90ac6e88b67ca53218067e9cd061ae",
+            "size": 1591
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/meta_evaluation.md.erb",
+            "sha256": "0cdac9b48001c15aaaee6d7d34c69bf489cf2e21a03025528715d4eb2e208401",
+            "size": 1283
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/meta_evaluation_philosophy.md.erb",
+            "sha256": "a5f922b9696b1ce7975508f35968733e8ada8c465ed9e3be3dcbf097cc0429a8",
+            "size": 1818
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_open_grade.md.erb",
+            "sha256": "91c55dc8854c16c8ddb4304bc558469ac4dc2d3d4f9c8b05de3b38c0dec6930a",
+            "size": 2054
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_open_proposal.md.erb",
+            "sha256": "59fe8d77158394748697f7076cbb0f0da90de0d9d3f33700626f746adbcd919c",
+            "size": 964
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_open_vote.md.erb",
+            "sha256": "08ba5650526c9a29ec4fb0af9f0b407f4e14e770c4ea5832e715db22867a9311",
+            "size": 595
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_postgame.md.erb",
+            "sha256": "42ab010d6c868bf9dbb006ffadd70bb01d731e1f32d6775e33e2464cfea67c05",
+            "size": 1723
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_proposal.md.erb",
+            "sha256": "a2583acc4294aee70249a766d987c3be6244493c4e20fae6e82571593a84f40b",
+            "size": 1276
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_vote.md.erb",
+            "sha256": "0b0ee30da14dcd3ed78a57824d0052f95ccf9048c815b38752c52aed62d08f87",
+            "size": 1082
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/pairwise_forced_choice.md.erb",
+            "sha256": "7533087d78daa04dd009aa9c8e14565db199caa94d3a9c260f4d79ed4aae23cb",
+            "size": 1438
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/self_calibration.md.erb",
+            "sha256": "91d2a57b38731d4c9df9a12bfd007eeb75d85aad339e34e55c418177a7024564",
+            "size": 1574
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/self_calibration_philosophy.md.erb",
+            "sha256": "671304e8bcb48e0dacf0a0f4ae6dcc002bc1c7ec7626453dcf330a68ffe31c0a",
+            "size": 1846
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/prompts/self_calibration_uncertainty.md.erb",
+            "sha256": "eaddb9b54e926bb268c443dafd122cb94d29a1a9cbd198deb7c2156e08dea803",
+            "size": 2052
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/tasks/calibration_uncertainty.yaml",
+            "sha256": "d1728aae778fa4a0ecf324c804d99d268a06891c7ed810b7678c862662f90989",
+            "size": 3320
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/tasks/code_generation.yaml",
+            "sha256": "44605580710e3b262b3a59a904af91a2c7492600449892faaad09bb1ca4a92e3",
+            "size": 741
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/tasks/kairoschain_philosophy.yaml",
+            "sha256": "0e952b192dc0053a713dba212d6350abe4553e39f35de6bb400849713a53cebd",
+            "size": 2559
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/tasks/logic_reasoning.yaml",
+            "sha256": "8c52e038241ba64fac53e0c57d89af8f0e03758a7a63f98fb6e725ee22bec8b6",
+            "size": 610
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/assets/tasks/scientific_reasoning.yaml",
+            "sha256": "e8fc3efe7055f8a63ea9600a2e290480cfdea9eb2ebe2846655b1d3a94cfb8fd",
+            "size": 911
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/llm_cross_evaluation.md",
+            "sha256": "61732e845d887c34da8859ca63d0b9120f8e121cffb879a5f951ccabd761e302",
+            "size": 18578
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/build_html_report.rb",
+            "sha256": "8d977c29cb3fc48852f095b5056e837a335bb42cfdb849a7cf66a286470d3c6c",
+            "size": 13459
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/html_report_to_pdf.py",
+            "sha256": "1b9513be90aa33b2abeb1065f2bf671d9944512756f1a2ae7ed2d3b74b0cc986",
+            "size": 2150
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/lib/calibration_v23.rb",
+            "sha256": "8eab4e26de849f71cb418fca98fe61885a7984550f1948acc9de3c4c86da5a1b",
+            "size": 4419
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/lib/intra_family_v23.rb",
+            "sha256": "ab9394992b9339c4bf49ab7fe02bfd9273155e14606f76706bc5b96aeea51837",
+            "size": 15196
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/regenerate_combined_report.rb",
+            "sha256": "8b748c0190550f929f4afd635ba1d3ef9fc570e72c9b2c68f6ef3d8df98f67cf",
+            "size": 35528
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/regenerate_report.rb",
+            "sha256": "57d69380f35a80fdb6d84f9ba18922f6cd041c6925e835882e2b76075bd4ca7a",
+            "size": 2404
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/run_cross_eval.rb",
+            "sha256": "ca28c7e7191403e116fd6f8719fd773f492ac4d015111fca61e74eb6d471e41f",
+            "size": 96766
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/test_calibration_v23.rb",
+            "sha256": "29ba672d6172e6d38cdca9d8241f447bbd05464402347b512a9edfadbb4f97af",
+            "size": 4913
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/test_intra_family_v23.rb",
+            "sha256": "48d4f98f10f603dc06f59940505344aa5ec8e66596f934440ca67491f76063b0",
+            "size": 17753
+          },
+          {
+            "path": ".kairos/knowledge/llm_cross_evaluation/scripts/test_layer_d_v23.rb",
+            "sha256": "906ffd8ebd9555f0c4b20e6979696f3a17786d63ceeb3f47133e58261efd117c",
+            "size": 22618
+          },
+          {
+            "path": ".kairos/knowledge/loop_engineering_patterns/loop_engineering_patterns.md",
+            "sha256": "1dccd0f0d84882e2b34784330d8a49bde2426be3cce5841f136392c3b99ba5d4",
+            "size": 7686
+          },
+          {
+            "path": ".kairos/knowledge/loop_engineering_patterns/references/claude_code_loops_2026.md",
+            "sha256": "a76756e884779df30a55766b88465cbc97e382bc44b7eb5d6052ea9ab58548c2",
+            "size": 1962
+          },
+          {
+            "path": ".kairos/knowledge/mcp_to_saas_development_workflow/mcp_to_saas_development_workflow.md",
+            "sha256": "2f18ebc044017874f6e874556628546b2275e7c3f840f2788413dcdcbd99674c",
+            "size": 11816
+          },
+          {
+            "path": ".kairos/knowledge/multi_agent_design_workflow/multi_agent_design_workflow.md",
+            "sha256": "4ded0644ff44c5d57484e8388e94967d6fd3fa2673400de4e7042678921cb9eb",
+            "size": 6875
+          },
+          {
+            "path": ".kairos/knowledge/multi_agent_design_workflow_jp/multi_agent_design_workflow_jp.md",
+            "sha256": "8425b6208daa8631c7ba0d0f11226f0226324dc725f475c1dfb640353793163b",
+            "size": 8277
+          },
+          {
+            "path": ".kairos/knowledge/multi_llm_review_workflow/multi_llm_review_workflow.md",
+            "sha256": "01f6526783f613958206af7ae278e77a6b3e4ea4fcb1d1c3f85a59e77b195f40",
+            "size": 80609
+          },
+          {
+            "path": ".kairos/knowledge/multi_llm_reviewer_evaluation/multi_llm_reviewer_evaluation.md",
+            "sha256": "170b00767ecbcbc5f41cdb8bdd00e5f41027f23a18cdf73ebae1c37eb5d1aefa",
+            "size": 20430
+          },
+          {
+            "path": ".kairos/knowledge/persona_definitions/persona_definitions.md",
+            "sha256": "f72ea310d79535600d5a22939b613e3b34dc4700014e94dd1763fabafaaef22e",
+            "size": 10922
+          },
+          {
+            "path": ".kairos/knowledge/review_discipline/review_discipline.md",
+            "sha256": "768e38a79132e746b2f802e678081ddf9692629f030fc41cecb0922f3fc53676",
+            "size": 3062
+          },
+          {
+            "path": ".kairos/knowledge/service_grant_access_control/service_grant_access_control.md",
+            "sha256": "96961217e8a3992346af9e327cf5014415a4d5306bc018ac8e794e1d117af6c8",
+            "size": 3738
+          },
+          {
+            "path": ".kairos/knowledge/service_grant_access_control_jp/service_grant_access_control_jp.md",
+            "sha256": "6b8c43e39291ca184a6fbd6b5271bcc50415ae9319addb17b81f52280d19cf85",
+            "size": 4352
+          },
+          {
+            "path": ".kairos/knowledge/skill_authoring_patterns/references/anthropic_skills_lessons_2026-06-03.md",
+            "sha256": "3ce58deae7f20066c8a56a7e01476061aa063ae091adadc511005c09a74f5c07",
+            "size": 1560
+          },
+          {
+            "path": ".kairos/knowledge/skill_authoring_patterns/references/kairoschain_skillset_category_map.md",
+            "sha256": "607b30b8062613f8224d858e12e6819d46b2a207893c84cdc5d74f07315cb172",
+            "size": 3240
+          },
+          {
+            "path": ".kairos/knowledge/skill_authoring_patterns/references/why_harness_norms_bet.md",
+            "sha256": "e3ff0677662f4578613c81d754333b89b1337a798202ee9bb425b855e14bb1a6",
+            "size": 3520
+          },
+          {
+            "path": ".kairos/knowledge/skill_authoring_patterns/skill_authoring_patterns.md",
+            "sha256": "eae806939d88fda03b64905dcc2df65745ce799f1ca56094a1e159c2f700adc7",
+            "size": 4797
+          },
+          {
+            "path": ".kairos/knowledge/synoptis_attestation/synoptis_attestation.md",
+            "sha256": "89171f4701cba6aafc4d0c1f1c6cfe0db3a258493594d0095df631804f7d90f7",
+            "size": 6279
+          },
+          {
+            "path": ".kairos/knowledge/synoptis_attestation_jp/synoptis_attestation_jp.md",
+            "sha256": "ea46ddeb95d5556c5204206cb7ce071455d05e75d07384e56f0473015dfc3c66",
+            "size": 7218
+          },
+          {
+            "path": ".kairos/skills/config.yml",
+            "sha256": "9aee181d82e935ab2007d32648d3d6c413e906a1331074f6c3864aecf07ede3a",
+            "size": 9306
+          },
+          {
+            "path": ".kairos/skills/kairos.md",
+            "sha256": "4af89289729538067bf430aa6b862ea527ce5f41bf1c6d628780fd940f478c10",
+            "size": 16683
+          },
+          {
+            "path": ".kairos/skills/kairos.rb",
+            "sha256": "a03b1cd1de59b2859c6420516e08505d88221f2273247a64412efa9d14457458",
+            "size": 25759
+          },
+          {
+            "path": ".kairos/skills/kairos_quickguide.md",
+            "sha256": "da0424ba6e8a39d316125209bfb3eac389db57ffcc783bb0db0f545619c5065b",
+            "size": 2911
+          },
+          {
+            "path": ".kairos/skills/kairos_tutorial.md",
+            "sha256": "bf55b07bd2b9415c977ca0bfee5e4865d536a69366f9ab8ab32a69ab226f3c91",
+            "size": 13610
+          },
+          {
+            "path": ".kairos/skills/researcher.md",
+            "sha256": "d002cae4805ab97176fee7388bada24da492a27473c13f6958bf3ec4e59fb612",
+            "size": 9497
+          },
+          {
+            "path": "assets/report_schema_v0_2_6.json",
+            "sha256": "a31ed4e38b56dc3a9365998aa4b4028d51fd892e821efd14bea9accef08557f6",
+            "size": 8879
+          },
+          {
+            "path": "doc/gc_tier1_assess_spec_v0_1.md",
+            "sha256": "d5698cd3c2aff4c38fe092137539f5ac71d7e32b48c0fd6075f902354be4dae6",
+            "size": 12636
+          },
+          {
+            "path": "doc/gc_tier1_assess_spec_v0_2.md",
+            "sha256": "4f11bc17022a65ff65af07e7a937a2c2a1a2e16e24129f94d340d7622d6ff39a",
+            "size": 37948
+          },
+          {
+            "path": "knowledge/repro_tier1_guide.md",
+            "sha256": "4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1",
+            "size": 11866
+          },
+          {
+            "path": "lib/genomicschain_tier1.rb",
+            "sha256": "28d2352024ec158c38b02617cb17525bab83590fdb80d02f82b89ac399fcf389",
+            "size": 1176
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/assessor.rb",
+            "sha256": "24585ea4ea28aabc36edd4745f3c90fb6d68e3b7c0ba9d2bb9d76290489280fc",
+            "size": 14530
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/derivation.rb",
+            "sha256": "6e1eeb20281d41355b11bc715e1e02132e1bc9de610ff8314842499b392a0c42",
+            "size": 14941
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/pre_commit.rb",
+            "sha256": "95e1465f1d2a8f291217a98eab9f0db48f022434a43e192ba057c2e85d060ec8",
+            "size": 3841
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/prompts.rb",
+            "sha256": "4f947b86164d613cb02e591e89842b6f963644e749e74cd2468decce69ad6094",
+            "size": 13321
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/validator.rb",
+            "sha256": "191f012836cbb5dca5254adf17f6283b6deba4dba6e9808803f662ff0a6d126f",
+            "size": 4852
+          },
+          {
+            "path": "lib/genomicschain_tier1/core_contract_guard.rb",
+            "sha256": "6340c0f7d3923685ebc3033aac8ff3f3e9c542329e3d82ae674501d24a75cf28",
+            "size": 763
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "60134c1616de5f2f32f9599ad5ba2f7b634067b057e071252a3a4615857ae51d",
+            "size": 2406
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "76124b4cde6f019b29c718de654ee207b39047d54264ccc46c58cdc46e6d12cd",
+            "size": 650
+          },
+          {
+            "path": "test/assess_test.rb",
+            "sha256": "ed735c6bf28dad71cd941655483cd72b536015d5710a57eb40cf1fdf2544a1df",
+            "size": 16324
+          },
+          {
+            "path": "test/live_assess_probe.rb",
+            "sha256": "04cc4e31e82f98894f1abcb1fbebeb4400ccaabe5dedca939fdb48093b235148",
+            "size": 4356
+          },
+          {
+            "path": "tools/gc_tier1_assess.rb",
+            "sha256": "1a4d1accbdf5f1a4d2075264569fac7a53e10536f15dfbea4959b8a4d51f9cab",
+            "size": 6638
+          }
+        ]
+      },
+      "head": {
+        "file_count": 16,
+        "tree_sha256": "3ee36ee2f41ea5501593fe7c294342c070d6d1044de66aa03f690d15cd383517",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "assets/report_schema_v0_2_6.json",
+            "sha256": "a31ed4e38b56dc3a9365998aa4b4028d51fd892e821efd14bea9accef08557f6",
+            "size": 8879
+          },
+          {
+            "path": "doc/gc_tier1_assess_spec_v0_1.md",
+            "sha256": "d5698cd3c2aff4c38fe092137539f5ac71d7e32b48c0fd6075f902354be4dae6",
+            "size": 12636
+          },
+          {
+            "path": "doc/gc_tier1_assess_spec_v0_2.md",
+            "sha256": "4f11bc17022a65ff65af07e7a937a2c2a1a2e16e24129f94d340d7622d6ff39a",
+            "size": 37948
+          },
+          {
+            "path": "knowledge/repro_tier1_guide.md",
+            "sha256": "4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1",
+            "size": 11866
+          },
+          {
+            "path": "lib/genomicschain_tier1.rb",
+            "sha256": "28d2352024ec158c38b02617cb17525bab83590fdb80d02f82b89ac399fcf389",
+            "size": 1176
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/assessor.rb",
+            "sha256": "24585ea4ea28aabc36edd4745f3c90fb6d68e3b7c0ba9d2bb9d76290489280fc",
+            "size": 14530
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/derivation.rb",
+            "sha256": "6e1eeb20281d41355b11bc715e1e02132e1bc9de610ff8314842499b392a0c42",
+            "size": 14941
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/pre_commit.rb",
+            "sha256": "95e1465f1d2a8f291217a98eab9f0db48f022434a43e192ba057c2e85d060ec8",
+            "size": 3841
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/prompts.rb",
+            "sha256": "4f947b86164d613cb02e591e89842b6f963644e749e74cd2468decce69ad6094",
+            "size": 13321
+          },
+          {
+            "path": "lib/genomicschain_tier1/assess/validator.rb",
+            "sha256": "191f012836cbb5dca5254adf17f6283b6deba4dba6e9808803f662ff0a6d126f",
+            "size": 4852
+          },
+          {
+            "path": "lib/genomicschain_tier1/core_contract_guard.rb",
+            "sha256": "6340c0f7d3923685ebc3033aac8ff3f3e9c542329e3d82ae674501d24a75cf28",
+            "size": 763
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "60134c1616de5f2f32f9599ad5ba2f7b634067b057e071252a3a4615857ae51d",
+            "size": 2406
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "76124b4cde6f019b29c718de654ee207b39047d54264ccc46c58cdc46e6d12cd",
+            "size": 650
+          },
+          {
+            "path": "test/assess_test.rb",
+            "sha256": "ed735c6bf28dad71cd941655483cd72b536015d5710a57eb40cf1fdf2544a1df",
+            "size": 16324
+          },
+          {
+            "path": "test/live_assess_probe.rb",
+            "sha256": "04cc4e31e82f98894f1abcb1fbebeb4400ccaabe5dedca939fdb48093b235148",
+            "size": 4356
+          },
+          {
+            "path": "tools/gc_tier1_assess.rb",
+            "sha256": "1a4d1accbdf5f1a4d2075264569fac7a53e10536f15dfbea4959b8a4d51f9cab",
+            "size": 6638
+          }
+        ]
+      },
+      "diff": {
+        "identical": 16,
+        "differing": [],
+        "only_installed": [
+          ".kairos/.kairos_meta.yml",
+          ".kairos/config/safety.yml",
+          ".kairos/config/tool_metadata.yml",
+          ".kairos/knowledge/context_graph_recall/context_graph_recall.md",
+          ".kairos/knowledge/design_to_implementation_workflow/design_to_implementation_workflow.md",
+          ".kairos/knowledge/example_knowledge/example_knowledge.md",
+          ".kairos/knowledge/example_knowledge/references/README.md",
+          ".kairos/knowledge/example_knowledge/scripts/example_script.sh",
+          ".kairos/knowledge/goal_setting_heuristic/goal_setting_heuristic.md",
+          ".kairos/knowledge/hestiachain_meeting_place/hestiachain_meeting_place.md",
+          ".kairos/knowledge/hestiachain_meeting_place_jp/hestiachain_meeting_place_jp.md",
+          ".kairos/knowledge/instance_session_protocol/instance_session_protocol.md",
+          ".kairos/knowledge/kairoschain_capability_boundary/kairoschain_capability_boundary.md",
+          ".kairos/knowledge/kairoschain_design/kairoschain_design.md",
+          ".kairos/knowledge/kairoschain_design_jp/kairoschain_design_jp.md",
+          ".kairos/knowledge/kairoschain_development_pitfalls/kairoschain_development_pitfalls.md",
+          ".kairos/knowledge/kairoschain_faq/kairoschain_faq.md",
+          ".kairos/knowledge/kairoschain_faq_jp/kairoschain_faq_jp.md",
+          ".kairos/knowledge/kairoschain_operations/kairoschain_operations.md",
+          ".kairos/knowledge/kairoschain_operations_jp/kairoschain_operations_jp.md",
+          ".kairos/knowledge/kairoschain_philosophy/kairoschain_philosophy.md",
+          ".kairos/knowledge/kairoschain_philosophy_jp/kairoschain_philosophy_jp.md",
+          ".kairos/knowledge/kairoschain_setup/kairoschain_setup.md",
+          ".kairos/knowledge/kairoschain_setup_jp/kairoschain_setup_jp.md",
+          ".kairos/knowledge/kairoschain_usage/kairoschain_usage.md",
+          ".kairos/knowledge/kairoschain_usage_jp/kairoschain_usage_jp.md",
+          ".kairos/knowledge/l1_health_guide/l1_health_guide.md",
+          ".kairos/knowledge/layer_placement_guide/layer_placement_guide.md",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/cross_evaluation.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/cross_evaluation_philosophy.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/incompleteness_report.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/meta_evaluation.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/meta_evaluation_philosophy.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_open_grade.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_open_proposal.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_open_vote.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_postgame.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_proposal.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/nomic_vote.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/pairwise_forced_choice.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/self_calibration.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/self_calibration_philosophy.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/prompts/self_calibration_uncertainty.md.erb",
+          ".kairos/knowledge/llm_cross_evaluation/assets/tasks/calibration_uncertainty.yaml",
+          ".kairos/knowledge/llm_cross_evaluation/assets/tasks/code_generation.yaml",
+          ".kairos/knowledge/llm_cross_evaluation/assets/tasks/kairoschain_philosophy.yaml",
+          ".kairos/knowledge/llm_cross_evaluation/assets/tasks/logic_reasoning.yaml",
+          ".kairos/knowledge/llm_cross_evaluation/assets/tasks/scientific_reasoning.yaml",
+          ".kairos/knowledge/llm_cross_evaluation/llm_cross_evaluation.md",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/build_html_report.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/html_report_to_pdf.py",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/lib/calibration_v23.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/lib/intra_family_v23.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/regenerate_combined_report.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/regenerate_report.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/run_cross_eval.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/test_calibration_v23.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/test_intra_family_v23.rb",
+          ".kairos/knowledge/llm_cross_evaluation/scripts/test_layer_d_v23.rb",
+          ".kairos/knowledge/loop_engineering_patterns/loop_engineering_patterns.md",
+          ".kairos/knowledge/loop_engineering_patterns/references/claude_code_loops_2026.md",
+          ".kairos/knowledge/mcp_to_saas_development_workflow/mcp_to_saas_development_workflow.md",
+          ".kairos/knowledge/multi_agent_design_workflow/multi_agent_design_workflow.md",
+          ".kairos/knowledge/multi_agent_design_workflow_jp/multi_agent_design_workflow_jp.md",
+          ".kairos/knowledge/multi_llm_review_workflow/multi_llm_review_workflow.md",
+          ".kairos/knowledge/multi_llm_reviewer_evaluation/multi_llm_reviewer_evaluation.md",
+          ".kairos/knowledge/persona_definitions/persona_definitions.md",
+          ".kairos/knowledge/review_discipline/review_discipline.md",
+          ".kairos/knowledge/service_grant_access_control/service_grant_access_control.md",
+          ".kairos/knowledge/service_grant_access_control_jp/service_grant_access_control_jp.md",
+          ".kairos/knowledge/skill_authoring_patterns/references/anthropic_skills_lessons_2026-06-03.md",
+          ".kairos/knowledge/skill_authoring_patterns/references/kairoschain_skillset_category_map.md",
+          ".kairos/knowledge/skill_authoring_patterns/references/why_harness_norms_bet.md",
+          ".kairos/knowledge/skill_authoring_patterns/skill_authoring_patterns.md",
+          ".kairos/knowledge/synoptis_attestation/synoptis_attestation.md",
+          ".kairos/knowledge/synoptis_attestation_jp/synoptis_attestation_jp.md",
+          ".kairos/skills/config.yml",
+          ".kairos/skills/kairos.md",
+          ".kairos/skills/kairos.rb",
+          ".kairos/skills/kairos_quickguide.md",
+          ".kairos/skills/kairos_tutorial.md",
+          ".kairos/skills/researcher.md"
+        ],
+        "only_head": []
+      }
+    },
+    "genomicschain_tier2": {
+      "installed_version": "0.3.0",
+      "head_version": "0.4.1",
+      "installed": {
+        "file_count": 11,
+        "tree_sha256": "831287c27791bbcec2875cf4c73820a5c4d8914d9298b4fa546f02a603507c8d",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "lib/genomicschain_tier2.rb",
+            "sha256": "06b4de8d376b3d2956fb2ee9f3bff51753d18cc72f7c83adcaea6ddd58adc3e6",
+            "size": 728
+          },
+          {
+            "path": "lib/genomicschain_tier2/adjudicator.rb",
+            "sha256": "72dd72253d0aefeb4153508041fbc1eea61e320209198b001c21425a660c88a4",
+            "size": 23940
+          },
+          {
+            "path": "lib/genomicschain_tier2/parsers.rb",
+            "sha256": "0335d6ad2e727f5b1dcb13f0f7460e053aa5495e2eb107ff4f3441968d5d2bcd",
+            "size": 9014
+          },
+          {
+            "path": "lib/genomicschain_tier2/pin_strength.rb",
+            "sha256": "0f5ad1d3afab0e28bdcf44fba25e55e14ae5cf736aa3ecddcecf349712c8f9e1",
+            "size": 6958
+          },
+          {
+            "path": "lib/genomicschain_tier2/scanner.rb",
+            "sha256": "90b88826dcbab5894dd42eff963fbd6c5a6bc4e965b6d144d8b228661034a58d",
+            "size": 9457
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "f5a5cad5e2fc988f2217ea395f93a4faf79b0af039a7c72456811e9b24568228",
+            "size": 10955
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "e8fa840b112440195044ca736295a25a69812e91aebd8fc001f0dc47f4db3a2a",
+            "size": 870
+          },
+          {
+            "path": "test/adjudicator_test.rb",
+            "sha256": "3def4166575b565c2d74fc9b378ac04b079daaae3425bfdc04472358b4d85940",
+            "size": 19019
+          },
+          {
+            "path": "test/scanner_test.rb",
+            "sha256": "a48f9c03505639a05b2fef94426196f14dcdec89f2d121f7da591f0433b21689",
+            "size": 11633
+          },
+          {
+            "path": "tools/gc_tier2_adjudicate.rb",
+            "sha256": "d6b3857fafa3875e97a3993c2c6a33bd353a4988c45977f64c9497a92e758625",
+            "size": 6369
+          },
+          {
+            "path": "tools/gc_tier2_scan.rb",
+            "sha256": "38abe865487bfc8ba9474897eee2fd8d3bfe5ac046ff6ddbb4a7da7c84d9d401",
+            "size": 6178
+          }
+        ]
+      },
+      "head": {
+        "file_count": 12,
+        "tree_sha256": "da8bad56a56f9e887aabdb8f459ed82951ae050b74f1dfea24549d6628791d50",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "lib/genomicschain_tier2.rb",
+            "sha256": "fdd8873211ff70107104e5cc3dcb3a474b92f7d39621360c910745f95593ccef",
+            "size": 728
+          },
+          {
+            "path": "lib/genomicschain_tier2/adjudicator.rb",
+            "sha256": "72dd72253d0aefeb4153508041fbc1eea61e320209198b001c21425a660c88a4",
+            "size": 23940
+          },
+          {
+            "path": "lib/genomicschain_tier2/parsers.rb",
+            "sha256": "0335d6ad2e727f5b1dcb13f0f7460e053aa5495e2eb107ff4f3441968d5d2bcd",
+            "size": 9014
+          },
+          {
+            "path": "lib/genomicschain_tier2/pin_strength.rb",
+            "sha256": "1f8ebdcdc0b79353aa4974834a2f73e32bc71b72a44bed47857b0472a75f94a3",
+            "size": 7418
+          },
+          {
+            "path": "lib/genomicschain_tier2/scanner.rb",
+            "sha256": "90b88826dcbab5894dd42eff963fbd6c5a6bc4e965b6d144d8b228661034a58d",
+            "size": 9457
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "6931a64ec3de99d1e28954057ec89ae26a324eef7e2a4c5b934295fee628cd18",
+            "size": 10955
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "2d086d5d6c8ed4db7f3a8d179435f2b4dd3e1ddede5f9187204c3d889f6ab3c1",
+            "size": 870
+          },
+          {
+            "path": "test/adjudicator_test.rb",
+            "sha256": "3def4166575b565c2d74fc9b378ac04b079daaae3425bfdc04472358b4d85940",
+            "size": 19019
+          },
+          {
+            "path": "test/scanner_test.rb",
+            "sha256": "a48f9c03505639a05b2fef94426196f14dcdec89f2d121f7da591f0433b21689",
+            "size": 11633
+          },
+          {
+            "path": "test/tools_test.rb",
+            "sha256": "476be52ff82b268097bc0d67d091f232e1daf55ee2f24d297a3b9351c3dd2880",
+            "size": 5126
+          },
+          {
+            "path": "tools/gc_tier2_adjudicate.rb",
+            "sha256": "d6b3857fafa3875e97a3993c2c6a33bd353a4988c45977f64c9497a92e758625",
+            "size": 6369
+          },
+          {
+            "path": "tools/gc_tier2_scan.rb",
+            "sha256": "73774e4086d512b3fb06c36fe27ecc0f4ed1aed1f66861c21f603f0bddfc77da",
+            "size": 11526
+          }
+        ]
+      },
+      "diff": {
+        "identical": 6,
+        "differing": [
+          "lib/genomicschain_tier2.rb",
+          "lib/genomicschain_tier2/pin_strength.rb",
+          "plugin/SKILL.md",
+          "skillset.json",
+          "tools/gc_tier2_scan.rb"
+        ],
+        "only_installed": [],
+        "only_head": [
+          "test/tools_test.rb"
+        ]
+      }
+    },
+    "genomicschain_tier3": {
+      "installed_version": "0.5.0",
+      "head_version": "0.5.0",
+      "installed": {
+        "file_count": 14,
+        "tree_sha256": "aed72756a4921511b61c4ec9826b7dfa27b27e5b625de6c5005a5f799018cb16",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "lib/genomicschain_tier3.rb",
+            "sha256": "7a278b44293c2ba3d712896ef6a75390181e3518c4124bf247faebccd9565db4",
+            "size": 482
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/backend.rb",
+            "sha256": "d6333a7adfa3fd63cfabadd452921231619839ebd442e7dbbf483ca28d884b2c",
+            "size": 5513
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/comparator.rb",
+            "sha256": "014e5f27f4108a3a8b1e073fdfccc7cd94164095c2de8b6850d961d681f0c524",
+            "size": 5948
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/local_backend.rb",
+            "sha256": "509d335a577bb6b436651fb6a279c3131701904b34e0cc97c0eb9de59e691df2",
+            "size": 3880
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/thoa_backend.rb",
+            "sha256": "82efdaf24608bddb46f09b24528282e0f451d6ff2b23b49c3004f8e3bf17cd38",
+            "size": 10903
+          },
+          {
+            "path": "lib/genomicschain_tier3/tier3_executor.rb",
+            "sha256": "1ce112193177559b2df3b387ed470e418cf7aa4023b3cc2c77f5e8238cf4b37c",
+            "size": 9832
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "003332a529141e15f603207e189566fd0f5eb4daae1afcc12a01702306cd1033",
+            "size": 3049
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "383bb75393e4be7bf92f7343f941f2b58fa9b978f1c7d9085ffef389c6f0837b",
+            "size": 676
+          },
+          {
+            "path": "test/estimate_test.rb",
+            "sha256": "36ff3e840538dd47477315dc328b45702379ccf6825ae7fbdc8beb2b25b1a8d7",
+            "size": 4835
+          },
+          {
+            "path": "test/thoa_backend_test.rb",
+            "sha256": "5e1dbdfd6cc9b3ac25ae26c4399bfaedda7de2b127fb03bcfe0b3b438c73abc6",
+            "size": 9320
+          },
+          {
+            "path": "test/tier3_executor_test.rb",
+            "sha256": "57082ae19647b223a9c16dd07c210ead05965d326179d29f605e1250205e28ff",
+            "size": 9443
+          },
+          {
+            "path": "test/tools_test.rb",
+            "sha256": "51209f8a687c51327bb15e476e3e71d2e6c4d1bd13656bcb0681a5e8ca3b7e53",
+            "size": 8745
+          },
+          {
+            "path": "tools/gc_tier3_estimate.rb",
+            "sha256": "ccd0d655b519bd7561a623b74e860ab12450f1b037aa694c17ab228a19f69d3e",
+            "size": 14732
+          },
+          {
+            "path": "tools/gc_tier3_execute.rb",
+            "sha256": "2be0e40d0802cfd2ae7365cbd59d87a8fb5b3b6d6f7a110bf83c5e3157461539",
+            "size": 20627
+          }
+        ]
+      },
+      "head": {
+        "file_count": 14,
+        "tree_sha256": "aed72756a4921511b61c4ec9826b7dfa27b27e5b625de6c5005a5f799018cb16",
+        "symlinks": [],
+        "files": [
+          {
+            "path": "lib/genomicschain_tier3.rb",
+            "sha256": "7a278b44293c2ba3d712896ef6a75390181e3518c4124bf247faebccd9565db4",
+            "size": 482
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/backend.rb",
+            "sha256": "d6333a7adfa3fd63cfabadd452921231619839ebd442e7dbbf483ca28d884b2c",
+            "size": 5513
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/comparator.rb",
+            "sha256": "014e5f27f4108a3a8b1e073fdfccc7cd94164095c2de8b6850d961d681f0c524",
+            "size": 5948
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/local_backend.rb",
+            "sha256": "509d335a577bb6b436651fb6a279c3131701904b34e0cc97c0eb9de59e691df2",
+            "size": 3880
+          },
+          {
+            "path": "lib/genomicschain_tier3/execution/thoa_backend.rb",
+            "sha256": "82efdaf24608bddb46f09b24528282e0f451d6ff2b23b49c3004f8e3bf17cd38",
+            "size": 10903
+          },
+          {
+            "path": "lib/genomicschain_tier3/tier3_executor.rb",
+            "sha256": "1ce112193177559b2df3b387ed470e418cf7aa4023b3cc2c77f5e8238cf4b37c",
+            "size": 9832
+          },
+          {
+            "path": "plugin/SKILL.md",
+            "sha256": "003332a529141e15f603207e189566fd0f5eb4daae1afcc12a01702306cd1033",
+            "size": 3049
+          },
+          {
+            "path": "skillset.json",
+            "sha256": "383bb75393e4be7bf92f7343f941f2b58fa9b978f1c7d9085ffef389c6f0837b",
+            "size": 676
+          },
+          {
+            "path": "test/estimate_test.rb",
+            "sha256": "36ff3e840538dd47477315dc328b45702379ccf6825ae7fbdc8beb2b25b1a8d7",
+            "size": 4835
+          },
+          {
+            "path": "test/thoa_backend_test.rb",
+            "sha256": "5e1dbdfd6cc9b3ac25ae26c4399bfaedda7de2b127fb03bcfe0b3b438c73abc6",
+            "size": 9320
+          },
+          {
+            "path": "test/tier3_executor_test.rb",
+            "sha256": "57082ae19647b223a9c16dd07c210ead05965d326179d29f605e1250205e28ff",
+            "size": 9443
+          },
+          {
+            "path": "test/tools_test.rb",
+            "sha256": "51209f8a687c51327bb15e476e3e71d2e6c4d1bd13656bcb0681a5e8ca3b7e53",
+            "size": 8745
+          },
+          {
+            "path": "tools/gc_tier3_estimate.rb",
+            "sha256": "ccd0d655b519bd7561a623b74e860ab12450f1b037aa694c17ab228a19f69d3e",
+            "size": 14732
+          },
+          {
+            "path": "tools/gc_tier3_execute.rb",
+            "sha256": "2be0e40d0802cfd2ae7365cbd59d87a8fb5b3b6d6f7a110bf83c5e3157461539",
+            "size": 20627
+          }
+        ]
+      },
+      "diff": {
+        "identical": 14,
+        "differing": [],
+        "only_installed": [],
+        "only_head": []
+      }
+    }
+  },
+  "other_packages": {
+    "genomicschain_prov": {
+      "at_head": true,
+      "installed": false
+    },
+    "genomicschain_regwatch": {
+      "at_head": true,
+      "installed": false
+    }
+  }
+}

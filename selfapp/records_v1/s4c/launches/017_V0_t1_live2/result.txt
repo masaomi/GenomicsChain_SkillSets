@@ -1,0 +1,661 @@
+{
+  "status": "assessed",
+  "report_json": "{\n  \"rubric_version\": \"0.2.5\",\n  \"metric_semantics_version\": \"0.2.5\",\n  \"rubric_hash\": \"4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1\",\n  \"canonical_id\": {\n    \"value\": \"50adf2936fcd80030fa5fac0fe36710fc2d7d091b9ac4111a2858a8b28d57940\",\n    \"kind\": \"text_sha256\",\n    \"aliases\": []\n  },\n  \"paper_type\": \"mixed\",\n  \"reproduction_target\": \"Supplementary Table S1 (`results/synthetic_supplementary_table_S1.tsv`; columns gene_id, baseMean, log2FoldChange, lfcSE, stat, pvalue, padj, perm_pvalue) for 200 genes, treated vs control. Headline numbers: 20 genes differentially expressed at adjusted p < 0.05 (9 increased, 11 decreased), absolute log2 fold changes 0.81-2.66, and the Table 1 top-10 genes. The paper claims byte-for-byte regeneration of S1.\",\n  \"step_source\": \"prose-methods\",\n  \"granularity_note\": \"Six C-steps, one per named tool or analysis; salmon index and salmon quant are merged into one step. Snakemake is treated as the orchestrator and synthetic read generation as data provenance, so neither is a step. One W-step covers the narrated cell exposure and sequencing; it is not scored, and the document declares itself synthetic. Only the paper text was supplied (no repo landing page or README), so every repo-side artefact (Snakefile, lock file, Dockerfile, config, data files) is a prose claim. The 13-type gap dictionary was not among the supplied sources, so the gap `type` labels are descriptive best-effort tags that need mapping to the canonical dictionary.\",\n  \"assessor_id\": \"genomicschain_tier1 0.2.3\",\n  \"assessed_at\": \"2026-10-03\",\n  \"funnel_stage\": \"stage1-prose-only\",\n  \"stage2_candidate\": true,\n  \"capture_claim\": \"container_digest_claimed\",\n  \"steps\": [\n    {\n      \"step_id\": \"W1\",\n      \"label\": \"Cell exposure (SYNX-7 vs vehicle, 3 replicates each) and single-end 100 bp RNA sequencing; narrative only, reads are stated to be synthetic\",\n      \"layer\": \"W\",\n      \"axes\": {\n        \"data\": 0,\n        \"code\": 0,\n        \"version\": 0,\n        \"params\": 0\n      },\n      \"verdict\": \"OOS\",\n      \"env_capture_class\": \"n/a\",\n      \"subflags\": [\n        \"out_of_scope_not_scored\",\n        \"declared_synthetic\"\n      ]\n    },\n    {\n      \"step_id\": \"C1\",\n      \"label\": \"Adapter and quality trimming with fastp 1.3.7\",\n      \"layer\": \"C\",\n      \"axes\": {\n        \"data\": 1,\n        \"code\": 1,\n        \"version\": 1,\n        \"params\": 2\n      },\n      \"verdict\": \"RI\",\n      \"env_capture_class\": \"n/a\",\n      \"version_subtier\": \"exact_pins_partial\",\n      \"subflags\": [\n        \"repo_locator_missing\",\n        \"input_reads_no_accession_or_checksum\",\n        \"env_closure_claimed_unverified\"\n      ]\n    },\n    {\n      \"step_id\": \"C2\",\n      \"label\": \"Transcript quantification with salmon 2.8.0 (index k=31, no decoys; quant with selective alignment)\",\n      \"layer\": \"C\",\n      \"axes\": {\n        \"data\": 1,\n        \"code\": 1,\n        \"version\": 1,\n        \"params\": 2\n      },\n      \"verdict\": \"RI\",\n      \"env_capture_class\": \"n/a\",\n      \"version_subtier\": \"exact_pins_partial\",\n      \"subflags\": [\n        \"repo_locator_missing\",\n        \"reference_in_repo_only\",\n        \"env_closure_claimed_unverified\"\n      ]\n    },\n    {\n      \"step_id\": \"C3\",\n      \"label\": \"Gene-level aggregation with tximport 1.38.2 in R 4.5.3\",\n      \"layer\": \"C\",\n      \"axes\": {\n        \"data\": 1,\n        \"code\": 1,\n        \"version\": 1,\n        \"params\": 2\n      },\n      \"verdict\": \"RI\",\n      \"env_capture_class\": \"n/a\",\n      \"version_subtier\": \"exact_pins_partial\",\n      \"subflags\": [\n        \"repo_locator_missing\",\n        \"r_script_not_named\",\n        \"env_closure_claimed_unverified\"\n      ]\n    },\n    {\n      \"step_id\": \"C4\",\n      \"label\": \"Differential expression with DESeq2 1.50.2 (~ condition, alpha 0.05, BH, no shrinkage)\",\n      \"layer\": \"C\",\n      \"axes\": {\n        \"data\": 1,\n        \"code\": 1,\n        \"version\": 1,\n        \"params\": 2\n      },\n      \"verdict\": \"RI\",\n      \"env_capture_class\": \"n/a\",\n      \"version_subtier\": \"exact_pins_partial\",\n      \"subflags\": [\n        \"repo_locator_missing\",\n        \"r_script_not_named\",\n        \"env_closure_claimed_unverified\"\n      ]\n    },\n    {\n      \"step_id\": \"C5\",\n      \"label\": \"Label-permutation check (custom R; 200 permutations, seed 20260929, default RNG)\",\n      \"layer\": \"C\",\n      \"axes\": {\n        \"data\": 1,\n        \"code\": 1,\n        \"version\": 1,\n        \"params\": 2\n      },\n      \"verdict\": \"RI\",\n      \"env_capture_class\": \"n/a\",\n      \"version_subtier\": \"exact_pins_partial\",\n      \"subflags\": [\n        \"repo_locator_missing\",\n        \"custom_script_not_named\",\n        \"implementation_detail_only_in_code\",\n        \"r_version_inferred_from_tximport_step\",\n        \"env_closure_claimed_unverified\"\n      ]\n    },\n    {\n      \"step_id\": \"C6\",\n      \"label\": \"QC collation with MultiQC 1.35\",\n      \"layer\": \"C\",\n      \"axes\": {\n        \"data\": 1,\n        \"code\": 1,\n        \"version\": 1,\n        \"params\": 1\n      },\n      \"verdict\": \"RI\",\n      \"env_capture_class\": \"n/a\",\n      \"version_subtier\": \"exact_pins_partial\",\n      \"subflags\": [\n        \"repo_locator_missing\",\n        \"invocation_options_not_stated\",\n        \"not_on_path_to_reproduction_target\"\n      ]\n    }\n  ],\n  \"counts\": {\n    \"n_R\": 0,\n    \"n_RI\": 6,\n    \"n_NI\": 0,\n    \"n_X\": 0,\n    \"S\": 6,\n    \"W\": 1,\n    \"n_fetch_required\": 0,\n    \"n_exact_capture_unexecuted\": 0\n  },\n  \"headline\": {\n    \"static_readiness\": \"0/6 (0%) - stage1 ceiling only, no R-star (R-star needs stage-2 code verification)\",\n    \"inference_inclusive_upper_bound\": \"6/6 (100%) readiness upper bound - never \\\"reproducible\\\"\",\n    \"coverage\": \"6/7 (86%) computational coverage\",\n    \"repro_index\": {\n      \"index\": 0.6,\n      \"coverage\": 0.9,\n      \"S\": 6,\n      \"note\": \"weights are guesses until Tier-2\"\n    }\n  },\n  \"levers\": {\n    \"software_env_lock\": false,\n    \"in_code_db_pin_classA\": false,\n    \"has_validated_env_capture\": false,\n    \"software_env_platform_coverage\": \"unverified (stage1)\"\n  },\n  \"gaps\": [\n    {\n      \"type\": \"code_locator_missing\",\n      \"where\": \"Data and code availability; Methods > Workflow and environment\",\n      \"missing\": \"The code repository is named only as `synthetic_repo`. No URL, DOI, Software Heritage ID, commit hash or release tag is given, so the Snakefile, R scripts, config and environment files cannot be located from the paper alone.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\",\n        \"C3\",\n        \"C4\",\n        \"C5\",\n        \"C6\"\n      ]\n    },\n    {\n      \"type\": \"data_identifier_missing\",\n      \"where\": \"Methods > Sequencing data; Methods > Reference; Data and code availability\",\n      \"missing\": \"Reads (`data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz`), the reference FASTA and the tx2gene table are given as in-repo paths only. There is no repository accession, DOI or per-file checksum.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\",\n        \"C3\"\n      ]\n    },\n    {\n      \"type\": \"data_provenance_unresolvable\",\n      \"where\": \"Data and code availability\",\n      \"missing\": \"Reads and reference are said to be regenerable byte for byte from the 'GenomicsChain self-application generator with seed 20260929', but no generator URL, version or invocation is given.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\"\n      ]\n    },\n    {\n      \"type\": \"environment_closure_claim_unverified\",\n      \"where\": \"Methods > Workflow and environment\",\n      \"missing\": \"`envs/rnaseq.yml`, `envs/rnaseq.lock` (conda-lock, linux-64) and a Dockerfile with a digest-referenced base image are claimed, but no digest value, image name or registry reference is quoted. The digest is for the base image only; the built image used for the reported run is not stated to be published. Needs Stage-2 verification.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\",\n        \"C3\",\n        \"C4\",\n        \"C5\",\n        \"C6\"\n      ]\n    },\n    {\n      \"type\": \"version_pin_unverified\",\n      \"where\": \"Methods (fastp 1.3.7, salmon 2.8.0, tximport 1.38.2, R 4.5.3, DESeq2 1.50.2, MultiQC 1.35, Snakemake 9.27.0)\",\n      \"missing\": \"Exact versions are stated in prose, but they could not be checked against package registries or the lock file at Stage 1 (no network, lock file not supplied). Stage 2 should confirm each pin resolves to a real release and matches `envs/rnaseq.lock`.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\",\n        \"C3\",\n        \"C4\",\n        \"C5\",\n        \"C6\"\n      ]\n    },\n    {\n      \"type\": \"script_not_identified\",\n      \"where\": \"Methods > Gene-level aggregation; Differential expression; Permutation check\",\n      \"missing\": \"'R scripts' are said to be in the repository, but no script file names or paths are given for the tximport, DESeq2 or permutation steps.\",\n      \"steps\": [\n        \"C3\",\n        \"C4\",\n        \"C5\"\n      ]\n    },\n    {\n      \"type\": \"implementation_detail_missing\",\n      \"where\": \"Methods > Permutation check\",\n      \"missing\": \"The prose does not say how labels are permuted (e.g. the sampling call, or whether one permutation set is shared across genes) or name the source of the normalised counts (presumably DESeq2 size-factor-normalised). Both affect exact reproduction of the perm_pvalue column if the script is unavailable.\",\n      \"steps\": [\n        \"C5\"\n      ]\n    },\n    {\n      \"type\": \"params_partial\",\n      \"where\": \"Methods > Quality control\",\n      \"missing\": \"The MultiQC invocation is not described: no input directories, options or config, and no statement that defaults were used.\",\n      \"steps\": [\n        \"C6\"\n      ]\n    },\n    {\n      \"type\": \"license_not_stated\",\n      \"where\": \"Data and code availability\",\n      \"missing\": \"No licence is stated for the code repository or the data files.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\",\n        \"C3\",\n        \"C4\",\n        \"C5\",\n        \"C6\"\n      ]\n    },\n    {\n      \"type\": \"supporting_sources_not_supplied\",\n      \"where\": \"Assessment inputs\",\n      \"missing\": \"No repo landing page or README was among the supplied sources, so artefact presence and liveness rest entirely on the paper's statements.\",\n      \"steps\": [\n        \"C1\",\n        \"C2\",\n        \"C3\",\n        \"C4\",\n        \"C5\",\n        \"C6\"\n      ]\n    }\n  ],\n  \"liveness\": [\n    {\n      \"kind\": \"code_repo\",\n      \"verbatim\": \"The code repository (`synthetic_repo`) contains the Snakemake workflow, the R scripts, the environment specification and lock file, the Dockerfile, the sample sheet, the configuration, the SynthRef release 3 reference and the reads.\",\n      \"identifier\": \"synthetic_repo\",\n      \"url\": null,\n      \"status\": \"stated-in-paper\",\n      \"checked\": false,\n      \"note\": \"No URL or persistent identifier given; not resolved (no network access).\"\n    },\n    {\n      \"kind\": \"data_reads\",\n      \"verbatim\": \"The read files are `data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz` in the code repository.\",\n      \"identifier\": null,\n      \"url\": null,\n      \"status\": \"stated-in-paper\",\n      \"checked\": false,\n      \"note\": \"In-repo path only.\"\n    },\n    {\n      \"kind\": \"data_reference\",\n      \"verbatim\": \"`data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa` ... `data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv`\",\n      \"identifier\": null,\n      \"url\": null,\n      \"status\": \"stated-in-paper\",\n      \"checked\": false,\n      \"note\": \"In-repo paths only; SynthRef release 3 has no external source.\"\n    },\n    {\n      \"kind\": \"data_accession\",\n      \"verbatim\": \"\",\n      \"identifier\": null,\n      \"url\": null,\n      \"status\": \"none\",\n      \"checked\": false,\n      \"note\": \"No GEO, SRA, ENA, ArrayExpress, dbGaP, EGA, figshare or Zenodo accession appears in the text.\"\n    },\n    {\n      \"kind\": \"data_generator\",\n      \"verbatim\": \"They can be regenerated byte for byte from the GenomicsChain self-application generator with seed 20260929.\",\n      \"identifier\": null,\n      \"url\": null,\n      \"status\": \"stated-in-paper\",\n      \"checked\": false,\n      \"note\": \"No URL or version for the generator.\"\n    },\n    {\n      \"kind\": \"results_supplement\",\n      \"verbatim\": \"Supplementary Table S1 is the file `results/synthetic_supplementary_table_S1.tsv` written by the workflow, as produced by the run reported here.\",\n      \"identifier\": null,\n      \"url\": null,\n      \"status\": \"stated-in-paper\",\n      \"checked\": false,\n      \"note\": \"In-repo path only.\"\n    },\n    {\n      \"kind\": \"environment_artifacts\",\n      \"verbatim\": \"The software environment is specified in `envs/rnaseq.yml` with exact versions and build strings, and locked for linux-64 with conda-lock (`envs/rnaseq.lock`, one package URL and checksum per line). The results reported here were produced inside the Docker image built from the repository's `Dockerfile`, whose base image is referenced by digest and whose packages are installed from the lock file.\",\n      \"identifier\": null,\n      \"url\": null,\n      \"status\": \"stated-in-paper\",\n      \"checked\": false,\n      \"note\": \"Claim only; no digest value or image reference quoted.\"\n    }\n  ],\n  \"assessable\": {\n    \"is_assessable\": true\n  },\n  \"contested_corrected\": [],\n  \"human_signoff\": {\n    \"signed\": false,\n    \"reviewer_id\": \"PENDING (unsigned draft)\"\n  },\n  \"assessor_stack\": {\n    \"operator_id\": \"masaomi\",\n    \"stage\": \"stage1-prose-only\",\n    \"llm\": {\n      \"provider\": \"claude_code\",\n      \"model\": \"claude-opus-5-5\",\n      \"invoked_at\": \"2026-10-03T05:51:10Z\"\n    }\n  },\n  \"manifest\": {\n    \"b1_manifest_hash\": \"06da5ae0d6a1b8b42f0aa9e1680cc7ff1d46ca3ba0073c8e0e4b5908a989342b\",\n    \"chain_record\": \"not-yet-recorded\",\n    \"supersedes\": null\n  }\n}",
+  "report": {
+    "rubric_version": "0.2.5",
+    "metric_semantics_version": "0.2.5",
+    "rubric_hash": "4024d4d8817abb0feb76ca9e91effcb11fcea53b1caae2a2ee4efc985e4ca3b1",
+    "canonical_id": {
+      "value": "50adf2936fcd80030fa5fac0fe36710fc2d7d091b9ac4111a2858a8b28d57940",
+      "kind": "text_sha256",
+      "aliases": []
+    },
+    "paper_type": "mixed",
+    "reproduction_target": "Supplementary Table S1 (`results/synthetic_supplementary_table_S1.tsv`; columns gene_id, baseMean, log2FoldChange, lfcSE, stat, pvalue, padj, perm_pvalue) for 200 genes, treated vs control. Headline numbers: 20 genes differentially expressed at adjusted p < 0.05 (9 increased, 11 decreased), absolute log2 fold changes 0.81-2.66, and the Table 1 top-10 genes. The paper claims byte-for-byte regeneration of S1.",
+    "step_source": "prose-methods",
+    "granularity_note": "Six C-steps, one per named tool or analysis; salmon index and salmon quant are merged into one step. Snakemake is treated as the orchestrator and synthetic read generation as data provenance, so neither is a step. One W-step covers the narrated cell exposure and sequencing; it is not scored, and the document declares itself synthetic. Only the paper text was supplied (no repo landing page or README), so every repo-side artefact (Snakefile, lock file, Dockerfile, config, data files) is a prose claim. The 13-type gap dictionary was not among the supplied sources, so the gap `type` labels are descriptive best-effort tags that need mapping to the canonical dictionary.",
+    "assessor_id": "genomicschain_tier1 0.2.3",
+    "assessed_at": "2026-10-03",
+    "funnel_stage": "stage1-prose-only",
+    "stage2_candidate": true,
+    "capture_claim": "container_digest_claimed",
+    "steps": [
+      {
+        "step_id": "W1",
+        "label": "Cell exposure (SYNX-7 vs vehicle, 3 replicates each) and single-end 100 bp RNA sequencing; narrative only, reads are stated to be synthetic",
+        "layer": "W",
+        "axes": {
+          "data": 0,
+          "code": 0,
+          "version": 0,
+          "params": 0
+        },
+        "verdict": "OOS",
+        "env_capture_class": "n/a",
+        "subflags": [
+          "out_of_scope_not_scored",
+          "declared_synthetic"
+        ]
+      },
+      {
+        "step_id": "C1",
+        "label": "Adapter and quality trimming with fastp 1.3.7",
+        "layer": "C",
+        "axes": {
+          "data": 1,
+          "code": 1,
+          "version": 1,
+          "params": 2
+        },
+        "verdict": "RI",
+        "env_capture_class": "n/a",
+        "version_subtier": "exact_pins_partial",
+        "subflags": [
+          "repo_locator_missing",
+          "input_reads_no_accession_or_checksum",
+          "env_closure_claimed_unverified"
+        ]
+      },
+      {
+        "step_id": "C2",
+        "label": "Transcript quantification with salmon 2.8.0 (index k=31, no decoys; quant with selective alignment)",
+        "layer": "C",
+        "axes": {
+          "data": 1,
+          "code": 1,
+          "version": 1,
+          "params": 2
+        },
+        "verdict": "RI",
+        "env_capture_class": "n/a",
+        "version_subtier": "exact_pins_partial",
+        "subflags": [
+          "repo_locator_missing",
+          "reference_in_repo_only",
+          "env_closure_claimed_unverified"
+        ]
+      },
+      {
+        "step_id": "C3",
+        "label": "Gene-level aggregation with tximport 1.38.2 in R 4.5.3",
+        "layer": "C",
+        "axes": {
+          "data": 1,
+          "code": 1,
+          "version": 1,
+          "params": 2
+        },
+        "verdict": "RI",
+        "env_capture_class": "n/a",
+        "version_subtier": "exact_pins_partial",
+        "subflags": [
+          "repo_locator_missing",
+          "r_script_not_named",
+          "env_closure_claimed_unverified"
+        ]
+      },
+      {
+        "step_id": "C4",
+        "label": "Differential expression with DESeq2 1.50.2 (~ condition, alpha 0.05, BH, no shrinkage)",
+        "layer": "C",
+        "axes": {
+          "data": 1,
+          "code": 1,
+          "version": 1,
+          "params": 2
+        },
+        "verdict": "RI",
+        "env_capture_class": "n/a",
+        "version_subtier": "exact_pins_partial",
+        "subflags": [
+          "repo_locator_missing",
+          "r_script_not_named",
+          "env_closure_claimed_unverified"
+        ]
+      },
+      {
+        "step_id": "C5",
+        "label": "Label-permutation check (custom R; 200 permutations, seed 20260929, default RNG)",
+        "layer": "C",
+        "axes": {
+          "data": 1,
+          "code": 1,
+          "version": 1,
+          "params": 2
+        },
+        "verdict": "RI",
+        "env_capture_class": "n/a",
+        "version_subtier": "exact_pins_partial",
+        "subflags": [
+          "repo_locator_missing",
+          "custom_script_not_named",
+          "implementation_detail_only_in_code",
+          "r_version_inferred_from_tximport_step",
+          "env_closure_claimed_unverified"
+        ]
+      },
+      {
+        "step_id": "C6",
+        "label": "QC collation with MultiQC 1.35",
+        "layer": "C",
+        "axes": {
+          "data": 1,
+          "code": 1,
+          "version": 1,
+          "params": 1
+        },
+        "verdict": "RI",
+        "env_capture_class": "n/a",
+        "version_subtier": "exact_pins_partial",
+        "subflags": [
+          "repo_locator_missing",
+          "invocation_options_not_stated",
+          "not_on_path_to_reproduction_target"
+        ]
+      }
+    ],
+    "counts": {
+      "n_R": 0,
+      "n_RI": 6,
+      "n_NI": 0,
+      "n_X": 0,
+      "S": 6,
+      "W": 1,
+      "n_fetch_required": 0,
+      "n_exact_capture_unexecuted": 0
+    },
+    "headline": {
+      "static_readiness": "0/6 (0%) - stage1 ceiling only, no R-star (R-star needs stage-2 code verification)",
+      "inference_inclusive_upper_bound": "6/6 (100%) readiness upper bound - never \"reproducible\"",
+      "coverage": "6/7 (86%) computational coverage",
+      "repro_index": {
+        "index": 0.6,
+        "coverage": 0.9,
+        "S": 6,
+        "note": "weights are guesses until Tier-2"
+      }
+    },
+    "levers": {
+      "software_env_lock": false,
+      "in_code_db_pin_classA": false,
+      "has_validated_env_capture": false,
+      "software_env_platform_coverage": "unverified (stage1)"
+    },
+    "gaps": [
+      {
+        "type": "code_locator_missing",
+        "where": "Data and code availability; Methods > Workflow and environment",
+        "missing": "The code repository is named only as `synthetic_repo`. No URL, DOI, Software Heritage ID, commit hash or release tag is given, so the Snakefile, R scripts, config and environment files cannot be located from the paper alone.",
+        "steps": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "type": "data_identifier_missing",
+        "where": "Methods > Sequencing data; Methods > Reference; Data and code availability",
+        "missing": "Reads (`data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz`), the reference FASTA and the tx2gene table are given as in-repo paths only. There is no repository accession, DOI or per-file checksum.",
+        "steps": [
+          "C1",
+          "C2",
+          "C3"
+        ]
+      },
+      {
+        "type": "data_provenance_unresolvable",
+        "where": "Data and code availability",
+        "missing": "Reads and reference are said to be regenerable byte for byte from the 'GenomicsChain self-application generator with seed 20260929', but no generator URL, version or invocation is given.",
+        "steps": [
+          "C1",
+          "C2"
+        ]
+      },
+      {
+        "type": "environment_closure_claim_unverified",
+        "where": "Methods > Workflow and environment",
+        "missing": "`envs/rnaseq.yml`, `envs/rnaseq.lock` (conda-lock, linux-64) and a Dockerfile with a digest-referenced base image are claimed, but no digest value, image name or registry reference is quoted. The digest is for the base image only; the built image used for the reported run is not stated to be published. Needs Stage-2 verification.",
+        "steps": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "type": "version_pin_unverified",
+        "where": "Methods (fastp 1.3.7, salmon 2.8.0, tximport 1.38.2, R 4.5.3, DESeq2 1.50.2, MultiQC 1.35, Snakemake 9.27.0)",
+        "missing": "Exact versions are stated in prose, but they could not be checked against package registries or the lock file at Stage 1 (no network, lock file not supplied). Stage 2 should confirm each pin resolves to a real release and matches `envs/rnaseq.lock`.",
+        "steps": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "type": "script_not_identified",
+        "where": "Methods > Gene-level aggregation; Differential expression; Permutation check",
+        "missing": "'R scripts' are said to be in the repository, but no script file names or paths are given for the tximport, DESeq2 or permutation steps.",
+        "steps": [
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "type": "implementation_detail_missing",
+        "where": "Methods > Permutation check",
+        "missing": "The prose does not say how labels are permuted (e.g. the sampling call, or whether one permutation set is shared across genes) or name the source of the normalised counts (presumably DESeq2 size-factor-normalised). Both affect exact reproduction of the perm_pvalue column if the script is unavailable.",
+        "steps": [
+          "C5"
+        ]
+      },
+      {
+        "type": "params_partial",
+        "where": "Methods > Quality control",
+        "missing": "The MultiQC invocation is not described: no input directories, options or config, and no statement that defaults were used.",
+        "steps": [
+          "C6"
+        ]
+      },
+      {
+        "type": "license_not_stated",
+        "where": "Data and code availability",
+        "missing": "No licence is stated for the code repository or the data files.",
+        "steps": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ]
+      },
+      {
+        "type": "supporting_sources_not_supplied",
+        "where": "Assessment inputs",
+        "missing": "No repo landing page or README was among the supplied sources, so artefact presence and liveness rest entirely on the paper's statements.",
+        "steps": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ]
+      }
+    ],
+    "liveness": [
+      {
+        "kind": "code_repo",
+        "verbatim": "The code repository (`synthetic_repo`) contains the Snakemake workflow, the R scripts, the environment specification and lock file, the Dockerfile, the sample sheet, the configuration, the SynthRef release 3 reference and the reads.",
+        "identifier": "synthetic_repo",
+        "url": null,
+        "status": "stated-in-paper",
+        "checked": false,
+        "note": "No URL or persistent identifier given; not resolved (no network access)."
+      },
+      {
+        "kind": "data_reads",
+        "verbatim": "The read files are `data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz` in the code repository.",
+        "identifier": null,
+        "url": null,
+        "status": "stated-in-paper",
+        "checked": false,
+        "note": "In-repo path only."
+      },
+      {
+        "kind": "data_reference",
+        "verbatim": "`data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa` ... `data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv`",
+        "identifier": null,
+        "url": null,
+        "status": "stated-in-paper",
+        "checked": false,
+        "note": "In-repo paths only; SynthRef release 3 has no external source."
+      },
+      {
+        "kind": "data_accession",
+        "verbatim": "",
+        "identifier": null,
+        "url": null,
+        "status": "none",
+        "checked": false,
+        "note": "No GEO, SRA, ENA, ArrayExpress, dbGaP, EGA, figshare or Zenodo accession appears in the text."
+      },
+      {
+        "kind": "data_generator",
+        "verbatim": "They can be regenerated byte for byte from the GenomicsChain self-application generator with seed 20260929.",
+        "identifier": null,
+        "url": null,
+        "status": "stated-in-paper",
+        "checked": false,
+        "note": "No URL or version for the generator."
+      },
+      {
+        "kind": "results_supplement",
+        "verbatim": "Supplementary Table S1 is the file `results/synthetic_supplementary_table_S1.tsv` written by the workflow, as produced by the run reported here.",
+        "identifier": null,
+        "url": null,
+        "status": "stated-in-paper",
+        "checked": false,
+        "note": "In-repo path only."
+      },
+      {
+        "kind": "environment_artifacts",
+        "verbatim": "The software environment is specified in `envs/rnaseq.yml` with exact versions and build strings, and locked for linux-64 with conda-lock (`envs/rnaseq.lock`, one package URL and checksum per line). The results reported here were produced inside the Docker image built from the repository's `Dockerfile`, whose base image is referenced by digest and whose packages are installed from the lock file.",
+        "identifier": null,
+        "url": null,
+        "status": "stated-in-paper",
+        "checked": false,
+        "note": "Claim only; no digest value or image reference quoted."
+      }
+    ],
+    "assessable": {
+      "is_assessable": true
+    },
+    "contested_corrected": [],
+    "human_signoff": {
+      "signed": false,
+      "reviewer_id": "PENDING (unsigned draft)"
+    },
+    "assessor_stack": {
+      "operator_id": "masaomi",
+      "stage": "stage1-prose-only",
+      "llm": {
+        "provider": "claude_code",
+        "model": "claude-opus-5-5",
+        "invoked_at": "2026-10-03T05:51:10Z"
+      }
+    },
+    "manifest": {
+      "b1_manifest_hash": "06da5ae0d6a1b8b42f0aa9e1680cc7ff1d46ca3ba0073c8e0e4b5908a989342b",
+      "chain_record": "not-yet-recorded",
+      "supersedes": null
+    }
+  },
+  "derived": {
+    "counts": {
+      "n_R": 0,
+      "n_RI": 6,
+      "n_NI": 0,
+      "n_X": 0,
+      "S": 6,
+      "W": 1,
+      "n_fetch_required": 0,
+      "n_exact_capture_unexecuted": 0
+    },
+    "headline": {
+      "static_readiness": "0/6 (0%) - stage1 ceiling only, no R-star (R-star needs stage-2 code verification)",
+      "inference_inclusive_upper_bound": "6/6 (100%) readiness upper bound - never \"reproducible\"",
+      "coverage": "6/7 (86%) computational coverage",
+      "repro_index": {
+        "index": 0.6,
+        "coverage": 0.9,
+        "S": 6,
+        "note": "weights are guesses until Tier-2"
+      }
+    },
+    "levers": {
+      "software_env_lock": false,
+      "in_code_db_pin_classA": false,
+      "has_validated_env_capture": false,
+      "software_env_platform_coverage": "unverified (stage1)"
+    },
+    "capture_claim": "container_digest_claimed",
+    "stage2_candidate": true
+  },
+  "guards": {
+    "schema": "ok",
+    "schema_validator": "json_schemer",
+    "b1_manifest_hash": "ok",
+    "rubric_hash_matches_corpus": true,
+    "report_json_bytes": 13585,
+    "stage_demotions": [],
+    "llm_overreach": []
+  },
+  "assessor_stack": {
+    "operator_id": "masaomi",
+    "stage": "stage1-prose-only",
+    "llm": {
+      "provider": "claude_code",
+      "model": "claude-opus-5-5",
+      "invoked_at": "2026-10-03T05:51:10Z"
+    }
+  },
+  "human_signoff_required": true,
+  "next_step": "Human review and sign-off (rubric R5 / collection protocol §10), then gc_tier1_submit on the anchor.",
+  "input_echo": {
+    "funnel_stage": "stage1-prose-only"
+  },
+  "llm_exchange": {
+    "request": {
+      "system": "You are a Tier-1 computational-reproducibility READINESS assessor (rubric v0.2.5).\nThis is Stage-1 prose triage: you assess from the supplied paper text, repo landing\npage and README PROSE ONLY. You do NOT run code and you do NOT read workflow source\nline by line (that is Stage-2). You have no network access — assess only the sources\ngiven to you. Output a JSON object ONLY, no prose around it.\n\nSTEPS\n1. Read the sources for Abstract, Methods, Data availability, Code availability. If no\n   methods text is present, set assessable.is_assessable=false with reason_if_not and\n   STILL emit the JSON — an unassessable paper is a scored outcome, never a silent drop.\n2. Route the paper (rubric Step 0): pure-computational | mixed | pure-wet-lab |\n   tool-methods | hybrid. A pure-wet-lab paper with no computational reproduction target\n   is assessable=true but has no C-steps.\n3. Find artifacts and record VERBATIM liveness — do not pre-interpret. Code repos\n   (GitHub/GitLab/Bitbucket/Zenodo/Software Heritage) and data accessions\n   (GEO/SRA/ENA/ArrayExpress/dbGaP/EGA/figshare/Zenodo). Note presence and a coarse\n   status: stated-in-paper / URL-present / none.\n4. Build a COARSE step list from the Methods prose: one step per named tool or analysis\n   invocation (rubric Step 1). Prefer FEWER, larger steps: |S| is the denominator of\n   every ratio in the report, so splitting one tool invocation into its sub-commands\n   changes the numbers without adding information. Give each step a stable step_id of\n   the form C1, C2 ... for computational steps and W1, W2 ... for wet-lab steps, and set\n   layer accordingly (W is out of scope and is not scored). Score each C-step's axes 0/1/2:\n     - data:    2 public+accessible or legitimately controlled-access; 1 accidental\n                gating or missing id; 0 absent.\n     - code:    2 public+exact; 1 reconstructable; 0 absent or private.\n     - version: PROSE PINS ONLY. A lockfile, container or conda env is only a CLAIM at\n                Stage 1, so version is AT MOST 1 for every step. Exact pins without\n                environment closure are 1. Unknown is 0.\n     - params:  2 all; 1 partial; 0 none.\n   Set verdict from the axis minimum, capped below R: at Stage 1 the top verdict is RI.\n   Use NI when a 0 axis is recoverable and X when it is not.\n   Set env_capture_class to \"n/a\" for every step.\n   Set version_subtier ONLY on steps whose version axis is 1, and only to one of\n   release_snapshot | exact_pins_partial | floating. Omit the key otherwise.\n5. Set capture_claim to exactly one of:\n   none | floating | exact_pins_partial | release_snapshot | env_lock_claimed |\n   container_digest_claimed\n   This is what the paper or README CLAIMS, not what you verified.\n6. Tag gaps against the 13-type dictionary and record them with where / missing.\n\nEmit ONLY these keys. Anything else is discarded by the caller:\npaper_type, reproduction_target, step_source, granularity_note, steps, gaps, liveness,\nassessable, capture_claim, contested_corrected.\n",
+      "messages": [
+        {
+          "role": "user",
+          "content": "=== SOURCE 1 [paper_text] ref=synthetic_manuscript.md ===\n**SYNTHETIC — FICTIONAL STUDY. Generated by GenomicsChain self-application generator; not real data, not a real study.**\n\n# [SYNTHETIC — FICTIONAL STUDY] Transcriptional response of a fictional cell line to a fictional compound\n\n**Author:** GenomicsChain Synthetic Subject Generator\n\n**Status of this document:** synthetic. The cell line, the compound, the reference, the\ngenes and the sequencing reads described here do not exist outside this document and its\nsupplement. The document was generated so that reproducibility checks can be run against a\nstudy whose correct answer is known in advance. It is not a paper and has not been, and will\nnot be, submitted anywhere as one.\n\n## Abstract\n\nSYNX-7 is a fictional small molecule reported to modulate stress-response signalling in the\nfictional cell line SYNTH-CL1. To characterise its transcriptional footprint we profiled\nSYNTH-CL1 cells exposed to SYNX-7 or to vehicle, three biological replicates each, by\nsingle-end RNA sequencing. Reads were adapter- and quality-trimmed, quantified against the\nSynthRef release 3 transcriptome by selective alignment, aggregated to genes, and tested for\ndifferential expression with a negative-binomial generalised linear model. Of 200\nannotated genes, 20 were differentially expressed at an adjusted p-value below 0.05\n(9 increased and 11 decreased under SYNX-7). A label-permutation check on\nthe normalised fold changes is reported alongside the model-based test. The complete workflow,\nenvironment specification and container recipe are provided, and every number in this report\ncan be regenerated from them.\n\n## Introduction\n\nCompounds that act on stress-response pathways often leave a broad but shallow\ntranscriptional signature, which makes the choice of quantification and testing procedure\nconsequential: small differences in trimming, in how multi-mapping reads between isoforms are\nresolved, or in how dispersion is estimated can move genes across a significance threshold.\nFor that reason the analysis below is described step by step, with the version of every tool\nand every parameter that departs from a tool's default, and the whole workflow is released as\nan executable pipeline with a pinned environment.\n\nSYNTH-CL1 is a fictional adherent line used here as a model system. SYNX-7 is a fictional\ncompound. The reference, SynthRef release 3, is a fictional transcriptome of\n355 transcripts from 200 genes; many genes carry more than one\nisoform, and isoforms of the same gene share most of their sequence, so transcript-level\nquantification has to apportion reads between them.\n\nThe aim of the study is descriptive: to list genes whose expression changes under SYNX-7 and\nto estimate the size of those changes. We make no claim about mechanism.\n\n## Methods\n\n### Experimental design\n\nSYNTH-CL1 cells were exposed either to vehicle (control) or to SYNX-7 (treated), with three\nbiological replicates per condition, giving six samples: SYNTH-S01, SYNTH-S02 and SYNTH-S03\n(control) and SYNTH-S04, SYNTH-S05 and SYNTH-S06 (treated). The sample sheet is\n`config/samples.tsv` in the code repository.\n\n### Sequencing data\n\nEach sample was sequenced single-end with 100 bp reads. The read files are\n`data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz` in the\ncode repository. Base qualities are encoded as Phred+33. The reads are synthetic; how they can be\nregenerated is stated under Data and code availability.\n\n### Reference\n\nReads were quantified against the SynthRef release 3 transcriptome\n(`data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa`, 355\ntranscripts). Transcripts were mapped to genes with the transcript-to-gene table distributed\nwith the same release (`data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv`,\n200 genes). Transcript identifiers carry a version suffix (for example\n`SYNT0001.1`), which was kept throughout.\n\n### Read trimming\n\nAdapters and low-quality bases were removed with fastp 1.3.7, one thread per sample,\nwith the adapter sequence given explicitly (`--adapter_sequence AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC`), a\nper-base quality threshold of Phred 20 (`--qualified_quality_phred 20`) and a minimum read\nlength after trimming of 30 bases (`--length_required 30`). All other options were left at\ntheir defaults. fastp's per-sample JSON reports were retained for quality control.\n\n### Transcript quantification\n\nA salmon 2.8.0 index was built from the SynthRef release 3 transcript\nsequences with a k-mer length of 31 (`salmon index --kmerLen 31`), without decoy sequences.\nTrimmed reads were quantified per sample with `salmon quant` in selective-alignment mode\n(`--validateMappings`), with automatic library-type detection (`--libType A`), single-end\ninput (`--unmatedReads`) and one thread (`--threads 1`). No bias correction and no bootstrap\nreplicates were requested; all other options were left at their defaults.\n\n### Gene-level aggregation\n\nTranscript-level estimates were summarised to genes with tximport 1.38.2\nin R 4.5.3 (`type = \"salmon\"`, the SynthRef release 3 transcript-to-gene table,\n`dropInfReps = TRUE` as no bootstrap replicates were drawn, other arguments at their defaults),\nproducing estimated counts, abundances and average transcript lengths per gene and sample.\n\n### Differential expression\n\nDifferential expression was tested with DESeq2 1.50.2. The count\nmatrix and average transcript lengths from tximport were imported with\n`DESeqDataSetFromTximport`, with the design `~ condition` and control as the reference level.\nSize factors, dispersions and coefficients were estimated with `DESeq` at default settings. The\ntreated-versus-control contrast was extracted with `results(..., alpha = 0.05)`, which applies\nindependent filtering at that level; p-values were adjusted by the Benjamini-Hochberg\nprocedure. A gene was called differentially expressed when its adjusted p-value was below 0.05.\nNo fold-change shrinkage was applied; the reported log2 fold changes are the maximum-likelihood\nestimates.\n\n### Permutation check\n\nAs a check that does not depend on the negative-binomial model, the treatment labels of the six\nsamples were permuted 200 times at random, and for every gene the\ndifference in mean log2(normalised count + 1) between the two groups was recomputed under each\npermutation. The permutation p-value is (1 + the number of permutations whose absolute\ndifference is at least the observed one) / (200 + 1). The random\nnumber generator was seeded with 20260929 (R's default generator) so that the permutation\np-values are reproducible.\n\n### Quality control\n\nTrimming and quantification reports were collated with MultiQC 1.35.\n\n### Workflow and environment\n\nAll steps were run as a Snakemake 9.27.0 workflow (`Snakefile` in the code\nrepository) with one core. The software environment is specified in `envs/rnaseq.yml` with\nexact versions and build strings, and locked for linux-64 with conda-lock\n(`envs/rnaseq.lock`, one package URL and checksum per line). The results reported here were\nproduced inside the Docker image built from the repository's `Dockerfile`, whose base image is\nreferenced by digest and whose packages are installed from the lock file. Parameters that are\nnot command-line options (paths, adapter, thresholds, number of permutations and the permutation\nseed) are recorded in `config/config.yaml`.\n\n## Results\n\n### Read processing\n\nThe six libraries contained 82,216–111,190 reads each. After trimming,\n100.0% of reads were retained per sample. Salmon assigned\n99.99% of trimmed reads to the SynthRef release 3 transcriptome, and the\nlibrary type was detected as `U` in every sample.\n\n### Differential expression\n\nOf the 200 genes, 200 passed independent filtering and were tested.\n20 genes were differentially expressed at an adjusted p-value below 0.05:\n9 with higher and 11 with lower expression under SYNX-7. Their absolute\nlog2 fold changes ranged from 0.81 to 2.66. The ten genes with the smallest adjusted\np-values are listed in Table 1; the full results for all genes are in Supplementary Table S1.\n\n**Table 1.** The ten genes with the smallest adjusted p-values (treated versus control).\n\n| Gene | Mean normalised count | log2 fold change | Adjusted p-value | Permutation p-value |\n|---|---:|---:|---:|---:|\n| SYN0143 | 146.3 | -2.66 | 3.38e-20 | 0.095 |\n| SYN0195 | 188.1 | -2.07 | 1.09e-14 | 0.095 |\n| SYN0098 | 161.6 | -2.19 | 2.29e-14 | 0.095 |\n| SYN0200 | 2136.3 | 1.76 | 3.23e-14 | 0.095 |\n| SYN0063 | 1110.9 | 1.92 | 1.36e-13 | 0.095 |\n| SYN0153 | 110.6 | -2.36 | 1.83e-12 | 0.095 |\n| SYN0018 | 99.5 | -2.09 | 5.89e-12 | 0.095 |\n| SYN0185 | 1664.4 | 2.10 | 1.30e-11 | 0.095 |\n| SYN0023 | 106.0 | -2.16 | 4.84e-11 | 0.095 |\n| SYN0060 | 621.6 | -1.70 | 1.63e-10 | 0.095 |\n\n### Permutation check\n\nOf the 20 genes called differentially expressed, 0 also had a\npermutation p-value below 0.05. With six samples in two groups of three, the permutation test\ncannot reach very small p-values, so it is reported as a check on direction and rough strength\nrather than as a second significance call.\n\n## Discussion\n\nSYNX-7 changes the expression of the 20 genes reported above in SYNTH-CL1, with the\nfold changes given in Table 1 and Supplementary Table S1. The modest number of replicates bounds\nwhat can be detected: genes with low expression or small changes will be missed, and the list in\nSupplementary Table S1 should be read as the changes this design could detect rather than as a\ncomplete account of the compound's effect.\n\nTwo choices in the analysis deserve mention. Quantification with selective alignment and\naggregation with tximport lets reads that are compatible with several isoforms of a gene count\ntowards that gene without forcing an early assignment to one isoform. The permutation check\nreports a model-free view of the same contrast; agreement between it and the model-based test\nindicates that the calls are not an artefact of dispersion estimation, although with three\nreplicates per group it cannot by itself establish significance.\n\nEvery number in this report was produced by the workflow in the code repository, run once, in\nthe container described above. The same workflow run again on the same inputs should reproduce\nSupplementary Table S1 byte for byte.\n\n## Data and code availability\n\nThe code repository (`synthetic_repo`) contains the Snakemake workflow, the R scripts, the\nenvironment specification and lock file, the Dockerfile, the sample sheet, the configuration,\nthe SynthRef release 3 reference and the reads.\n\nThe reads and the reference are synthetic. They can be regenerated byte for byte from the\nGenomicsChain self-application generator with seed 20260929.\n\nSupplementary Table S1 is the file `results/synthetic_supplementary_table_S1.tsv` written by\nthe workflow, as produced by the run reported here. Its columns are gene_id, baseMean,\nlog2FoldChange, lfcSE, stat, pvalue, padj and perm_pvalue.\n\n## References\n\nOmitted. This is a synthetic document; the tools used are named in Methods with their versions.\n"
+        }
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "paper_type",
+          "steps",
+          "gaps",
+          "liveness",
+          "assessable",
+          "capture_claim"
+        ],
+        "properties": {
+          "paper_type": {
+            "enum": [
+              "pure-computational",
+              "mixed",
+              "pure-wet-lab",
+              "tool-methods",
+              "hybrid"
+            ]
+          },
+          "reproduction_target": {
+            "type": "string"
+          },
+          "step_source": {
+            "enum": [
+              "snakefile",
+              "cwl",
+              "nextflow",
+              "wdl",
+              "makefile",
+              "prose-methods",
+              "shared-canonical"
+            ]
+          },
+          "granularity_note": {
+            "type": "string"
+          },
+          "capture_claim": {
+            "enum": [
+              "none",
+              "floating",
+              "exact_pins_partial",
+              "release_snapshot",
+              "env_lock_claimed",
+              "container_digest_claimed"
+            ]
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "step_id",
+                "layer",
+                "axes",
+                "verdict"
+              ],
+              "properties": {
+                "step_id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "layer": {
+                  "enum": [
+                    "C",
+                    "W"
+                  ]
+                },
+                "axes": {
+                  "type": "object",
+                  "required": [
+                    "data",
+                    "code",
+                    "version",
+                    "params"
+                  ],
+                  "properties": {
+                    "data": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 2
+                    },
+                    "code": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 2
+                    },
+                    "version": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 2
+                    },
+                    "params": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 2
+                    }
+                  }
+                },
+                "verdict": {
+                  "enum": [
+                    "R",
+                    "RI",
+                    "NI",
+                    "X",
+                    "OOS"
+                  ]
+                },
+                "env_capture_class": {
+                  "enum": [
+                    "A_verified_in_code",
+                    "B_pin_prose_only",
+                    "C_mutable_latest",
+                    "n/a"
+                  ]
+                },
+                "version_subtier": {
+                  "enum": [
+                    "release_snapshot",
+                    "exact_pins_partial",
+                    "floating"
+                  ]
+                },
+                "subflags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "gaps": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "liveness": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "assessable": {
+            "type": "object",
+            "required": [
+              "is_assessable"
+            ],
+            "properties": {
+              "is_assessable": {
+                "type": "boolean"
+              },
+              "reason_if_not": {
+                "type": "string"
+              }
+            }
+          },
+          "contested_corrected": {
+            "type": "array"
+          }
+        }
+      },
+      "model": "claude-opus-5-5",
+      "provider_override": "claude_code"
+    },
+    "response": {
+      "status": "ok",
+      "provider": "claude_code",
+      "requested_provider": "claude_code",
+      "model": "claude-opus-5-5",
+      "response": {
+        "content": "{\"paper_type\":\"mixed\",\"reproduction_target\":\"Supplementary Table S1 (`results/synthetic_supplementary_table_S1.tsv`; columns gene_id, baseMean, log2FoldChange, lfcSE, stat, pvalue, padj, perm_pvalue) for 200 genes, treated vs control. Headline numbers: 20 genes differentially expressed at adjusted p < 0.05 (9 increased, 11 decreased), absolute log2 fold changes 0.81-2.66, and the Table 1 top-10 genes. The paper claims byte-for-byte regeneration of S1.\",\"step_source\":\"prose-methods\",\"granularity_note\":\"Six C-steps, one per named tool or analysis; salmon index and salmon quant are merged into one step. Snakemake is treated as the orchestrator and synthetic read generation as data provenance, so neither is a step. One W-step covers the narrated cell exposure and sequencing; it is not scored, and the document declares itself synthetic. Only the paper text was supplied (no repo landing page or README), so every repo-side artefact (Snakefile, lock file, Dockerfile, config, data files) is a prose claim. The 13-type gap dictionary was not among the supplied sources, so the gap `type` labels are descriptive best-effort tags that need mapping to the canonical dictionary.\",\"capture_claim\":\"container_digest_claimed\",\"steps\":[{\"step_id\":\"W1\",\"label\":\"Cell exposure (SYNX-7 vs vehicle, 3 replicates each) and single-end 100 bp RNA sequencing; narrative only, reads are stated to be synthetic\",\"layer\":\"W\",\"axes\":{\"data\":0,\"code\":0,\"version\":0,\"params\":0},\"verdict\":\"OOS\",\"env_capture_class\":\"n/a\",\"subflags\":[\"out_of_scope_not_scored\",\"declared_synthetic\"]},{\"step_id\":\"C1\",\"label\":\"Adapter and quality trimming with fastp 1.3.7\",\"layer\":\"C\",\"axes\":{\"data\":1,\"code\":1,\"version\":1,\"params\":2},\"verdict\":\"RI\",\"env_capture_class\":\"n/a\",\"version_subtier\":\"exact_pins_partial\",\"subflags\":[\"repo_locator_missing\",\"input_reads_no_accession_or_checksum\",\"env_closure_claimed_unverified\"]},{\"step_id\":\"C2\",\"label\":\"Transcript quantification with salmon 2.8.0 (index k=31, no decoys; quant with selective alignment)\",\"layer\":\"C\",\"axes\":{\"data\":1,\"code\":1,\"version\":1,\"params\":2},\"verdict\":\"RI\",\"env_capture_class\":\"n/a\",\"version_subtier\":\"exact_pins_partial\",\"subflags\":[\"repo_locator_missing\",\"reference_in_repo_only\",\"env_closure_claimed_unverified\"]},{\"step_id\":\"C3\",\"label\":\"Gene-level aggregation with tximport 1.38.2 in R 4.5.3\",\"layer\":\"C\",\"axes\":{\"data\":1,\"code\":1,\"version\":1,\"params\":2},\"verdict\":\"RI\",\"env_capture_class\":\"n/a\",\"version_subtier\":\"exact_pins_partial\",\"subflags\":[\"repo_locator_missing\",\"r_script_not_named\",\"env_closure_claimed_unverified\"]},{\"step_id\":\"C4\",\"label\":\"Differential expression with DESeq2 1.50.2 (~ condition, alpha 0.05, BH, no shrinkage)\",\"layer\":\"C\",\"axes\":{\"data\":1,\"code\":1,\"version\":1,\"params\":2},\"verdict\":\"RI\",\"env_capture_class\":\"n/a\",\"version_subtier\":\"exact_pins_partial\",\"subflags\":[\"repo_locator_missing\",\"r_script_not_named\",\"env_closure_claimed_unverified\"]},{\"step_id\":\"C5\",\"label\":\"Label-permutation check (custom R; 200 permutations, seed 20260929, default RNG)\",\"layer\":\"C\",\"axes\":{\"data\":1,\"code\":1,\"version\":1,\"params\":2},\"verdict\":\"RI\",\"env_capture_class\":\"n/a\",\"version_subtier\":\"exact_pins_partial\",\"subflags\":[\"repo_locator_missing\",\"custom_script_not_named\",\"implementation_detail_only_in_code\",\"r_version_inferred_from_tximport_step\",\"env_closure_claimed_unverified\"]},{\"step_id\":\"C6\",\"label\":\"QC collation with MultiQC 1.35\",\"layer\":\"C\",\"axes\":{\"data\":1,\"code\":1,\"version\":1,\"params\":1},\"verdict\":\"RI\",\"env_capture_class\":\"n/a\",\"version_subtier\":\"exact_pins_partial\",\"subflags\":[\"repo_locator_missing\",\"invocation_options_not_stated\",\"not_on_path_to_reproduction_target\"]}],\"gaps\":[{\"type\":\"code_locator_missing\",\"where\":\"Data and code availability; Methods > Workflow and environment\",\"missing\":\"The code repository is named only as `synthetic_repo`. No URL, DOI, Software Heritage ID, commit hash or release tag is given, so the Snakefile, R scripts, config and environment files cannot be located from the paper alone.\",\"steps\":[\"C1\",\"C2\",\"C3\",\"C4\",\"C5\",\"C6\"]},{\"type\":\"data_identifier_missing\",\"where\":\"Methods > Sequencing data; Methods > Reference; Data and code availability\",\"missing\":\"Reads (`data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz`), the reference FASTA and the tx2gene table are given as in-repo paths only. There is no repository accession, DOI or per-file checksum.\",\"steps\":[\"C1\",\"C2\",\"C3\"]},{\"type\":\"data_provenance_unresolvable\",\"where\":\"Data and code availability\",\"missing\":\"Reads and reference are said to be regenerable byte for byte from the 'GenomicsChain self-application generator with seed 20260929', but no generator URL, version or invocation is given.\",\"steps\":[\"C1\",\"C2\"]},{\"type\":\"environment_closure_claim_unverified\",\"where\":\"Methods > Workflow and environment\",\"missing\":\"`envs/rnaseq.yml`, `envs/rnaseq.lock` (conda-lock, linux-64) and a Dockerfile with a digest-referenced base image are claimed, but no digest value, image name or registry reference is quoted. The digest is for the base image only; the built image used for the reported run is not stated to be published. Needs Stage-2 verification.\",\"steps\":[\"C1\",\"C2\",\"C3\",\"C4\",\"C5\",\"C6\"]},{\"type\":\"version_pin_unverified\",\"where\":\"Methods (fastp 1.3.7, salmon 2.8.0, tximport 1.38.2, R 4.5.3, DESeq2 1.50.2, MultiQC 1.35, Snakemake 9.27.0)\",\"missing\":\"Exact versions are stated in prose, but they could not be checked against package registries or the lock file at Stage 1 (no network, lock file not supplied). Stage 2 should confirm each pin resolves to a real release and matches `envs/rnaseq.lock`.\",\"steps\":[\"C1\",\"C2\",\"C3\",\"C4\",\"C5\",\"C6\"]},{\"type\":\"script_not_identified\",\"where\":\"Methods > Gene-level aggregation; Differential expression; Permutation check\",\"missing\":\"'R scripts' are said to be in the repository, but no script file names or paths are given for the tximport, DESeq2 or permutation steps.\",\"steps\":[\"C3\",\"C4\",\"C5\"]},{\"type\":\"implementation_detail_missing\",\"where\":\"Methods > Permutation check\",\"missing\":\"The prose does not say how labels are permuted (e.g. the sampling call, or whether one permutation set is shared across genes) or name the source of the normalised counts (presumably DESeq2 size-factor-normalised). Both affect exact reproduction of the perm_pvalue column if the script is unavailable.\",\"steps\":[\"C5\"]},{\"type\":\"params_partial\",\"where\":\"Methods > Quality control\",\"missing\":\"The MultiQC invocation is not described: no input directories, options or config, and no statement that defaults were used.\",\"steps\":[\"C6\"]},{\"type\":\"license_not_stated\",\"where\":\"Data and code availability\",\"missing\":\"No licence is stated for the code repository or the data files.\",\"steps\":[\"C1\",\"C2\",\"C3\",\"C4\",\"C5\",\"C6\"]},{\"type\":\"supporting_sources_not_supplied\",\"where\":\"Assessment inputs\",\"missing\":\"No repo landing page or README was among the supplied sources, so artefact presence and liveness rest entirely on the paper's statements.\",\"steps\":[\"C1\",\"C2\",\"C3\",\"C4\",\"C5\",\"C6\"]}],\"liveness\":[{\"kind\":\"code_repo\",\"verbatim\":\"The code repository (`synthetic_repo`) contains the Snakemake workflow, the R scripts, the environment specification and lock file, the Dockerfile, the sample sheet, the configuration, the SynthRef release 3 reference and the reads.\",\"identifier\":\"synthetic_repo\",\"url\":null,\"status\":\"stated-in-paper\",\"checked\":false,\"note\":\"No URL or persistent identifier given; not resolved (no network access).\"},{\"kind\":\"data_reads\",\"verbatim\":\"The read files are `data/synthetic_reads/synthetic_SYNTH-S01.fastq.gz` to `synthetic_SYNTH-S06.fastq.gz` in the code repository.\",\"identifier\":null,\"url\":null,\"status\":\"stated-in-paper\",\"checked\":false,\"note\":\"In-repo path only.\"},{\"kind\":\"data_reference\",\"verbatim\":\"`data/synthetic_reference/synthetic_SynthRef_r3.transcripts.fa` ... `data/synthetic_reference/synthetic_SynthRef_r3.tx2gene.tsv`\",\"identifier\":null,\"url\":null,\"status\":\"stated-in-paper\",\"checked\":false,\"note\":\"In-repo paths only; SynthRef release 3 has no external source.\"},{\"kind\":\"data_accession\",\"verbatim\":\"\",\"identifier\":null,\"url\":null,\"status\":\"none\",\"checked\":false,\"note\":\"No GEO, SRA, ENA, ArrayExpress, dbGaP, EGA, figshare or Zenodo accession appears in the text.\"},{\"kind\":\"data_generator\",\"verbatim\":\"They can be regenerated byte for byte from the GenomicsChain self-application generator with seed 20260929.\",\"identifier\":null,\"url\":null,\"status\":\"stated-in-paper\",\"checked\":false,\"note\":\"No URL or version for the generator.\"},{\"kind\":\"results_supplement\",\"verbatim\":\"Supplementary Table S1 is the file `results/synthetic_supplementary_table_S1.tsv` written by the workflow, as produced by the run reported here.\",\"identifier\":null,\"url\":null,\"status\":\"stated-in-paper\",\"checked\":false,\"note\":\"In-repo path only.\"},{\"kind\":\"environment_artifacts\",\"verbatim\":\"The software environment is specified in `envs/rnaseq.yml` with exact versions and build strings, and locked for linux-64 with conda-lock (`envs/rnaseq.lock`, one package URL and checksum per line). The results reported here were produced inside the Docker image built from the repository's `Dockerfile`, whose base image is referenced by digest and whose packages are installed from the lock file.\",\"identifier\":null,\"url\":null,\"status\":\"stated-in-paper\",\"checked\":false,\"note\":\"Claim only; no digest value or image reference quoted.\"}],\"assessable\":{\"is_assessable\":true},\"contested_corrected\":[]}",
+        "tool_use": null,
+        "stop_reason": "end_turn",
+        "model": "claude-opus-5-5",
+        "model_observed": "claude-opus-5-5",
+        "model_usage": {
+          "claude-opus-5-5": {
+            "inputTokens": 2,
+            "outputTokens": 12013,
+            "cacheReadInputTokens": 10117,
+            "cacheCreationInputTokens": 0,
+            "webSearchRequests": 0,
+            "costUSD": 0.2422914,
+            "contextWindow": 1000000,
+            "maxOutputTokens": 128000,
+            "thinkingTokens": 8218,
+            "canonicalModel": "claude-opus-5-5",
+            "provider": "firstParty",
+            "costBasis": "list"
+          }
+        },
+        "api_error_status": null,
+        "fast_mode_state": "off",
+        "terminal_reason": "completed"
+      },
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 12013,
+        "total_tokens": 12015
+      },
+      "snapshot": {
+        "timestamp": "2026-10-03T07:53:05+02:00",
+        "model": "claude-opus-5-5",
+        "system_prompt_hash": "59f7619981b324ad",
+        "messages_count": 1,
+        "tool_schemas_provided": [],
+        "response_summary_length": 9424
+      }
+    }
+  }
+}
