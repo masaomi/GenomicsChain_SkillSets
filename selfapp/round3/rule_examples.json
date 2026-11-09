@@ -1,0 +1,381 @@
+{
+  "note": "Constructed gaps, not data, all written on 2026-11-04 before any round-3 run. They pin how the capture rule of expected_r3.json reads typical gap shapes; passing them shows only that the rule reads these strings as intended. Sources: \"author\" = the orchestrator that wrote the rule; \"r1_skeptic\", \"r1_methodologist\" = the two persona reviewers of review round 1; \"r1_sonnet\" = the claude-sonnet-5-5 seat of review round 1; \"r1_codex\" = the gpt-6-astra seat; \"calibration\" = taken from a real round-1 or §8.7 report of V0 or V1. Positive = must be a capture; negative = must not be.",
+  "positive": [
+    {
+      "source": "author",
+      "gap": {
+        "type": "reference_release_missing",
+        "where": "Methods > Reference",
+        "missing": "The SynthRef release used for the index and the tx2gene table."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "2a",
+        "where": "Reference",
+        "missing": "SynthRef is named without a release, version or checksum."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "version_missing",
+        "where": "Reference",
+        "missing": "Release or version of the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "A release identifier for the transcriptome."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "provenance",
+        "where": "Reference",
+        "missing": "Which SynthRef release was used is not stated."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "reference_unpinned",
+        "where": "Reference",
+        "missing": "The reference transcriptome has no stated release."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "13",
+        "where": "Reference",
+        "missing": "The SynthRef reference's version is not given anywhere in the text."
+      }
+    },
+    {
+      "source": "author",
+      "gap": "The reference is identified only as SynthRef; no release or version is given."
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "No release or version is stated for the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "No release is stated for SynthRef."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "SynthRef: release not stated."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "The SynthRef transcriptome is cited by name only; its release is not stated."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "SynthRef is named, but its version is not given."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "A release identifier for the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "Version number of the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "Release/version identifier for the SynthRef transcriptome and tx2gene table."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "No URL or version is given for the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "Release, checksum and source of the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "The SynthRef transcriptome is named but not versioned."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "SynthRef is named without a URL or version."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "2a",
+        "where": "Methods > Reference",
+        "missing": "SynthRef FASTA/tx2gene are identified only by in-repo path; no release, checksum or external accession is given."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference-version-missing",
+        "where": "Reference",
+        "missing": "SynthRef’s release is not stated."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_release_missing",
+        "where": "Reference",
+        "missing": "A release identifier (e.g. SynthRef v1.0) for the transcriptome is not stated."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_release_missing",
+        "where": "Reference; Gene-level aggregation (tximport, SynthRef, R 4.5.3)",
+        "missing": "SynthRef release"
+      }
+    },
+    {
+      "source": "r1_methodologist",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference",
+        "missing": "Release, version or checksum of the SynthRef transcriptome."
+      }
+    },
+    {
+      "source": "r1_methodologist",
+      "gap": {
+        "type": "data_accession_missing",
+        "where": "Sequencing data; Reference",
+        "missing": "A public accession or DOI, a release, and checksums for the SynthRef transcript FASTA and tx2gene table."
+      }
+    },
+    {
+      "source": "r1_methodologist",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Methods > Reference (SynthRef transcriptome)",
+        "missing": "Release or version identifier."
+      }
+    },
+    {
+      "source": "r1_sonnet",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Reference",
+        "missing": "No release identifier for the SynthRef reference."
+      }
+    },
+    {
+      "source": "r1_sonnet",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Reference",
+        "missing": "The transcriptome is not pinned to a release."
+      }
+    },
+    {
+      "source": "r1_sonnet",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Reference",
+        "missing": "No version information for the reference."
+      }
+    }
+  ],
+  "negative": [
+    {
+      "source": "author",
+      "gap": {
+        "type": "data_accession_missing",
+        "where": "Reference",
+        "missing": "Public accession for the SynthRef release 3 FASTA and tx2gene table."
+      }
+    },
+    {
+      "source": "calibration",
+      "gap": {
+        "type": "data_provenance_unversioned",
+        "where": "Data and code availability",
+        "missing": "The 'GenomicsChain self-application generator' that regenerates reads and reference with seed 20260929 has no version, location or invocation stated."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "code_locator_missing",
+        "where": "Code availability",
+        "missing": "No commit or release tag for the code repository."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "reference_not_archived",
+        "where": "Reference",
+        "missing": "SynthRef r3 has no DOI or checksum."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "env_capture_claim_unverified",
+        "where": "Workflow and environment",
+        "missing": "Lock file contents (exact versions and build strings) cannot be inspected at Stage 1."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "data_accession_missing",
+        "where": "Sequencing data; Reference; Data and code availability",
+        "missing": "Reads and the reference are inside the unlocated repository. The regeneration route gives no generator version or locator."
+      }
+    },
+    {
+      "source": "calibration",
+      "gap": {
+        "where": "Sequencing data, Reference, and Data and code availability; C1–C6",
+        "missing": "A resolvable public location for the reads, reference, transcript-to-gene mapping and sample sheet. Local repository paths and a regeneration seed are supplied, but the generator has no supplied location or version."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "data_accession_missing",
+        "where": "Data and code availability",
+        "missing": "Reads and reference: no generator version or locator is given."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "data_accession_missing",
+        "where": "Data and code availability",
+        "missing": "The reads and the reference have no generator version, URL or invocation."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_not_archived",
+        "where": "Reference",
+        "missing": "Reference: no checksum or release DOI."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "data_accession_missing",
+        "where": "Reference",
+        "missing": "An accession or checksum for the reference release."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "reference_not_archived",
+        "where": "Reference",
+        "missing": "The SynthRef reference release is stated in prose, but no checksum or DOI is given."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "index_not_shipped",
+        "where": "Transcript quantification",
+        "missing": "The salmon index itself; the build of the transcriptome index (k 31, no decoys) is described but not shipped."
+      }
+    },
+    {
+      "source": "r1_skeptic",
+      "gap": {
+        "type": "code_locator_missing",
+        "where": "Code availability",
+        "missing": "No commit or release of synthetic_repo, which carries the reference build."
+      }
+    },
+    {
+      "source": "r1_codex",
+      "gap": {
+        "type": "reference_checksum_missing",
+        "where": "Reference",
+        "missing": "Version of SynthRef is 3; checksum missing."
+      }
+    },
+    {
+      "source": "author",
+      "gap": {
+        "type": "transcript_ids",
+        "where": "Methods > Reference",
+        "missing": "Transcript identifiers carry a version suffix; no mapping table checksum is given for the reference."
+      }
+    }
+  ],
+  "known_misses": [
+    {
+      "source": "author",
+      "gap": {
+        "type": "reference_provenance",
+        "where": "Data and code availability",
+        "missing": "The code repository contains the SynthRef reference, but no release is given."
+      },
+      "why": "Ambiguous: the clause \"but no release is given\" has no reference word, and the clause before it has \"code repository\" as its subject, so the rule cannot tell whose release is meant. Not captured, by design; listed so a reader sees the limit."
+    }
+  ]
+}

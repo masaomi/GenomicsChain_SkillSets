@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "report_schema_v0_2_5.json",
+  "title": "Tier-1 Reproducibility Assessment (canonical machine record, v0.2.5)",
+  "description": "v0.2.5 freeze. Extends v0.2.1 with: metric_semantics_version stamp (Δ6 — refuse cross-version pooling); per-step env_capture_class (A/B/C) from the mandatory in-code capture-verification (collection protocol Δ-B); version_subtier; the two independent paper-level levers (software env lock vs in-code DB pin, Δ-C); has_validated_env_capture (gates whether per-paper static_readiness is reported, P2). Verdict letter R now means R★ = 'declared-environment closure (unexecuted)' at Tier-1 (P5); it is NOT Tier-2 executed-R. The human report is RENDERED FROM this JSON, never authored instead of it.",
+  "type": "object",
+  "required": [
+    "rubric_version", "metric_semantics_version", "rubric_hash", "canonical_id", "paper_type",
+    "steps", "counts", "headline", "levers", "gaps", "liveness",
+    "human_signoff", "manifest"
+  ],
+  "properties": {
+    "rubric_version": { "type": "string", "const": "0.2.5" },
+    "metric_semantics_version": {
+      "type": "string", "const": "0.2.5",
+      "description": "Δ6 — static_readiness/env_capture_class semantics. Pooling MUST refuse to mix with v0.2.1 'strict'."
+    },
+    "rubric_hash": { "type": "string" },
+    "assessor_id": { "type": "string" },
+    "assessed_at": { "type": "string" },
+    "canonical_id": {
+      "type": "object",
+      "required": ["value", "kind"],
+      "properties": {
+        "value": { "type": "string" },
+        "kind": { "enum": ["doi", "pmid", "pdf_sha256", "repo_url"] },
+        "aliases": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "paper_type": { "enum": ["pure-computational", "mixed", "pure-wet-lab", "tool-methods", "hybrid"] },
+    "reproduction_target": { "type": "string" },
+    "step_source": { "enum": ["snakefile", "cwl", "nextflow", "wdl", "makefile", "prose-methods", "shared-canonical"] },
+    "granularity_note": { "type": "string" },
+    "funnel_stage": {
+      "enum": ["stage1-prose-only", "stage2-code-verified"],
+      "description": "collection protocol Δ-A. Only stage2-code-verified papers may assign R★ on env grounds; stage1 assigns a ceiling only."
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["step_id", "layer", "axes", "verdict"],
+        "properties": {
+          "step_id": { "type": "string" },
+          "label": { "type": "string" },
+          "layer": { "enum": ["C", "W"] },
+          "axes": {
+            "type": "object",
+            "required": ["data", "code", "version", "params"],
+            "properties": {
+              "data": { "type": "integer", "minimum": 0, "maximum": 2 },
+              "code": { "type": "integer", "minimum": 0, "maximum": 2 },
+              "version": { "type": "integer", "minimum": 0, "maximum": 2 },
+              "params": { "type": "integer", "minimum": 0, "maximum": 2 }
+            }
+          },
+          "verdict": {
+            "enum": ["R", "RI", "NI", "X", "OOS"],
+            "description": "At Tier-1, R = R★ (declared-environment closure, unexecuted). Not Tier-2 executed-R."
+          },
+          "env_capture_class": {
+            "enum": ["A_verified_in_code", "B_pin_prose_only", "C_mutable_latest", "n/a"],
+            "description": "Δ-B. Required for any DB/external-resource-consuming step; 'n/a' for pure-compute-on-internal-intermediates. Only class A keeps R★-eligibility; B caps at RI (fetch-pin-prose-only); C is fatal below R★ (mutable-fetch-fatal) and poisons downstream consumers."
+          },
+          "version_subtier": {
+            "enum": ["release_snapshot", "exact_pins_partial", "floating"],
+            "description": "Δ5 — reported when version=1 (ordering: release_snapshot > exact_pins_partial > floating)."
+          },
+          "subflags": {
+            "type": "array",
+            "items": { "enum": [
+              "distributional-only", "needs-supplement", "env-hardcoded",
+              "published-code-bug", "controlled-access", "license-gated",
+              "lock-present-unexecuted", "redundancy-rescue-authoritative",
+              "fetch-required", "fetch-pin-prose-only", "mutable-fetch-fatal",
+              "capture-static-only", "syslib-closure-unchecked", "workflow-ref-unpinned"
+            ] }
+          }
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": ["n_R", "n_RI", "n_NI", "n_X", "S", "W"],
+      "properties": {
+        "n_R": { "type": "integer", "description": "count of R★ (Tier-1 declared-env-closure-unexecuted) steps" },
+        "n_RI": { "type": "integer" }, "n_NI": { "type": "integer" },
+        "n_X": { "type": "integer" }, "S": { "type": "integer" }, "W": { "type": "integer" },
+        "n_fetch_required": { "type": "integer", "description": "R★-eligible steps carrying env_capture_class A (fetch-required). P4 — forbidden to omit alongside static_readiness." },
+        "n_exact_capture_unexecuted": { "type": "integer", "description": "steps at version=2 exact capture, unexecuted." }
+      }
+    },
+    "headline": {
+      "type": "object",
+      "required": ["static_readiness", "inference_inclusive_upper_bound", "coverage"],
+      "properties": {
+        "static_readiness": {
+          "type": "string",
+          "description": "n_R★/|S| — MUST carry the inline qualifier 'unexecuted; declared environment statically valid but not verified as the env that produced the results' and co-report n_exact_capture_unexecuted + n_fetch_required (P4). Report per-paper only when has_validated_env_capture=true (P2)."
+        },
+        "inference_inclusive_upper_bound": { "type": "string" },
+        "coverage": { "type": "string" },
+        "repro_index": {
+          "type": ["object", "null"],
+          "properties": {
+            "value": { "type": "number" },
+            "coverage": { "type": "string" },
+            "S": { "type": "integer" },
+            "weights_provisional": { "type": "boolean", "const": true }
+          }
+        }
+      }
+    },
+    "levers": {
+      "type": "object",
+      "description": "Δ-C — the two orthogonal paper-level Bernoulli levers. Aggregated separately; NEVER merged into a single 'env capture' number.",
+      "required": ["software_env_lock", "in_code_db_pin_classA", "has_validated_env_capture"],
+      "properties": {
+        "software_env_lock": {
+          "type": "boolean",
+          "description": "does the paper ship a statically-complete environment lock (resolution unverified) for a declared platform? (conda-lock/renv.lock/pixi.lock/image-digest passing rubric Δ2/Δ4)"
+        },
+        "in_code_db_pin_classA": {
+          "type": "boolean",
+          "description": "does the executable workflow obtain ALL external DBs via env_capture_class A (no B, no C)?"
+        },
+        "has_validated_env_capture": {
+          "type": "boolean",
+          "description": "true iff at least one step reaches R★. Gates per-paper static_readiness reporting (P2)."
+        },
+        "software_env_platform_coverage": {
+          "type": "string",
+          "description": "e.g. 'linux-64 only'; declared-but-uncovered platforms are a finding."
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "where", "missing"],
+        "properties": {
+          "type": { "type": "integer" },
+          "where": { "type": "string" },
+          "missing": { "type": "string" },
+          "how_to_close": { "type": "string" }
+        }
+      }
+    },
+    "liveness": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["artifact", "http_status", "checked_at"],
+        "properties": {
+          "artifact": { "type": "string" },
+          "http_status": { "type": "string" },
+          "checked_at": { "type": "string" },
+          "network_context": { "type": "string" }
+        }
+      }
+    },
+    "assessable": {
+      "type": "object",
+      "properties": {
+        "is_assessable": { "type": "boolean" },
+        "reason_if_not": { "enum": ["paywalled", "no-methods", "no-repo", "non-english", "other"] }
+      }
+    },
+    "contested_corrected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step_id": { "type": "string" },
+          "llm_proposed": { "type": "string" },
+          "human_corrected": { "type": "string" },
+          "rationale": { "type": "string" }
+        }
+      }
+    },
+    "supersedes_metric_version": {
+      "type": ["string", "null"],
+      "description": "the metric_semantics_version this report re-adjudicates from (e.g. '0.2.1'). Re-adjudication, not re-derivation (Δ6)."
+    },
+    "human_signoff": {
+      "type": "object",
+      "required": ["signed", "reviewer_id"],
+      "properties": {
+        "signed": { "type": "boolean" },
+        "reviewer_id": { "type": "string" },
+        "signed_at": { "type": "string" }
+      }
+    },
+    "manifest": {
+      "type": "object",
+      "required": ["b1_manifest_hash"],
+      "properties": {
+        "b1_manifest_hash": { "type": "string" },
+        "chain_record": { "type": "string" },
+        "supersedes": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

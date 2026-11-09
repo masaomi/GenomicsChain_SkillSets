@@ -25,6 +25,9 @@ checkable; how each one scored is not published.
 | `sampler.rb` | the July 2026 draw: builds the 2025-Q4 frame from the bioRxiv API and takes the seeded shuffle | sampling pre-registration v1.1, 2026-07-27 (on the earlier instance's ledger) |
 | `stage1_assessor_prompt.md` | stage-1 assessor prompt (rubric v0.2.5) | held constant since July; `ca714cda…` in the re-read registrations |
 | `stage2_assessor_prompt.md` | stage-2 assessor prompt | script manifest, 2026-10-15 |
+| `rater2_batch1_workflow_2026_09_02.js`, `rater2_batch1_cont_workflow_2026_09_02.js` | rater 2 (claude-opus-5, xhigh), original draw idx 1–100, and its continuation; copied byte-identical on 2026-11-09 from the earlier instance's `log/repro_survey_2026_07/` (sha256 `f0114e18…`, `a7ab320b…`). Their item list names papers and is not here | pre-registered 2026-09-02 (this instance's chain #24) |
+| (none) | the July reading (claude-opus-4-6): no launch script for it survives in the earlier instance's `log/repro_survey_2026_07/`; its reads used `stage1_assessor_prompt.md` (byte-identical to the earlier instance's copy) | sampling pre-registration v1.1, 2026-07-27 |
+| `report_schema_v0_2_5.json` | the report schema the after-run checks and `aggregate.rb` validate against (sha256 `17fd3a88…`); the scripts still read it from an absolute path, and are not edited, so their hashes stay as recorded | added 2026-11-09 |
 | `rater3_batch1_workflow_2026_09_30.js` | rater 3 (claude-opus-5-5, xhigh), original draw idx 1–100 | launch record, 2026-09-30 |
 | `rater3_batch2_retest_workflow_2026_10_01.js` | rater 3, idx 101–201 and the 20-paper retest | launch record, 2026-10-01 |
 | `extension_items.rb` | rebuilds the 2025-Q4 frame from the July API cache; next positions of the July shuffle | extension record, 2026-10-12 |

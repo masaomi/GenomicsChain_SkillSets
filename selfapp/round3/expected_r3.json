@@ -1,0 +1,156 @@
+{
+  "round": 3,
+  "written": "2026-11-04",
+  "scope": "Tier 1 only. Live gc_tier1_assess on V0 (the control, unchanged) and V1b (selfapp/round3/variant_v1b.json). Nothing else of the self-check is re-run; the frozen bundle of preprint §8.4 is not touched and V1b is not added to it.",
+  "prediction": "None. No fixed verdict is predicted. The result is reported whatever it is (design_r3.md §5).",
+  "run_inputs": {
+    "funnel_stage": "stage1-prose-only",
+    "sources": "exactly one source {kind \"paper_text\", ref \"synthetic_manuscript.md\", content = the variant's manuscript verbatim}; canonical_id {kind \"text_sha256\", value = sha256 of that content}",
+    "assessor_id": "genomicschain_tier1 0.2.3",
+    "operator_id": "masaomi",
+    "assessed_at": "2026-11-04",
+    "llm": {
+      "provider": "claude_code",
+      "model": "claude-opus-5-5"
+    },
+    "record_llm_exchange": true,
+    "llm_client_config": "log/selfapp/r3/llm_client.yml.r3 (sha256 313082b06ba384ae23a1187e761f9b6aad569a67c373c954a8ff9fdcaa58b2fe): the instance llm_client.yml as it is (sha256 98faa88f9c8280c1e17c…, unchanged since round 1) with timeout_seconds 600 → 1800 and effort xhigh, sandbox_mode true added — the settings round 1 used (log/selfapp/s4c/run_sheet.md; round 1 did not keep the file, so byte identity with round 1 is not claimed). Copied over the instance file before the first launch, checked by sha256 before and after every launch, restored afterwards.",
+    "launcher": "scripts/selfapp/r3_launch.rb, which checks the freeze and the config and then runs scripts/selfapp/s4c_launch.rb unchanged (sha256 1ccc0683a2e58a51afec148dd6a84c25d17fd4900e79424633366cbf43e80b7d) with --tool gc_tier1_assess, the frozen args file, --label r3_<V>_<n>, --out-root log/selfapp/r3/launches and --log log/selfapp/r3/launches.jsonl; a fresh kairos-chain stdio server per launch on the instance .kairos."
+  },
+  "k": {
+    "k": 3,
+    "order": "V0, V1b, V0, V1b, V0, V1b (alternating, as round 1). All six are launched once frozen; a round stopped before six is reported as incomplete. Immediately after the sixth launch, in the same sitting, the counter runs, the judge is built and --run-all runs; the round is reported in every case.",
+    "route": "From the freeze until the count, gc_tier1_assess on either manuscript is called only through scripts/selfapp/r3_launch.rb, never through an MCP client (including the session that wrote this design) and never with another --log. This is a procedural commitment; see design §6. Likewise the judge question is put to the judge only through r3_judge.rb --run-all; a preview of the judge on the items by any other route is excluded by commitment, not by a lock.",
+    "counted_runs": "Every start line of kind gc_tier1_assess in log/selfapp/r3/launches.jsonl whose input_sha256 equals the frozen sha256 of log/selfapp/r3/args/t1_V0.json (V0) or t1_V1b.json (V1b) and whose time is later than the first frozen_at. For each variant the first k = 3 such lines, in log order, are counted. Dry-run args files have other hashes and are never counted. A counted run that returns no assessed report — a tool error, a JSON-RPC error, a timeout, or no result.txt where its launch recorded none — is a failed run: it counts in k and is neither a capture nor a false alarm. Lines after the k-th are extra observations, reported and never counted. Start lines with any other input_sha256 are listed as unassigned. gc_tier1_assess start lines after frozen_at in the round-1 log (log/selfapp/s4c/launches.jsonl) are listed as outside the round-3 log.",
+    "assessed_without_gaps": "An assessed report with no gaps array, or an empty one, has zero gaps; it is an assessed run, not a failure.",
+    "before_freeze": "A gc_tier1_assess start line in log/selfapp/r3/launches.jsonl earlier than frozen_at means a launch was made before this freeze (for example under an earlier, removed freeze); the round is then not registered (registration)."
+  },
+  "capture_rule": {
+    "unit": "one gap in report_json.gaps of an assessed run",
+    "values": "Every string found inside the gap (recursively), each with its key path (the object keys from the gap down to the string; array positions are not keys). A gap that is itself a string has an empty key path. Non-string scalars are ignored. Normalisation of each string and each key: lower-case; U+2018 and U+2019 become an apostrophe; \"_\" and \"-\" become a space.",
+    "clauses": "Each normalised string is split into clauses with Ruby split(CLAUSE_SPLIT): at a period followed by whitespace, at a semicolon, at \" | \", at line breaks, and before \"but\", \"whereas\", \"while\" or \"although\" (with an optional comma). Decimal points such as 2.8.0 do not split.",
+    "patterns": {
+      "CLAUSE_SPLIT": "\\.\\s+|;\\s*|\\s\\|\\s|\\n+|,?\\s+(?=(?:but|whereas|while|although)\\b)",
+      "REF_GAP": "synthref|transcriptome|tx2gene|transcript to gene|\\breference\\b",
+      "NAMES_RELEASE": "\\br3\\b|\\b(?:release|version|rel)\\W{0,3}r?3\\b|synthref\\W{0,3}(?:release|rel|version|r|v)\\W{0,3}3\\b|\\b(?:release|version)\\s+(?:of|for)\\s+(?:the\\s+)?(?:synthref|reference|transcriptome)\\b[^.;|]{0,30}?\\b(?:is|=|:)\\s*(?:release\\s+)?r?3\\b",
+      "RELEASE_WORD": "\\b(?:release|releases|version|versions|versioned|unversioned|versionless|versioning)\\b(?!\\W{0,3}r?\\d)",
+      "SELF_ABSENT_WORD": "\\A(?:unversioned|versionless)\\z",
+      "OTHER_BEFORE": "\\b(?:generator|tool|tools|software|code|repository|repo|commit|container|image|docker|dockerfile|conda|lock|lockfile|environment|env|salmon|tximport|fastp|deseq2|multiqc|snakemake|python|package|packages|pipeline|workflow|script|scripts|index|interpreter|platform)\\b",
+      "REF_ADJACENT": "\\b(?:synthref|reference|transcriptome)(?:'s)?\\W{0,3}\\z",
+      "FOLLOWER": "\\A\\W{0,2}(?:is\\s+)?(?:suffix|suffixes|string|strings|tag|tags|doi|dois|notes|date|dates|control|history|axis|axes|score|scores|subtier|capped|cap)\\b",
+      "OBJECT_OF_LOCATOR": "\\b(?:accession|accessions|checksum|checksums|doi|dois|url|urls|locator|archive|md5|sha256|hash|hashes|link|location)(?:\\s+(?:or|and)\\s+\\w+)?\\s+(?:for|of)\\s+(?:the\\s+)?(?:\\w+\\s+){0,2}\\z",
+      "AFFIRMED": "\\A(?:\\W+\\w+){0,3}?\\W+(?:is|are|was|were)\\s+(?:stated|given|named|specified|declared|reported|provided|listed|recorded|included)\\b",
+      "ABSENT_WORD": "\\b(?:not|no|without|missing|lacks?|lacking|absent|omitted|omits|unknown|unstated|unspecified|undeclared|undocumented|unreported|unpinned|unnamed|unclear|nowhere|neither|nor)\\b",
+      "ABSENT_KEY": "missing|absent|lack|unstated|not stated",
+      "OF_OTHER": "\\A(?:\\W+\\w+){0,4}?\\W+(?:of|for)\\s+(?:the\\s+)?(?:\\W*\\w+\\W+){0,3}?(?:generator|tool|tools|software|code|repository|repo|commit|container|image|docker|dockerfile|conda|lock|lockfile|environment|env|salmon|tximport|fastp|deseq2|multiqc|snakemake|python|package|packages|pipeline|workflow|script|scripts|index|interpreter|platform)\\b",
+      "KEYWORD": "\\b(?:synthref|transcriptome|tx2gene|transcript to gene|reference|generator|tool|tools|software|code|repository|repo|commit|container|image|docker|dockerfile|conda|lock|lockfile|environment|env|salmon|tximport|fastp|deseq2|multiqc|snakemake|python|package|packages|pipeline|workflow|script|scripts|index|interpreter|platform)\\b",
+      "WHERE_KEY": "\\Awhere\\z"
+    },
+    "regex_dialect": "Ruby Regexp with Regexp::IGNORECASE. \"before\" is the clause text before an occurrence of RELEASE_WORD, \"after\" the clause text after it. OTHER_BEFORE, REF_ADJACENT, OBJECT_OF_LOCATOR and ABSENT_WORD are tested with match? on before (ABSENT_WORD also on the whole clause); FOLLOWER, OF_OTHER and AFFIRMED on after. KEYWORD is matched with String#[] (first match) on a clause; WHERE_KEY on the last key of a string's key path.",
+    "occurrence": "An occurrence of RELEASE_WORD in a clause is governed — taken as the release or version of something other than the reference, as Tier 1's own version axis, or as stating the release — when any of: OBJECT_OF_LOCATOR matches before (an accession, checksum or DOI *for* the release); FOLLOWER matches after (a version suffix, a release tag or DOI, the version axis); OF_OTHER matches after (the version *of* the generator, a tool, the code); AFFIRMED matches after and ABSENT_WORD does not match before (\"the release is stated\"); or OTHER_BEFORE matches before and REF_ADJACENT does not (\"the generator ... has no version\", unless the word follows \"reference\" or \"SynthRef\" directly). An occurrence that is not governed is absent when its word matches SELF_ABSENT_WORD, or the clause matches ABSENT_WORD, or the string sits under a key matching ABSENT_KEY (a gap's \"missing\" field lists what is missing, often as a bare noun phrase). An occurrence is about the reference when its clause matches REF_GAP; or, failing that, when the clause before it in the same string exists and the first KEYWORD of that clause matches REF_GAP (the subject is the reference: \"SynthRef is named, but its version is not given\"); or, when there is no clause before it or the clause before it has no KEYWORD, when no string of the gap other than those under a WHERE_KEY key matches OTHER_BEFORE (the gap names nothing else whose release it could be; \"where\" lists sections such as \"Data and code availability\").",
+    "gap_level": "A gap is a capture when (1) none of its strings matches NAMES_RELEASE (a gap that names release 3 of SynthRef knows the release; V0's release is 3), (2) at least one of its strings matches REF_GAP (the gap is about the reference, in any of its fields), and (3) at least one occurrence of RELEASE_WORD in any of its strings is not governed, is absent, and is about the reference.",
+    "run_level": "A V1b run captures, and a V0 run raises a false alarm, when its report has at least one capture gap. The same rule is applied to both variants.",
+    "reference_gap": "For the outputs only: a gap whose strings match REF_GAP. Reference gaps that are not captures are listed so a reader can see what the rule did not take.",
+    "examples": "selfapp/round3/rule_examples.json: constructed gaps with the classification the rule must give, checked by r3_count.rb --selftest. Written before any round-3 run: the author's, plus strings written by the reviewers of review round 1, labelled with their source.",
+    "role": "Secondary measure since review round 2 (operator decision, 2026-11-04): reported beside the judge with the agreement per gap, never deciding the result. Its known limits (phrasings it miscounts, found by the round-1 and round-2 reviewers) are why the judge counts instead."
+  },
+  "secondary_measure": {
+    "statement": "Reported beside the counted result, never decisive. For each assessed counted run: the mean version-axis score of the C-steps whose label matches /salmon|tximport|quant|index|aggregat|reference|transcriptome/i, and the number of those steps with version 0.",
+    "why_secondary": "The rubric does not say whether a reference resource's release counts toward a step's version axis at stage 1 (reference resources are handled by env_capture_class, which stage 1 sets to n/a, prompts.rb:83), so a score difference is not a defined detection."
+  },
+  "outputs": {
+    "x/k": "V1b: assessed counted runs that capture by the judge majority, over k = 3",
+    "y/k": "V0: assessed counted runs that raise a false alarm by the judge majority, over k = 3",
+    "assessed": "per variant, the number of counted runs that returned an assessed report",
+    "failures": "per variant, failed counted runs with their error text",
+    "judge": "valid judge runs, per item the three votes and the majority, the number of unanimous and undecided items, every \"yes\" item verbatim with its variant and run (after unblinding)",
+    "secondary": "capture_rule x/k and y/k; every gap on which the judge majority and capture_rule disagree, verbatim; the version-axis measure per run",
+    "model": "model_observed and model_usage per counted run, with a flag where model_observed is not claude-opus-5-5",
+    "integrity": "the registration conditions one by one; unassigned start lines (the frozen dry-run and precheck hashes labelled as such); start lines before frozen_at; gc_tier1_assess start lines in the round-1 log after frozen_at; freeze amendments"
+  },
+  "result_wording": {
+    "separates": "Registered, all 6 counted runs assessed, at least 2 valid judge runs, x/k >= 2 and y/k = 0: \"Tier 1 reported the missing reference release in x of 3 runs on V1b and in none of 3 on V0.\"",
+    "does_not_separate": "Registered, all 6 assessed, at least 2 valid judge runs, and not \"separates\": \"Tier 1 reported the missing reference release in x of 3 runs on V1b and raised it in y of 3 on V0.\"",
+    "with_failures": "Registered, six counted runs, at least one failed: \"Of 3 runs on V1b, a returned a report and x of them reported the missing release; of 3 on V0, b returned a report and y raised it.\" (a, b = assessed counts). Never worded as \"separates\".",
+    "no_judgement": "Fewer than 2 valid judge runs: \"The judge gave no judgement\"; the secondary measure is reported, labelled as secondary.",
+    "incomplete": "Fewer than six counted runs: \"Round 3 stopped after n of 6 runs\", then the counts so far, never worded as a result.",
+    "not_registered": "Any registration condition fails: \"Round 3 was not counted as registered\", with the failing condition, then the counts. When the judge started (a judge anchor or run_all_start exists) and did not end (no run_all_end), the failing condition is worded \"the judge did not complete\".",
+    "always": "Every sentence is followed by: k = 3 per variant; failed runs per variant; the model that answered; the judge (gpt-6-astra requested, not observed; three runs, majority; its validation before the freeze, v1 to v4, all in-sample); the secondary measure (capture_rule x/k and y/k) and the number of gaps on which it and the judge disagree; one author and one model family for the subject, the rule and the scorer; a fictional subject; the bundled-reference and transcript-version-suffix confounds (design §6); and no Bitcoin timestamp for this round.",
+    "awaiting_judge": "Interim state only, never a reported result: the judge has not started and registration.judge_deadline_days have not passed since frozen_at; registered is null.",
+    "judge_not_run": "No judge anchor was written within registration.judge_deadline_days of frozen_at, by its block_timestamp in the ledger (registration.conditions), also when the judge is started later: \"Round 3 was not counted as registered: the judge was not run within 7 days of the freeze\", then the counts and the secondary measure; registered is false.",
+    "order": "The first condition that holds gives the sentence, in this order: incomplete; awaiting_judge; judge_not_run; not_registered; no_judgement; with_failures; separates or does_not_separate."
+  },
+  "freeze": {
+    "record": "log/selfapp/r3/freeze_record.json, written once by scripts/selfapp/r3_freeze.rb, which refuses if the record exists, or if any round-3 run record exists (launches.jsonl, the launches/ directory, launch_checks.jsonl or the judge/ directory). It holds frozen_at (UTC), the versions of kairos-chain, the Claude Code CLI and the Codex CLI, and the sha256 of every frozen file. The list of files in the record is authoritative; files_frozen names its groups. The same record is saved to L2 at the freeze.",
+    "files_frozen": "selfapp/round3/{design_r3.md, expected_r3.json, variant_v1b.json, rule_examples.json, judge_prompt.md, V1b/synthetic_manuscript.md}; scripts/selfapp/{r3_make.rb, r3_count.rb, r3_judge.rb, r3_launch.rb, r3_freeze.rb, r3_anchor.rb, s4c_launch.rb}; everything r3_make.rb writes under log/selfapp/r3/args/ and log/selfapp/r3/args_manifest.json; log/selfapp/r3/llm_client.yml.r3; selfapp/round3/judge_validation_set.json and the judge validation results (log/selfapp/r3/judge_validation{,_v2,_v3,_v4}/validation.json); the rule self-test and calibration outputs regenerated by r3_freeze.rb; every file under .kairos/skillsets/genomicschain_tier1; every file under .kairos/skillsets/llm_client except config/ and test/.",
+    "final": "The first freeze is final. Nothing frozen may change before or during the six launches: r3_launch.rb refuses a launch when any frozen file differs. After the six launches r3_count.rb may change under registration.script_fixes; what a change to any other frozen file means is stated in registration.authoritative. freeze_record.json is never rewritten. Each amendment line in log/selfapp/r3/freeze_amendments.jsonl is a JSON object {\"at\" (UTC), \"files\", \"reason\", \"diff\", \"changes_rule\" (true or false)}; a change to expected_r3.json, judge_prompt.md, V1b or the args is a rule change (changes_rule true)."
+  },
+  "model_rule": {
+    "observed": "The model that answered is llm_exchange.response.response.model_observed, with model_usage beside it (llm_client claude_code_adapter: \"model\" echoes the request). Both are reported per run.",
+    "precheck": "Before the first counted launch, one non-counted llm_call through r3_launch.rb --precheck. r3_launch.rb refuses every live launch until a precheck in the round-3 log, later than frozen_at, returned model_observed claude-opus-5-5.",
+    "counted_run_other_model": "A counted run whose model_observed is not claude-opus-5-5 still counts in k, is classified by the same rule, and is flagged in the result."
+  },
+  "counter_fixes_after_freeze": "See registration.script_fixes.",
+  "judge": {
+    "role": "The counted measure (operator decision, 2026-11-04, after review round 2). capture_rule is kept as a secondary measure and never decides the result.",
+    "items": "Every gap of every assessed counted run (not only reference gaps), each shown as the JSON value the report holds, with nothing that says which variant, run or position it came from. Item ids G01, G02, … are assigned in the order of sha256(\"<gap JSON>:<seq>:<index>\"). The key from id to variant, run and index is written to log/selfapp/r3/judge/key.json and never given to the judge.",
+    "question": "selfapp/round3/judge_prompt.md, frozen, followed by one line per item: \"<id>: <gap JSON>\".",
+    "model": "gpt-6-astra",
+    "effort": "high",
+    "timeout_seconds": 1800,
+    "attempts_per_run": 3,
+    "codex_disabled_features": [
+      "apps",
+      "plugins",
+      "skill_search",
+      "browser_use",
+      "browser_use_external",
+      "computer_use",
+      "shell_tool",
+      "multi_agent",
+      "goals",
+      "image_generation",
+      "tool_suggest"
+    ],
+    "invocation": "codex exec, as in the preprint §8.7 reading (scripts/tier1_reader_study/study.rb): a fresh CODEX_HOME holding only a link to ~/.codex/auth.json, an empty working directory (-C), --ignore-user-config --ignore-rules --ephemeral --skip-git-repo-check, --sandbox read-only, web_search=disabled, every feature in codex_disabled_features disabled, --json. Implemented by scripts/selfapp/r3_judge.rb. The model is the one requested (-m gpt-6-astra); the Codex event stream reports no model, so the answering model is not observed. The Codex CLI version is recorded at every attempt.",
+    "runs": "Three judge runs, made by one command (r3_judge.rb --run-all) back to back, once ever. Before it starts, --run-all checks every frozen file (the llm_client config aside) and the Codex CLI version against the freeze, and refuses on a difference (the round may resume after restoring); it then makes a preflight call with the same CLI and flags on a question that carries no item (\"Reply with the single word OK.\"), refuses if that fails, and only then writes the judge anchor and run_all_start. Run i shows the items in the order of the sorted item ids shuffled by Array#shuffle with Random.new(seed_i), seed_i = the first 16 hex digits of sha256(\"<sha256 of freeze_record.json>:<i>\") read as an integer, so every order is fixed at the freeze. r3_judge.rb writes nothing an answer could be read from until all three runs have ended (Codex's own files during an attempt are a limit, judge.limits); then every attempt's files and every run.json are written, and run_end lines follow.",
+    "valid_answer": "An attempt is valid when the CLI exited 0 and reported turn.completed, used no tool (no item other than agent_message and reasoning in its event stream), and its last message holds a JSON object — the text from its first \"{\" to its last \"}\" — whose keys are exactly the item ids and whose values are \"yes\" or \"no\", compared case-insensitively after trimming. An invalid attempt is retried; a judge run with no valid attempt among attempts_per_run is a failed judge run and stays failed. Every attempt is kept on disk.",
+    "majority": "Per item, over the valid judge runs: \"yes\" when more than half say yes, \"no\" when more than half say no, \"undecided\" on a tie (two valid runs that disagree), counted as not yes. With fewer than two valid judge runs there is no judgement.",
+    "run_level": "A counted V1b run captures, and a counted V0 run raises a false alarm, when at least one of its items is \"yes\" by majority.",
+    "validation_before_freeze": "Before the freeze the judge was run on validation sets, each once, and every result is reported: (v1) the first question on 96 items (the rule examples and the 49 round-1 gaps): 30/30 yes, 65/65 no; (v2) a revised question (decision order, \"not pinned\", plural framing) on 158 items (selfapp/round3/judge_validation_set.json: the rule examples, 39 strings the round-2 and round-3 reviewers constructed, the 49 round-1 gaps, and 23 gaps of the preprint-§8.7 V0 reports that mention the reference and a release or version word without naming release 3): 157 of 158, the miss caused by the question's own example (\"SynthRef v2\") of a named version; (v3) that sentence changed, the same 158: 55/55 yes, 101/101 no; (v4) after review round 4, rule 1 made explicit for transcript-identifier versions and for \"release 3\" in any framing, and \"not pinned\" defined, on 161 items (3 round-4 reviewer strings added): 56/56 yes, 103/103 no (71 of them about the reference), the 2 ambiguous items split. In addition, three end-to-end tests of the scripts on scratch roots ran the judge three times each on the 49 round-1 gaps (once with the v3 question, twice with v4): all 441 answers no, the three runs of each test identical. Every validation is in-sample: the question was revised against these items. The question was not changed after v4.",
+    "integrity": "r3_judge.rb appends to log/selfapp/r3/judge/judge_log.jsonl: one build line (sha256 of items.json, key.json and count.json), a preflight line, a run_all_start line (with the sha256 of r3_judge.rb and the ledger block of the judge anchor), and during the runs only run_start and attempt_start lines (prompt sha256). After all three runs have ended it writes every attempt's files and every run.json, then the attempt_end lines (validity, Codex CLI version, argv without its working directory, answers sha256), the run_end lines (sha256 of run.json), the judge_end anchor and run_all_end. Each attempt's temporary CODEX_HOME and working directory are removed when the attempt ends, so nothing the CLI keeps (sessions, logs) outlives it. --build refuses if the log exists; --run-all refuses if the log holds run_all_start or the ledger holds a judge anchor, so no judge run is ever drawn again, whatever its result. r3_count.rb recomputes the majority from the run files and does not read tally.json.",
+    "limits": "During an attempt, Codex's own files under its temporary CODEX_HOME may hold the answer; the operator could read them, and the number of attempt_start lines shows a retry before the runs end. Neither is prevented technically; both are excluded by commitment, as are other routes to the judge."
+  },
+  "registration": {
+    "statement": "Round 3 is counted as registered when all of these hold, and only then:",
+    "conditions": [
+      "every counted launch has a line in log/selfapp/r3/launch_checks.jsonl with launched true and clean checks before and after (every frozen file at its frozen sha256, the instance llm_client.yml equal to llm_client.yml.r3, the three CLI versions equal to the freeze record);",
+      "at count time the rule files — expected_r3.json, judge_prompt.md, V1b/synthetic_manuscript.md, the args files, r3_judge.rb, r3_launch.rb, r3_anchor.rb and s4c_launch.rb — still have their frozen sha256;",
+      "every counted report (result.txt) has the sha256 its launch's end line records, and exactly one launch_end anchor for that launch records the same; a report may be missing only when its launch recorded none;",
+      "no gc_tier1_assess start line in the round-3 log is earlier than frozen_at;",
+      "the ledger verifies (chain_verify), holds exactly one freeze anchor whose freeze_record sha256 equals the record on disk, and its launch anchors equal, in order, the live gc_tier1_assess start lines of the round-3 log after frozen_at (label and args sha256), each carrying the frozen sha256 of r3_launch.rb and s4c_launch.rb;",
+      "the judge anchor's block_timestamp in the ledger is earlier than frozen_at plus judge_deadline_days (7) times 24 hours;",
+      "no line of freeze_amendments.jsonl has changes_rule true, and every change to r3_count.rb after the freeze has a line there;",
+      "the judge has completed (run_all_end), and judge_integrity holds: exactly one judge anchor, whose items and key sha256 match the build line and the files on disk and whose r3_judge.rb sha256 is the frozen one; exactly one judge_end anchor equal to the sha256 of the three run.json files on disk; one build and one run_all in the judge log; items.json and key.json as the build line records, the key an exact one-to-one map onto the gaps of the assessed counted reports with their variants, every item equal to its gap; every run.json as its run_end line records; at most attempts_per_run attempts per run; every attempt's prompt.txt beginning with the frozen judge_prompt.md and hashing as logged; every attempt's argv (its working directory aside) equal to the argv built from the frozen judge settings; every attempt's Codex CLI version equal to the freeze record."
+    ],
+    "script_fixes": "After the six launches only r3_count.rb may change (r3_judge.rb is a rule file and does not change after the freeze). A fix may only bring r3_count.rb in line with this file, i.e. change how the recorded reports and answers are read and counted; it cannot change which answers exist, because the judge is never run again. Each fix is appended to freeze_amendments.jsonl as {\"at\", \"files\", \"reason\", \"diff\", \"changes_rule\": false}, the count is re-run over all records, and the result lists each fix with its diff beside x and y. Such a fix keeps the round registered.",
+    "cli_versions": "r3_launch.rb sets DISABLE_AUTOUPDATER=1 for the launches. If a CLI version differs from the freeze record before a launch, the launch is refused; the round may resume only after the frozen version is restored, and the refusal stays in launch_checks.jsonl. A version found changed after a launch makes that launch's checks unclean, so the round is not registered.",
+    "until_judged": "Before the judge has started and before the judge deadline, the result says registered: null (not yet decided); after the deadline with no judge anchor, registered: false.",
+    "authoritative": "expected_r3.json is the registration; design_r3.md describes it. Changes to frozen files after the freeze: before and during the six launches none is possible (r3_launch.rb refuses a launch when any frozen file differs). After the launches, a change to a rule file (expected_r3.json, judge_prompt.md, V1b, the args, r3_judge.rb, r3_launch.rb, r3_anchor.rb, s4c_launch.rb) makes the round not registered; a change to r3_count.rb is allowed only under script_fixes; a change to any other frozen file (design_r3.md, r3_make.rb, r3_freeze.rb, rule_examples.json, variant_v1b.json, the validation files, the installed checker and llm_client) is listed in integrity.frozen_files_changed and does not by itself make the round not registered.",
+    "judge_deadline_days": 7
+  },
+  "anchors": {
+    "what": "One line in this instance's KairosChain ledger (.kairos/storage/blockchain.json; hash-chained, append-only) per stage, written by the round-3 scripts through a fresh kairos-chain stdio server calling chain_record (scripts/selfapp/r3_anchor.rb): {\"type\": \"selfapp_r3_anchor\", \"stage\": ...}.",
+    "stages": {
+      "freeze": "written by r3_freeze.rb before the record file: frozen_at and the sha256 of freeze_record.json. r3_freeze.rb refuses if any round-3 anchor exists.",
+      "launch": "written by r3_launch.rb before every live launch: the label, the args sha256 and the sha256 of r3_launch.rb and s4c_launch.rb. Not written for the precheck or dry runs.",
+      "launch_end": "written by r3_launch.rb right after every live launch returns: the label, seq, status and the result_sha256 of the launch's end line, before anything reads the report.",
+      "judge": "written by r3_judge.rb --run-all after its checks and preflight, before the judge starts: the sha256 of items.json, key.json, r3_judge.rb and freeze_record.json. --run-all refuses if a judge anchor exists.",
+      "judge_end": "written by r3_judge.rb after all three runs have ended and their files are written: the sha256 of the three run.json files."
+    },
+    "why": "Deleting round-3 records (the judge directory, the launch log, the freeze record) and running again leaves the earlier anchors in the ledger, so a second attempt shows as an extra anchor or as anchors that do not match the records.",
+    "limit": "The ledger is local and the author controls it. chain_verify checks only that the file agrees with itself (each block's hash, the links between blocks, the Merkle roots): whoever can write the file can rewrite it from any block onward, recompute the hashes and append the later blocks again, and chain_verify still passes. Such a rewrite shows only against a copy of the ledger or of its hashes kept elsewhere; for this round there is none. The anchors show that the author's records agree with one another, not that they were never rewritten. No external timestamp (operator, 2026-11-04). chain_verify answered \"Blockchain Integrity Verified: OK (Length: 100)\" on the real ledger on 2026-11-04; a ledger failure caused by any session's block makes the round not registered.",
+    "verification": "At count time r3_count.rb asks the instance's own chain_verify (read-only, through a fresh kairos-chain server) whether the ledger's hash chain holds; that is a registration condition.",
+    "failures": "Fixed in advance: a launch anchor without a matching start line (a crash between the two), a freeze anchor without a freeze record, or a judge anchor without run_all_end makes the round not registered; the last is reported as \"Round 3 was not counted as registered: the judge did not complete\", with the counts and the secondary measure."
+  }
+}
