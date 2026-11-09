@@ -17,8 +17,8 @@ that makes "which one is authoritative" unanswerable the moment the two differ.
 | Package | Version | Role |
 |---|---|---|
 | `genomicschain_core` | 0.6.4 | Submit path: digest, admission gates, signing, Synoptis recording |
-| `genomicschain_tier1` | 0.2.1 | Tier-1 readiness assessment — `gc_tier1_assess`, report schema v0.2.6, the rubric |
-| `genomicschain_tier2` | 0.4.1 | Tier-2 code reading — `gc_tier2_scan`, `gc_tier2_adjudicate`; static, LLM-free |
+| `genomicschain_tier1` | 0.2.4 | Tier-1 readiness assessment — `gc_tier1_assess`, report schema v0.2.6, the rubric |
+| `genomicschain_tier2` | 0.4.2 | Tier-2 code reading — `gc_tier2_scan`, `gc_tier2_adjudicate`; static, LLM-free |
 | `genomicschain_prov` | 0.6.0 | Tier-2.5 provenance anchoring — the bundle writer and reader, `gc_prov_submit` / `gc_prov_reach` (anchor only) |
 | `genomicschain_tier3` | 0.6.0 | Tier-3 execution — backends, comparator, cost estimation |
 | `genomicschain_tier3_record` | 0.1.0 | Tier-3 record side — `tier3_declaration` / `tier3_attestation`, `gc_tier3_record_submit` (its tool registers on the anchor only; the anchor installs this package without `tier3`) |
