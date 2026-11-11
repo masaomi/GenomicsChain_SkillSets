@@ -58,13 +58,13 @@ the same answer.
 **Tier-3** executes a subject on a compute backend and, *if the paper declares a
 comparison target*, checks the output against it.
 
-That proviso is not hedging. A survey on 2026-08-14 of the five papers in a
-201-paper corpus that passed the Tier-1 gate found **none** publishing a checksum
-or nominating an artifact to compare against. So the two questions Tier-3 answers
+That proviso is not hedging. Nothing obliges a paper to publish a checksum or
+nominate an artifact to compare against, and Tier-3 is built on the expectation
+that most will not. So the two questions Tier-3 answers
 are reported on separate axes: `execution_verdict` (did it run) and
 `comparison_verdict` (did it match, or was there nothing to match against). A
 record whose comparison axis reads `no_target_declared` is a complete result, and
-it is the common one.
+it is expected to be the common one.
 
 Records also carry `environment_provenance` and `inputs_provenance`, so a
 certificate cannot describe an environment the operator built as the one the

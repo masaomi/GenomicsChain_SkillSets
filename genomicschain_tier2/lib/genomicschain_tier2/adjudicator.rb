@@ -71,10 +71,10 @@ module GenomicsChainTier2
 
     # Every external reference resource the code names, with its class.
     # Software environments and containers are deliberately NOT given a class:
-    # the rubric scores those through the Version axis and Lever 1, and the
-    # recorded aMeta assessment (10 B + 3 C = 13 demotions over 30 steps)
-    # is only reachable if the repository's one floating container is not
-    # counted as a per-step C. Treating it as one would demote every rule.
+    # the rubric scores those through the Version axis and Lever 1, and a
+    # recorded code-check assessment is only reachable if a repository's
+    # one floating container is not counted as a per-step C. Treating it
+    # as one would demote every rule.
     def classify_resources
       out = []
 
@@ -206,11 +206,11 @@ module GenomicsChainTier2
     #
     # Equality was the whole test, against `step_id` OR the WHOLE label. That
     # can only ever match a bare id, because assessors write labels as prose:
-    #   rule  extractCopies
-    #   label "panREPET Step 1: extract TE copies by coverage percentage (extractCopies…"
-    # The rule name is right there, and equality could not see it — 0 of 83 steps
-    # linked across the six-paper corpus (2026-09-08), including 16 rules in the
-    # one workflow-DSL repository.
+    #   rule  extractReads
+    #   label "ExamplePipe Step 1: extract reads by quality threshold (extractReads…"
+    # The rule name is right there, and equality could not see it: a label
+    # written as prose never linked to its rule, however many rules the
+    # workflow declared.
     #
     # So: exact on `step_id` first (unchanged, and still the strongest signal),
     # then the rule name as a WHOLE WORD inside the label. Whole-word, not
@@ -224,7 +224,7 @@ module GenomicsChainTier2
 
       # Strongest signal, and the only one that is not inference: the assessor
       # named the rule in a field meant for it. Everything below this line is
-      # recovery from prose, which measured 7 links over 562 steps (2026-09-08).
+      # recovery from prose, which links far fewer steps.
       # Checked first so that a report carrying hints never falls back at all.
       by_hint = t1_steps.select { |s| s['code_rule_hint'].to_s.downcase == raw.downcase }
       unless by_hint.empty?
@@ -245,11 +245,11 @@ module GenomicsChainTier2
       matches = steps_mentioning(needle) { |s| s['label'].to_s.downcase.delete('_') }
 
       # Fallback: assessors name a rule by its distinctive part, not its full
-      # identifier — `run_prioritisation` is written "(skip_uORFs rule
-      # `prioritisation`)". So retry on the longest underscore-separated token.
-      # The 10-character floor is not taste: at 6 and 8 the same corpus produced
-      # as many newly-ambiguous links as new ones, and at 10 it produced 3 new
-      # links, all verifiable by hand, with the rest still reported as ambiguous.
+      # identifier — `run_normalisation` is written "(ExamplePipe rule
+      # `normalisation`)". So retry on the longest underscore-separated token.
+      # The 10-character floor is not taste: lower floors traded each new link
+      # for a new ambiguity, while at 10 the new links could be verified by
+      # hand, with the rest still reported as ambiguous.
       if matches.empty?
         token = raw.downcase.split(/[_\-]/).reject { |t| t.length < MIN_TOKEN }.max_by(&:length)
         matches = token ? steps_mentioning(token) { |s| s['label'].to_s.downcase } : []
@@ -295,10 +295,10 @@ module GenomicsChainTier2
       classed = resources.reject { |r| r[:env_capture_class] == 'unclassified' }
 
       # BOTH readings are published, together, as one two-line finding
-      # (author's decision, 2026-09-08). Measured over the 28 scanned papers:
-      # 16/28 at `versioned`, 0/28 at `immutable`. Reporting either alone loses
-      # the finding, which is the gap between them — "57% ship what they call an
-      # environment lock; none ship one whose bytes are fixed."
+      # (author's decision, 2026-09-08). Reporting either alone loses the
+      # finding, which is the gap between them: how many ship what they call
+      # an environment lock, and how many ship one whose bytes are fixed.
+      # (Figures over the scanned set are not kept in code comments.)
       #
       # `immutable` is reachable only by a conda-lock explicit URL carrying an
       # md5, or a container digest: a conda environment.yml export, build

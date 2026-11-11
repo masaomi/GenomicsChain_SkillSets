@@ -57,7 +57,7 @@ module KairosMcp
           end
 
           # A run with no comparison target submits no expected_output. That is
-          # the common case (0/5 in the 2026-08-14 survey), so absence is valid
+          # a case expected to be common, so absence is valid
           # — but absence on ONE side only is a mismatch, not a shortcut: a
           # submitter must not drop the target after signing one, nor attach a
           # target the signature never covered.
@@ -167,9 +167,9 @@ module KairosMcp
           MATCHED = %w[match_exact match_normalized].freeze
 
           # Deliberately unreachable for a paper that declares no comparison
-          # target — which was every paper in the 2026-08-14 survey. The strong
+          # target, however many papers that leaves out. The strong
           # claim is NOT relaxed to make the leaderboard non-empty; an empty
-          # leaderboard is the honest reading of the literature, and a
+          # leaderboard is an honest reading, and a
           # certificate that stretched to fill it would be worth nothing.
           def leaderboard_eligible?(_pubkey)
             citation = @vr.expected_output_source_citation

@@ -41,7 +41,7 @@ Boundaries that hold by construction, not by policy:
   stage-1 report, whose `b1_manifest_hash` becomes `manifest.supersedes`.
 
 `has_validated_env_capture` means "≥1 step reached R★", **not** "a lock exists" — a
-genuine lock with every DB pinned in prose only reaches zero R★ (the aMeta shape).
+genuine lock with every DB pinned in prose only reaches zero R★.
 
 Not implemented: the collection protocol's §4b committed-secret side-check, which is
 mandatory for every stage-2 paper. **A stage-2 report from this tool is therefore not

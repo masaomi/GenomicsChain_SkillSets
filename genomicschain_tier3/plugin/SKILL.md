@@ -51,9 +51,9 @@ A lone declaration reads 「宣言されたが attestation されていない」
 | `execution_verdict` | `completed` / `env_failed` / `data_blocked` / `outputs_unusable` |
 | `comparison_verdict` | `no_target_declared` / `match_exact` / `match_normalized` / `mismatch` / `not_attempted` |
 
-`no_target_declared` is the **common** outcome: in the 2026-08-14 survey of the five papers passing
-the Tier-1 gate, none published a checksum or nominated an artifact to compare against. It is a
-complete result, not an inconclusive one.
+`no_target_declared` is the outcome expected to be **common**: nothing obliges a paper to publish a
+checksum or nominate an artifact to compare against. It is a complete result, not an inconclusive
+one.
 
 Two further fields keep a certificate honest about what actually ran:
 

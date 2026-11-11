@@ -16,10 +16,10 @@ module KairosMcp
         # validated expected_output IF one exists, and returns the verdict
         # identity on two axes.
         #
-        # expected_output is OPTIONAL. In the 2026-08-14 survey of the five
-        # papers passing the Tier-1 gate, none declared a checksum or nominated
-        # an artifact to compare against, so requiring one would have made the
-        # only reachable claim unrequestable.
+        # expected_output is OPTIONAL. Nothing obliges a paper to declare a
+        # checksum or nominate an artifact to compare against, and requiring
+        # one would make a paper that declares none impossible to run through
+        # this tool.
         #
         # It does NOT sign, record, or attest — that is gc_tier3_submit's job.
         # The returned `jobspec_json` is the canonical spec the submit side
@@ -65,7 +65,7 @@ module KairosMcp
               properties: {
                 subject_ref: {
                   type: 'string',
-                  description: 'Stage-2 subject under evaluation, e.g. "repro://656122/C9".'
+                  description: 'Stage-2 subject under evaluation, e.g. "repro://000000/X1".'
                 },
                 backend: {
                   type: 'string', enum: BACKENDS,
@@ -351,8 +351,8 @@ module KairosMcp
             notes = []
             if vr.comparison_verdict == 'no_target_declared'
               notes << 'The paper declares no comparison target, so no comparison was performed. This is a ' \
-                       'complete outcome, not an inconclusive one — and it is the common case (0/5 papers ' \
-                       'in the 2026-08-14 corpus survey declared one).'
+                       'complete outcome, not an inconclusive one — nothing obliges a paper to declare ' \
+                       'a comparison target.'
             end
             if vr.comparison_verdict == 'mismatch' && vr.comparator_id == 'exact_sha256'
               notes << 'exact_sha256 is strict: it reports a mismatch for outputs whose content is ' \

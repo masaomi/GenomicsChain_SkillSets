@@ -73,20 +73,7 @@ Structural observations, each carrying the declarations it came from:
 | `data_source_named_only_in_prose` | data is unobtainable *and* DOIs appear only in prose or comments |
 | `software_env_unpinned` | declarations naming no exact version |
 
-## Measured on NBISweden/aMeta (2026-09-01, 35 files parsed)
-
-```
-698  software packages  immutable    two conda-lock files, URL + md5
- 82  software packages  floating/ranged
-  1  container          floating     container: "docker://continuumio/miniconda3"  — no tag at all
-  8  data locators      local_path   config/config.yaml, none present in the repo
-  6  DOIs in prose only README.md lines 31, 81, 85, 89, 95, 360
-```
-
-The shape of the result: **the software is pinned completely and the data is not pinned at all.**
-The five figshare DOIs the README offers appear only in comments of a config *example*; the shipped
-`config/config.yaml` carries bare local paths and no DOI. A comment is not a declaration, which is
-why a parser finds this without being told to look for it.
+(Removed 2026-11-10: per-paper results about third-party work, under the consent rule of the tiers preprint §9.2.)
 
 ## Layer B — the Tier-1 report read against the code
 
@@ -117,27 +104,12 @@ Synoptis proof on the anchor, no separate chain. The record binds `adjudication_
 version, and (when the operator states it) the repository commit; `stage_transition.applied` stays
 false in the record. The claim string reads `tier2:<lock_state>:<proposed_demotions>:<digest>:<key>`.
 
-### Measured against the recorded ground truth
+(Removed 2026-11-10: per-paper results about third-party work, under the consent rule of the tiers preprint §9.2.)
 
-The rubric's own fixture records a real code check of aMeta (branch main, 2026-07-21):
-**10 Class-B + 3 Class-C = 13 demotions of 30 steps, giving 17 R★ / 13 RI. Lever 1 = yes, Lever 2 = no.**
-
-Fed a reconstructed prose-stage report (all steps R★, `stage1-prose-only`, both levers claimed true):
-
-| | recorded | this tool | agrees |
-|---|---|---|---|
-| Lever 1 — software env lock | yes | yes | ✅ |
-| Lever 2 — in-code DB pin class A | no | no | ✅ |
-| Class B | 10 | 9 | ✗ |
-| Class C | 3 | 2 (one rule, declared twice) | ✗ |
-| demotions | **13** | **10** | ✗ |
-
-**The tool under-reports by 3, and the direction is the one its own stated limit predicts.** The
-rubric says a class-C resource "poisons every downstream consumer"; reaching those consumers needs
-the dependency graph, which needs workflow evaluation, which this tier refuses. `NCBIMapTre`
-produces `ncbi.tre`/`ncbi.map`, which `Malt_Extract` consumes. Every proposal is therefore reported
-as a **lower bound** (`demotion_proposal_is_a_lower_bound: true`). The gap is not closed and is not
-claimed to be.
+A demotion proposal is a **lower bound**. The rubric says a class-C resource "poisons every
+downstream consumer"; reaching those consumers needs the dependency graph, which needs workflow
+evaluation, which this tier refuses. Every proposal is therefore reported with
+`demotion_proposal_is_a_lower_bound: true`. The gap is not closed and is not claimed to be.
 
 ## Determinism — what "the same answer" means here
 
@@ -167,8 +139,8 @@ reproducing a scan must be told the revision separately.
 
 1. Declarations only. A resource referenced from a script but never declared is invisible.
 2. No evaluation, so a value computed at runtime is not resolved.
-3. Prose DOIs are not sorted into data deposits vs. citations — aMeta's own paper DOI is among the
-   six above. That sorting is a judgement and belongs to the next layer.
+3. Prose DOIs are not sorted into data deposits vs. citations — a repository's own paper DOI is
+   reported beside its data DOIs. That sorting is a judgement and belongs to the next layer.
 4. A lock file is reported as covering software; it is not checked against the environment files.
 5. Parsers: conda env, conda-lock, Snakemake `container:`, Dockerfile, YAML config.
    **Nextflow, CWL and WDL are not parsed.**
@@ -178,9 +150,8 @@ reproducing a scan must be told the revision separately.
 ## Provenance of the rubric
 
 Three exclusions in `PinStrength.locator_shaped?` and the fixture scoping in `Scanner` are not
-design. They are false positives the first run against aMeta produced — JSON Schema `$ref` pointers,
-MultiQC globs, and a `.test/` copy of the shipped config, which together inflated 8 findings to 31.
-Each has a `_regression` test.
+design. They are false positives of three kinds found on a real repository — JSON Schema `$ref`
+pointers, MultiQC globs, and a `.test/` copy of the shipped config. Each has a `_regression` test.
 
 ## Tests
 

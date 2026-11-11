@@ -13,10 +13,10 @@ module KairosMcp
         #
         # This is the static half of the code-reading tier: the tier that sits
         # between reading the paper and executing the workflow. It exists
-        # because depth of inspection changes the verdict — a pilot on aMeta
-        # demoted 13 of 30 steps that the prose reading had accepted — and
-        # because that pilot's own result cannot now be re-derived, since no
-        # step index was ever recorded. Everything here is line-anchored for
+        # because depth of inspection changes the verdict — a code reading can
+        # demote steps that the prose reading had accepted — and because a
+        # demotion count that records no step index cannot be re-derived from
+        # the input that produced it. Everything here is line-anchored for
         # that reason.
         #
         # No network, no subprocess, no evaluation. The tool takes a directory

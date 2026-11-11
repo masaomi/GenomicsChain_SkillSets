@@ -15,9 +15,9 @@ module KairosMcp
       #     -> execution_verdict + comparison_verdict
       #
       # Two verdict axes, not one. "Did it run" and "did it match" are
-      # independent, and the 2026-08-14 corpus survey found 0/5 gate-passing
-      # papers declaring a comparison target — so most real runs answer the
-      # first question and legitimately have nothing to say about the second.
+      # independent, and nothing obliges a paper to declare a comparison
+      # target — so a real run may answer the first question and legitimately
+      # have nothing to say about the second.
       #
       # Produces a VerdictResult (identity + verdicts, NO operator/signature).
       # Signing, chain-recording and attestation are gc_tier3_submit's job.

@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-04/schema#",
   "$id": "https://genomicschain.ch/schemas/tier3_verdict.schema.json",
   "title": "GenomicsChain Tier-3 executed-R Verdict Record",
-  "description": "Metadata-only record for a Tier-3 execution verdict. Raw genomic inputs/outputs stay local; only hashes + verdict identity + attestation binding are recorded. record_version 0.3 SPLITS the single `verdict` enum into two independent axes (execution_verdict, comparison_verdict), because 'did it run' and 'did it match' are separate questions and the corpus survey (2026-08-14, n=5 papers passing the Tier-1 gate) found 0/5 papers declaring any comparison target. Under 0.2 a completed run with nothing to compare against was forced into `executed_inconclusive_needs_tolerance`, naming a complete result as an incomplete one. No 0.2 records were ever issued, so 0.3 replaces rather than extends it.",
+  "description": "Metadata-only record for a Tier-3 execution verdict. Raw genomic inputs/outputs stay local; only hashes + verdict identity + attestation binding are recorded. record_version 0.3 SPLITS the single `verdict` enum into two independent axes (execution_verdict, comparison_verdict), because 'did it run' and 'did it match' are separate questions and nothing obliges a paper to declare a comparison target. Under 0.2 a completed run with nothing to compare against was forced into `executed_inconclusive_needs_tolerance`, naming a complete result as an incomplete one. No 0.2 records were ever issued, so 0.3 replaces rather than extends it.",
   "type": "object",
   "required": [
     "record_type",
@@ -45,7 +45,7 @@
     "subject_ref": {
       "type": "string",
       "pattern": "^repro://.+$",
-      "description": "Reproduction subject, e.g. repro://656122/C9 (paper/step)."
+      "description": "Reproduction subject, e.g. repro://000000/X1 (paper/step)."
     },
     "jobspec_digest": {
       "type": "string",
@@ -61,7 +61,7 @@
     "comparison_verdict": {
       "type": "string",
       "enum": ["no_target_declared", "match_exact", "match_normalized", "mismatch", "not_attempted"],
-      "description": "AXIS 2 — did the result match a declared target? no_target_declared = the paper publishes no checksum or nominated artifact, so there was nothing to compare against (the COMMON case: 0/5 in the 2026-08-14 survey). match_exact = byte-identical to the declared target. match_normalized = identical after the comparator's declared normalisation (e.g. archive containers unpacked, mtimes ignored). mismatch = a target existed and the result differed. not_attempted = execution did not reach the comparison step."
+      "description": "AXIS 2 — did the result match a declared target? no_target_declared = the paper publishes no checksum or nominated artifact, so there was nothing to compare against (a case expected to be COMMON). match_exact = byte-identical to the declared target. match_normalized = identical after the comparator's declared normalisation (e.g. archive containers unpacked, mtimes ignored). mismatch = a target existed and the result differed. not_attempted = execution did not reach the comparison step."
     },
 
     "environment_provenance": {

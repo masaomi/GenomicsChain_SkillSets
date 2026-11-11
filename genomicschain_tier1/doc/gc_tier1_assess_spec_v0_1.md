@@ -70,9 +70,9 @@ So the tool runs four phases in one call:
 ```jsonc
 {
   "canonical_id": {                     // required
-    "value": "10.1101/2025.11.08.687335",
+    "value": "10.0000/example.0001",
     "kind": "doi",                      // doi | pmid | pdf_sha256 | repo_url
-    "aliases": ["https://www.biorxiv.org/content/10.1101/2025.11.08.687335v1"]
+    "aliases": ["https://www.example.org/content/10.0000/example.0001v1"]
   },
   "sources": [                          // required, minItems 1
     { "kind": "paper_text",             // see table below
@@ -157,7 +157,8 @@ When `funnel_stage == "stage1-prose-only"`:
 | `levers.software_env_platform_coverage` → `"unverified (stage1)"` | matches the 201-report corpus |
 
 Each demotion is listed in `guards.stage1_demotions[]`. This guard is the mechanical form of
-the aMeta finding: prose alone scored 30/30 R★, the code check gave 17 R★ / 13 RI.
+the rule that a prose reading cannot confirm R★: steps that read as R★ in prose can be demoted
+once the code is checked.
 
 Corpus check: all 201 reports in `GenomicsChain_2025/data/tier1_survey/collection/` are
 `stage1-prose-only` and contain **0 steps with verdict `R`** between them. The guard codifies

@@ -322,9 +322,9 @@ module KairosMcp
       # Assemble a tier3_verdict record from gc_tier3_execute output.
       #
       # Record 0.3 carries TWO verdict axes instead of one. "Did it run" and
-      # "did it match" are independent questions, and the 2026-08-14 corpus
-      # survey found 0/5 gate-passing papers declaring any comparison target —
-      # so "ran, nothing to compare against" is the COMMON outcome and needs a
+      # "did it match" are independent questions, and nothing obliges a paper
+      # to declare a comparison target — so "ran, nothing to compare against"
+      # is an outcome expected to be COMMON, and it needs a
       # word of its own rather than being filed as an inconclusive comparison.
       #
       # expected_output is therefore OPTIONAL. environment_provenance and

@@ -88,9 +88,9 @@ Four phases in one call:
 ```jsonc
 {
   "canonical_id": {                     // required
-    "value": "10.1101/2025.11.08.687335",
+    "value": "10.0000/example.0001",
     "kind": "doi",                      // doi | pmid | pdf_sha256 | repo_url
-    "aliases": ["https://www.biorxiv.org/content/10.1101/2025.11.08.687335v1"]
+    "aliases": ["https://www.example.org/content/10.0000/example.0001v1"]
   },
   "sources": [                          // required, minItems 1
     { "kind": "paper_text",             // see §3a
@@ -315,8 +315,8 @@ before implementation.
 - `in_code_db_pin_classA` = no step carries `B_pin_prose_only` or `C_mutable_latest`.
 - **`has_validated_env_capture` = `n_R >= 1`** — true iff at least one step reaches R★
   (stage-2 prompt line 59). **Not** an alias for `software_env_lock`: a lock can be upheld
-  while every step still falls short of R★ on the data or DB-pin axis, which is exactly the
-  aMeta shape.
+  while every step still falls short of R★ on the data or DB-pin axis — a genuine lock with
+  every DB pinned in prose only reaches zero R★.
 
 ### 6f. headline (all strings in the schema)
 
@@ -478,58 +478,7 @@ submit path stays in core behind the anchor profile.
 
 ## 13. First live runs (2026-08-04) — what a real assessor changed
 
-Two runs against a real provider (`claude_code` / `claude-opus-5`, ~72 s each) on
-`10.1101/2025.11.08.687335`, a paper the corpus already carries a hand-driven report for.
-Harness: `test/live_assess_probe.rb`, deliberately outside the test suite — it spends an LLM
-call and needs the network.
-
-Retrieval note for the fetching work: `<doi>v1.source.xml` returns HTML, not JATS. The
-`https://api.biorxiv.org/details/biorxiv/<doi>` response carries a `jatsxml` URL that does
-serve the real article XML.
-
-### 13a. Three defects the stubs could not reach
-
-1. **`extract_fields` never reached the assessor's output.** `llm_client` passes the adapter's
-   raw response through untouched, so `response['response']` is
-   `{'content' => '<json>'}` for `claude_code`, an array of content blocks for the Anthropic
-   API, and possibly an already-parsed object for a provider honouring `output_schema`. The
-   original code returned the first Hash it found — the transport envelope — as if it were the
-   scores. Now all four shapes funnel through one coercion, and only a Hash carrying `steps`
-   is accepted as fields; fenced JSON and a leading line of prose are stripped.
-2. **Generated `step_id`s were a flat `S1..S19`.** Agreement is computed over aligned step ids,
-   so the layer has to be legible in the id. Generated ids now follow the corpus `C1..`/`W1..`
-   convention. Assessor-supplied ids are still kept verbatim — a shared canonical step list is
-   supplied, not invented.
-3. **An upward correction was recorded as a demotion.** A step scored `1/1/1/2` and labelled
-   `NI` is self-contradictory; axis-min is the rubric's rule so the axes win, but the change is
-   a *raise* and was being written to `guards.stage_demotions` under
-   `stage1-ceiling-demoted`. It is now `axis-min-raised`.
-
-### 13b. Extraction variance is the open problem, and it is large
-
-| | hand (corpus) | live run 1 | live run 2 |
-|---|---|---|---|
-| `S` | 9 | 19 | 13 |
-| `n_R` | 0 | 0 | 0 |
-| `n_RI` | 1 | 1 | 1 |
-| `n_NI` | 7 | 12 | 12 |
-| `n_X` | 1 | 6 | 0 |
-| `capture_claim` | exact_pins_partial | floating | exact_pins_partial |
-| `stage2_candidate` | false | false | false |
-
-Same rubric, same model generation, same paper. `|S|` — which rubric line 34 calls the value
-that "controls every ratio" — varies by more than 2×.
-
-What is stable is worth naming: `n_R = 0` (structural, §6a), `n_RI`, `paper_type`, and
-`stage2_candidate`, i.e. the funnel decision the survey actually acts on agrees across all
-three. What is unstable is the granularity of the step list and the harshness of the 0-axis
-calls.
-
-This is not a defect in the tool. It is the extraction layer, which rubric line 81 records as
-"deferred, NOT done" and which collection protocol §7 exists to measure. The stage-1 prompt now
-asks for fewer, larger steps and gives the reason (splitting one tool invocation into
-sub-commands changes the denominator without adding information), but whether that converges is
-an inter-rater question, not something a prompt edit can settle.
+(Removed 2026-11-10: per-paper results about third-party work, under the consent rule of the tiers preprint §9.2.)
 
 ### 13c. Corpus counts disagree with their own steps arrays
 
@@ -562,35 +511,7 @@ Both servers are tried, the newest version is taken, the fetched URL is constrai
 preprint hosts, and the report's `source_ref` names `<server> JATS <doi>v<n>` so the report
 records which article XML it was scored against.
 
-### 14a. `<back>` was being deleted before the assessor saw the paper
-
-`live_assess_probe.rb`'s JATS-to-text step dropped `<back>` wholesale. In JATS, "Availability
-of data and materials" / "Code availability" live in `<back>`, not `<body>` — so the single
-most load-bearing passage in a Tier-1 assessment was removed from the input. The runs recorded
-in §13b were scored on a paper with its availability statement deleted; on
-`10.1101/2025.11.08.687335` the repository URL happened to also appear in the abstract, which
-is why the defect did not announce itself. Only `<ref-list>` is dropped now, and the probe
-prefers plain text so that `PaperRetrieval::JatsText` is the one converter a real submission
-goes through.
-
-### 14b. A third live run, on properly retrieved text
-
-Same paper, same rubric. Run 3 has both changes since §13b: the retrieved text (availability
-section present) and the stage-1 prompt's fewer-larger-steps line.
-
-| | hand (corpus) | run 1 | run 2 | run 3 |
-|---|---|---|---|---|
-| `S` | 9 | 19 | 13 | **7** |
-| `n_RI` | 1 | 1 | 1 | 0 |
-| `n_NI` | 7 | 12 | 12 | 7 |
-| `n_X` | 1 | 6 | 0 | 0 |
-| `capture_claim` | exact_pins_partial | floating | exact_pins_partial | floating |
-| `stage2_candidate` | false | false | false | false |
-
-`|S|` moved from 19/13 toward the hand value of 9, and `n_NI` now matches it exactly. This is
-one run and settles nothing — with n=1 it is indistinguishable from noise, and it is not the
-inter-rater measurement collection protocol §7 calls for. `stage2_candidate` remains stable
-across all four, which is still the funnel decision the survey acts on.
+(Removed 2026-11-10: per-paper results about third-party work, under the consent rule of the tiers preprint §9.2.)
 
 ## 15. Corpus repair (2026-08-05) — 59 schema failures down to 8
 
@@ -673,7 +594,7 @@ corpus. Five rules in v0.1 were wrong or missing:
 | 2 | stage-1 guard = demote `R` → `RI` | root rule is the **version cap ≤ 1**; the demotion is its consequence (§6a) |
 | 3 | `capture_claim` a free string | closed 6-value enum (§6c) |
 | 4 | `stage2_candidate` LLM-authored | derived; `exact_pins_partial` excluded per the v0.2.6 tightened gate (§6c) |
-| 5 | `has_validated_env_capture` = `software_env_lock` | **= `n_R >= 1`** (§6e). The v0.1 form would have marked aMeta-shaped papers as validated when no step reaches R★ |
+| 5 | `has_validated_env_capture` = `software_env_lock` | **= `n_R >= 1`** (§6e). The v0.1 form would have marked a paper with a genuine lock but prose-only DB pins as validated when no step reaches R★ |
 
 Also added: `prior_report_json` as a required stage-2 input (§3, §4) — stage 2 revises stage
 1's step list and needs its b1 hash for `manifest.supersedes`; the concrete Lever-1 acceptance

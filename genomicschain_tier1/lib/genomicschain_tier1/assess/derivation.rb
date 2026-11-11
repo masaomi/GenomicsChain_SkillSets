@@ -192,8 +192,8 @@ module KairosMcp
             # An assessor that scores every axis >= 1 and then writes NI has
             # contradicted itself. Axis-min is the rubric's rule, so the axes win
             # — but that is a correction UPWARD and must not be recorded under a
-            # demotion label. Seen live on the first real run (S6, NI with axes
-            # 1/1/1/2), which is why the direction is now named.
+            # demotion label. A live assessor can write this shape, which is why
+            # the direction is now named.
             applied = RANK[now] > RANK[was] ? 'axis-min-raised' : reason
             note(demotions, step, 'verdict', was, now, applied)
             step['verdict'] = now
@@ -253,8 +253,8 @@ module KairosMcp
               'in_code_db_pin_classA' =>
                 c.none? { |s| %w[B_pin_prose_only C_mutable_latest].include?(s['env_capture_class']) },
               # NOT an alias for software_env_lock: a lock can be upheld while every
-              # step still falls short of R* on the data or DB-pin axis. That is the
-              # aMeta shape (lock genuine, zero class-A DB pins).
+              # step still falls short of R* on the data or DB-pin axis (lock genuine,
+              # zero class-A DB pins).
               'has_validated_env_capture' => counts['n_R'] >= 1,
               'software_env_platform_coverage' => evidence['platform_coverage'].to_s.empty? ? 'unstated' : evidence['platform_coverage'].to_s
             }

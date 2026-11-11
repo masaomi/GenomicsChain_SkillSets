@@ -157,7 +157,7 @@ module KairosMcp
                                     description: 'declare / attest: the executor\'s ed25519 submission key (base64 ' \
                                                  'of the 32-byte seed, or 64 hex; the gc_submit_client format).' },
                 chain_tip_hash: { type: 'string', description: 'declare / attest: the anchor\'s proofs-chain tip.' },
-                subject_ref: { type: 'string', description: 'declare: e.g. "repro://656122/C9".' },
+                subject_ref: { type: 'string', description: 'declare: e.g. "repro://000000/X1".' },
                 route: { type: 'string', enum: ROUTES,
                          description: 'declare: A = Tier 1 + Tier 2 (G1–G8), B = a Tier-2.5 record.' },
                 route_ref: { type: 'string', description: 'declare, route A: carried and signed, not resolved.' },

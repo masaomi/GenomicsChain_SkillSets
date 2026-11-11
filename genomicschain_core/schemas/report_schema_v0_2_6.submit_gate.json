@@ -150,7 +150,7 @@
           },
           "code_rule_hint": {
             "type": "string",
-            "description": "OPTIONAL. The name of the workflow rule that implements this step, exactly as it appears in the code (a Snakemake `rule`, a Nextflow `process`). Emit it when the step maps to one; omit it otherwise, and never guess. This is the machine-readable link Tier-2 uses to attach a per-step capture class. Without it Tier-2 must recover the rule name from `label` prose, which measured 7 links across 562 steps (2026-09-08). Write the identifier only -- not a path, not a sentence: `run_prioritisation`, not \"the prioritisation rule in workflow/rules/\"."
+            "description": "OPTIONAL. The name of the workflow rule that implements this step, exactly as it appears in the code (a Snakemake `rule`, a Nextflow `process`). Emit it when the step maps to one; omit it otherwise, and never guess. This is the machine-readable link Tier-2 uses to attach a per-step capture class. Without it Tier-2 must recover the rule name from `label` prose, which links far fewer steps. Write the identifier only -- not a path, not a sentence: `align_reads`, not \"the alignment rule in workflow/rules/\"."
           },
           "layer": {
             "enum": [

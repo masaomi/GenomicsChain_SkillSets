@@ -13,9 +13,9 @@ module GenomicsChainTier2
   #
   # Every parser is line-anchored — a declaration carries the file and line it
   # came from, so a finding can always be walked back to the bytes that produced
-  # it. This is not a nicety. The pilot that motivated this whole layer reported
-  # "13 of 30 steps demoted" and the step indices were never written down, so
-  # the finding cannot now be re-derived. A scan whose output cannot be checked
+  # it. This is not a nicety. A finding that reports how many steps were
+  # demoted without writing down which ones cannot be re-derived from its
+  # input. A scan whose output cannot be checked
   # against its input reproduces exactly the failure it exists to detect.
   module Parsers
     module_function
@@ -80,10 +80,10 @@ module GenomicsChainTier2
       indent = 0
 
       text.each_line.with_index(1) do |line, no|
-        # A rule may be indented: aMeta declares `rule NCBIMapTre` twice, once
-        # inside each branch of an `if snakemake_version >= 8` conditional. A
-        # parser anchored at column 0 misses both, and both fetch a rolling
-        # master-branch URL — the exact class of resource the rubric calls fatal.
+        # A rule may be indented: a Snakefile can declare `rule fetchRef` twice,
+        # once inside each branch of an `if snakemake_version >= 8` conditional.
+        # A parser anchored at column 0 misses both, and if both fetch a rolling
+        # master-branch URL, that is the exact class the rubric calls fatal.
         if (m = line.match(/^(\s*)(rule|checkpoint)\s+([A-Za-z_]\w*)\s*:/))
           indent = m[1].length
           current = { rule: m[3], kind: m[2], source: rel, line: no,

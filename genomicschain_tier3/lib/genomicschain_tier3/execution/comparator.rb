@@ -8,10 +8,10 @@ module KairosMcp
         # match a declared target? Whether the job ran is the executor's
         # question and is reported separately (record 0.3).
         #
-        # The common answer is `no_target_declared`. In the 2026-08-14 survey
-        # of the five papers that passed the Tier-1 gate, none published a
-        # checksum or nominated an artifact to compare against, so a comparator
-        # usually has nothing to do. Under record 0.2 that outcome was reported
+        # The common answer is expected to be `no_target_declared`: nothing
+        # obliges a paper to publish a checksum or nominate an artifact to
+        # compare against, so a comparator is expected to have nothing to do
+        # in most runs. Under record 0.2 that outcome was reported
         # as `executed_inconclusive_needs_tolerance`, which named a complete
         # result as an incomplete one; `no_target_declared` says what happened.
         #

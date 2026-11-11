@@ -89,7 +89,7 @@ module KairosMcp
         # Lever-1 lock/digest; data from Lever-2 pins + liveness accessions;
         # pipeline from steps[] + step_source. jobspec_digest = sha256(canonical).
         JobSpec = Struct.new(
-          :subject_ref,     # "repro://656122/C9"
+          :subject_ref,     # "repro://000000/X1"
           :env,             # {lock:, container_digest:} (Lever-1)
           :data,            # {pins:[], accessions:[]} (Lever-2 + liveness)
           :pipeline,        # {steps:[], step_source:}
