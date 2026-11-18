@@ -713,3 +713,389 @@ self-assessment checklist rests on it. Tier 6 also rests on these entries alread
 - watch: full
 - binds: providers of high-risk AI systems
 - why: Added 2026-10-20, cited as `oj-2026-2274` on the EU AI Act page. The decision cites EN 18286:2026, the first harmonised standard under the AI Act; further standards would arrive as an amendment. Empty on 2026-10-20 (no corrigendum or amendment yet); the same query shape returns 10 rows for the CRA, so empty here means none, not a broken query. JSON, so raw bytes.
+
+---
+
+# Market countries — AI in drug development (added 2026-11-04)
+
+**Third admission route, from 2026-11-04.** An entry may also be added because it fills a cell
+of the coverage matrix below: the four market countries (Switzerland, the UK, Germany, the US)
+against six categories of "AI in drug development". The EU layer that applies in Germany is in
+the sections above; the German entries here are the national layer only. Coverage of a cell
+means a source is watched, not that the cell's law has been read or summarised.
+
+| Category | CH | UK | DE (national) | US |
+|---|---|---|---|---|
+| 1 General AI regulation | bj-ai-regulation, ch-bakom-ai-regulation | uk-ai-regulation-framework-response, uk-ai-growth-lab, uk-ai-healthcare-commission-response | de-ki-mig, de-prodhaftg-2026-applies | us-ai-executive-orders |
+| 2 Clinical trials / GCP | fedlex-klinv/hfg/hfv-versions, fedlex-klinv-mep-versions, swissmedic-ich-e6r3 | uk-clinical-trials-regs-2004-amendments, uk-mhra-gcp-inspections, uk-mhra-ich-guidelines-implemented | de-amg, de-kpbv, de-bfarm-pei-clinical-trial-notices | ecfr-part50/56/312-versions, fda-e6r3-annex-2 |
+| 3 AI in medicines development | ch-swissmedic-ai-guidelines, fedlex-hmg-versions, fedlex-vam-versions | uk-mhra-beyond-admet-ai-call | — (no BfArM/PEI guidance found 2026-11-04) | fda-ai-drug-decision-guidance, fda-cder-ai-drug-development |
+| 4 AI software as a medical device | fedlex-mepv-versions, fedlex-ivdv-versions, ch-swissmedic-mdsw-sheet | uk-medical-devices-regs-2002-amendments, uk-medical-devices-draft-sis, uk-mhra-software-ai-medical-device | de-mpdg, de-digav | fda-ai-device-lifecycle-guidance, fda-ai-pccp-guidance, fda-cds-guidance, ecfr-part820-versions |
+| 5 Health / genetic data | fedlex-dsg/dsv/gumg-versions, edoeb-* | uk-gdpr-amendments, uk-dpa-2018-amendments, uk-ico-adm-consultations | de-bdsg-27-research, de-gendg, de-gendv, de-gdng, de-gedig-bill, de-dsk-guidance-ai-research | ecfr-part164-versions, ecfr-part202-versions, doj-data-security-program |
+| 6 Electronic records / data integrity | fedlex-zertes/isg-versions (no Swissmedic computerised-systems text exists) | uk-mhra-gxp-data-integrity, uk-mhra-gcp-inspections | de-sgb5-393-cloud, bsi-c5-2026-applies | ecfr-part11-versions, fda-part11-scope-guidance, fda-csa-guidance |
+
+**Read by hand — cannot be watched from here** (checked 2026-11-04): every ico.org.uk path
+(HTTP 403 to automated clients); every coe.int route for the Council of Europe AI Convention
+(CETS 225; Cloudflare 403); rechtsinformationen.bund.de (production host does not resolve, the
+test API has no version history yet).
+
+**How these entries watch.** gov.uk pages through the Content API, narrowed to the page's
+newest change note (`change_history[0]`), `withdrawn_notice` and `closing_date` — not
+`public_updated_at`, which also matches every linked item. legislation.gov.uk through the
+"changes affecting" Atom feeds, narrowed to `openSearch:totalResults` (the feed's `<updated>`
+is the generation time and moves on every fetch). gesetze-im-internet.de through the
+Vollzitat line (`jnzitat`), which names the latest incorporated amending act. FDA pages
+through the "Content current as of" date. eCFR parts 820 and 164 on substantive rows only.
+A narrowed pattern that stops matching after a site redesign reports `pattern matched
+nothing` — a visible failure, never a silent pass.
+
+# Market countries — United Kingdom
+
+## uk-ai-regulation-framework-response
+- kind: undated
+- title: UK AI regulation — "A pro-innovation approach", government consultation response (DSIT, Feb 2024)
+- url: https://www.gov.uk/api/content/government/consultations/ai-regulation-a-pro-innovation-approach-policy-proposals
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: UK government and existing sector regulators (there is no cross-sector UK AI statute)
+- why: The UK has no AI Act and this response is still the published cross-sector position (five principles applied by existing regulators); a move means DSIT added a change note to it or withdrew it, the first sign that the published position itself changed.
+
+## uk-ai-growth-lab
+- kind: undated
+- title: AI Growth Lab — DSIT call for evidence on a cross-economy AI sandbox
+- url: https://www.gov.uk/api/content/government/calls-for-evidence/ai-growth-lab
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"closing_date":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: DSIT; sector regulators that would operate sandboxes
+- why: The government says the statutory AI Growth Lab will be created through the Regulating for Growth Bill announced in the May 2026 King’s Speech, and its October 2026 response on AI in healthcare says the MHRA will support sandbox provisions in that Bill; this page moves when DSIT publishes its response to the call or changes the call.
+
+## uk-ai-healthcare-commission-response
+- kind: undated
+- title: Government response to the National Commission's recommendations on the regulation of AI in healthcare (6 Oct 2026)
+- url: https://www.gov.uk/api/content/government/publications/government-response-to-the-national-commissions-recommendations-on-the-regulation-of-ai-in-healthcare
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: DHSC and MHRA
+- why: Accepts all 44 recommendations and states MHRA targets — draft guidance on predetermined change control plans for AI-enabled devices by December 2026, a software and AI classification consultation and an implementation roadmap by Spring 2027; a move means the response was revised or a progress update was attached.
+
+## uk-clinical-trials-regs-2004-amendments
+- kind: undated
+- title: Medicines for Human Use (Clinical Trials) Regulations 2004 (SI 2004/1031) — amendments recorded on legislation.gov.uk
+- url: https://www.legislation.gov.uk/changes/affected/uksi/2004/1031/data.feed
+- watch: pattern:<openSearch:totalResults>\d+</openSearch:totalResults>
+- binds: sponsors, investigators and service providers in UK clinical trials of medicines
+- why: The regulations as amended by SI 2025/538 have applied since 2026-04-28; the watched number is the count of effects (amendments and commencements) recorded against SI 2004/1031, so a move means legislation.gov.uk recorded a further amendment (read which at legislation.gov.uk/changes/affected/uksi/2004/1031).
+
+## uk-mhra-gcp-inspections
+- kind: undated
+- title: MHRA — Clinical trials for medicines: good clinical practice inspections
+- url: https://www.gov.uk/api/content/guidance/clinical-trials-for-medicines-good-clinical-practice-inspections
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: sponsors, CROs, laboratories analysing trial samples, and providers of trial computerised systems
+- why: The MHRA page on GCP inspections, whose list of organisations covered names laboratories analysing trial samples and developers of trial-specific computerised systems, and which since 2026-09-22 carries a separate computerised-systems inspection dossier; a move means MHRA published a change note (new position statements, dossier templates or inspection guidance), about 2–4 a year.
+
+## uk-mhra-ich-guidelines-implemented
+- kind: undated
+- title: MHRA — directory of ICH guidelines implemented in the UK
+- url: https://www.gov.uk/api/content/guidance/international-council-for-harmonisation-of-technical-requirements-for-pharmaceuticals-for-human-use-guidelines
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: applicants and clinical trial sponsors in the UK
+- why: The MHRA's own list of ICH guidelines it has implemented (E6(R3) added 2026-04-28; no separate UK date for E6(R3) Annex 2 was found); a move means a guideline was added or replaced here, which is where a UK implementation of Annex 2 or another new ICH guideline would first show.
+
+## uk-mhra-beyond-admet-ai-call
+- kind: dated
+- due: 2026-12-22
+- title: MHRA / Regulatory Innovation Office — "Beyond ADMET: AI for medicines safety" call for evidence closes (17:00 GMT)
+- url: https://www.gov.uk/api/content/government/calls-for-evidence/beyond-admet-ai-for-medicines-safety-survey
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"closing_date":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: respondents (organisations across the medicines development pathway)
+- why: The only MHRA instrument found that addresses AI in medicines development rather than in devices — it asks about model development, validation, data access and regulatory considerations, and its findings will inform the Beyond ADMET regulatory sandbox; the page moves if MHRA extends the deadline or publishes the outcome.
+
+## uk-medical-devices-regs-2002-amendments
+- kind: undated
+- title: UK Medical Devices Regulations 2002 (SI 2002/618) — amendments recorded on legislation.gov.uk
+- url: https://www.legislation.gov.uk/changes/affected/uksi/2002/618/data.feed
+- watch: pattern:<openSearch:totalResults>\d+</openSearch:totalResults>
+- binds: manufacturers of medical devices, including software and AI devices, placed on the GB market
+- why: The GB medical device regulations themselves; the watched number is the count of effects (amendments and commencements) recorded against SI 2002/618, so a move means a new amending instrument was recorded (annual fee instruments included), and which one it was decides whether it matters.
+
+## uk-medical-devices-draft-sis
+- kind: undated
+- title: Draft UK statutory instruments with "medical devices" in the title (legislation.gov.uk)
+- url: https://www.legislation.gov.uk/ukdsi/data.feed?title=medical%20devices
+- watch: pattern:<openSearch:totalResults>\d+</openSearch:totalResults>
+- binds: DHSC / MHRA (laying the draft); device manufacturers
+- why: The MHRA notified a draft Medical Devices (Amendment) Regulations 2026 (new pre-market requirements; the AI Airlock phase 2 report says the draft contains predetermined change control plan provisions limited to products under Approved Body oversight) to the WTO in May 2026, but no draft had been published on legislation.gov.uk by 2026-11-04; the count moves when any draft with this title is published, the earliest official sign of its text and dates.
+
+## uk-mhra-software-ai-medical-device
+- kind: undated
+- title: MHRA — Medical devices: software and artificial intelligence (AI) guidance
+- url: https://www.gov.uk/api/content/government/publications/software-and-artificial-intelligence-ai-as-a-medical-device
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: manufacturers of software and AI medical devices in the UK
+- why: The MHRA guidance page for software and AI as a medical device, last given a change note on 2025-02-03; a move means MHRA re-issued or withdrew it, which matters because the MHRA has committed to new guidance on AI-enabled devices.
+
+## uk-gdpr-amendments
+- kind: undated
+- title: UK GDPR (Regulation (EU) 2016/679 as it applies in the UK) — amendments recorded on legislation.gov.uk
+- url: https://www.legislation.gov.uk/changes/affected/eur/2016/679/data.feed
+- watch: pattern:<openSearch:totalResults>\d+</openSearch:totalResults>
+- binds: controllers and processors of personal data in the UK, including health and genetic data
+- why: The UK text that defines genetic and health data and lists them among the special categories; the watched number is the count of effects (amendments and commencements) recorded against it (the last batches came from the Data (Use and Access) Act 2025 and SI 2026/386), so a move means a further amendment was recorded.
+
+## uk-dpa-2018-amendments
+- kind: undated
+- title: Data Protection Act 2018 — amendments recorded on legislation.gov.uk
+- url: https://www.legislation.gov.uk/changes/affected/ukpga/2018/12/data.feed
+- watch: pattern:<openSearch:totalResults>\d+</openSearch:totalResults>
+- binds: controllers and processors in the UK; the Information Commission
+- why: Holds the UK research conditions for processing health data (Schedule 1) and the power under which SI 2026/425 requires a statutory code of practice on AI and automated decision-making; it is amended about four times a year, often by unrelated Acts, so a move has to be read against the changes list before it means anything.
+
+## uk-ico-adm-consultations
+- kind: undated
+- title: Information Commission (ICO) consultations matching "automated decision" — ICO Citizen Space search
+- url: https://citizen-space.ico.org.uk/consultation_finder/?advanced=1&tx=automated+decision
+- watch: pattern:\b\d+ results?\b
+- binds: Information Commission (formerly the Information Commissioner)
+- why: ico.org.uk refuses automated clients (HTTP 403), so this ICO consultation platform is the reachable signal; the result count moves when a new ICO consultation mentioning automated decision-making appears, and the statutory AI and ADM code of practice required by SI 2026/425 must be consulted on before it is prepared.
+
+## uk-mhra-gxp-data-integrity
+- kind: undated
+- title: MHRA — Guidance on GxP data integrity (March 2018)
+- url: https://www.gov.uk/api/content/government/publications/guidance-on-gxp-data-integrity
+- watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
+- binds: organisations working under GxP in the UK (GMP, GCP, GLP, GDP, pharmacovigilance)
+- why: The MHRA's cross-GxP guidance on data integrity, including audit trails and computerised systems, last changed on 2021-09-27; a move means MHRA revised or withdrew it.
+
+# Market countries — Germany, national layer
+
+## de-ki-mig
+- kind: undated
+- title: KI-MIG — German act implementing the EU AI Act (market surveillance, Bundesnetzagentur), Vollzitat line
+- url: https://www.gesetze-im-internet.de/ki-mig/BJNR0DF0B0026.html
+- watch: pattern:jnzitat.*?/div
+- binds: operators of AI systems in Germany; the Bundesnetzagentur and the other market surveillance authorities it names
+- why: The national AI Act implementing law (BGBl. 2026 I Nr. 223, in force 2026-07-29) makes the Bundesnetzagentur the default market surveillance authority and, in § 2(2), leaves AI in Annex I Section A products such as medical devices with the authorities already supervising those products; the watched Vollzitat line moves only when an amending act is incorporated.
+
+## de-prodhaftg-2026-applies
+- kind: dated
+- due: 2026-12-09
+- title: New Produkthaftungsgesetz (transposing Directive (EU) 2024/2853) enters into force — software listed as a product
+- url: https://www.recht.bund.de/eli/bund/bgbl-1/2026/321
+- watch: pattern:(?m)main class="main row".*?/main
+- binds: manufacturers of products placed on the market in Germany, including manufacturers of software
+- why: Article 1 of BGBl. 2026 I Nr. 321 is a new product liability act whose § 2(1) No. 3 lists software as a product except free and open-source software developed or supplied outside a commercial activity, in force 2026-12-09 under Art. 17(1) when the 1989 act expires; the watched block is the official BGBl entry, which moves only if a corrected or additional file is issued.
+
+## de-amg
+- kind: undated
+- title: Arzneimittelgesetz (AMG) — Vollzitat line; carries the national clinical-trial layer and the Medizinforschungsgesetz changes
+- url: https://www.gesetze-im-internet.de/amg_1976/BJNR024480976.html
+- watch: pattern:jnzitat.*?/div
+- binds: sponsors, investigators and marketing-authorisation holders; ethics committees; BfArM and PEI
+- why: The German layer on top of the EU Clinical Trials Regulation (§§ 40–42e, including the BfArM's Spezialisierte Ethik-Kommission in § 41c and standard contract clauses in § 42d) is in the AMG; the Vollzitat line moves once per amending act, at least three times in 2026 and most recently through Art. 3 of BGBl. 2026 I Nr. 321, so each alarm means checking which paragraphs the new act touches.
+
+## de-kpbv
+- kind: undated
+- title: KPBV — ordinance on how BfArM/PEI and ethics committees jointly assess clinical trial applications, Vollzitat line
+- url: https://www.gesetze-im-internet.de/kpbv/BJNR233300017.html
+- watch: pattern:jnzitat.*?/div
+- binds: ethics committees, BfArM and PEI; sponsors as applicants
+- why: The procedural ordinance for German ethics committees under the EU Clinical Trials Regulation, last amended 2025-09-16 (BGBl. 2025 I Nr. 215); the Vollzitat line moves only when the ordinance itself is amended.
+
+## de-bfarm-pei-clinical-trial-notices
+- kind: undated
+- title: BfArM — list of Bekanntmachungen on clinical trials (joint BfArM/PEI notices)
+- url: https://www.bfarm.de/DE/Aktuelles/Bekanntmachungen-des-BfArM/Arzneimittel/Bekanntmachungen-Klinische-Pruefung.html
+- watch: pattern:SharedDocs/Bekanntmachungen/DE/Arzneimittel/klinPr/[^"?]+
+- binds: sponsors of clinical trials and of non-interventional studies in Germany
+- why: No BfArM or PEI guidance on AI in medicines development was found on 2026-11-04, and this four-item list (newest 2022-12-15, on non-interventional studies) is where the two authorities publish joint national notices on trials and observational studies, so a moved digest means a notice was added, withdrawn or renamed.
+
+## de-mpdg
+- kind: undated
+- title: Medizinprodukterecht-Durchführungsgesetz (MPDG) — Vollzitat line
+- url: https://www.gesetze-im-internet.de/mpdg/BJNR096010020.html
+- watch: pattern:jnzitat.*?/div
+- binds: manufacturers and sponsors of medical devices and IVDs, including device software; competent authorities
+- why: The German implementing law for the MDR and IVDR, including the national rules for clinical investigations and performance studies that device software passes through; its Vollzitat has not moved since the 2024 Medizinforschungsgesetz (BGBl. 2024 I Nr. 324), so a move means a new amending act.
+
+## de-bdsg-27-research
+- kind: undated
+- title: BDSG § 27 — processing for scientific research purposes (single-section page)
+- url: https://www.gesetze-im-internet.de/bdsg_2018/__27.html
+- watch: text
+- binds: controllers in Germany processing special-category data, including health and genetic data, for research
+- why: The German research provision made under GDPR Art. 9(2)(j) and Art. 89; watching this one section rather than the whole BDSG, which two 2026 acts on other subjects (consumer credit, federal-interior bureaucracy reduction) amended, means the alarm fires only when this section's text changes.
+
+## de-gendg
+- kind: undated
+- title: Gendiagnostikgesetz (GenDG) — Vollzitat line
+- url: https://www.gesetze-im-internet.de/gendg/BJNR252900009.html
+- watch: pattern:jnzitat.*?/div
+- binds: physicians, laboratories and other bodies performing genetic examinations and analyses on humans in Germany
+- why: The national law on genetic examinations, consent and the handling of genetic results and samples, whose § 2(2) No. 1 states it does not apply to research purposes; the pending GeDIG bill would amend its §§ 9 and 11 for EHDS secondary use, and the latest move (Art. 12(14) of BGBl. 2026 I Nr. 318, a federal police law) shows that unrelated acts also touch it.
+
+## de-gendv
+- kind: undated
+- title: Genomdatenverordnung (GenDV) — data rules for the § 64e SGB V genome-sequencing model project, Vollzitat line
+- url: https://www.gesetze-im-internet.de/gendv/BJNR0E60A0024.html
+- watch: pattern:jnzitat.*?/div
+- binds: providers in the § 64e SGB V model project, genome data centres, clinical data nodes, and the BfArM as platform operator
+- why: The one German text found that lists which sequencing and analysis metadata (reference genome, enrichment kit, analysis method) travel with clinical genomes into the national genome data platform at the BfArM; unamended since 2024-07-08, so a move means an amending act.
+
+## de-gedig-bill
+- kind: undated
+- title: GeDIG — Gesetz für Daten und digitale Innovation im Gesundheitswesen (bill, not yet law) — BMG procedure status box
+- url: https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gedig
+- watch: pattern:(?m)c-banner-category__content.*?/div
+- binds: if enacted, health data holders, data users and researchers in Germany
+- why: The government bill (cabinet 2026-07-15, Bundestag first reading 2026-10-08) would re-enact the GDNG, name the development, training, validation and testing of AI models and systems among the data-use purposes in § 303e SGB V and in the new GDNG, and amend the AMG, GenDG, DiGAV, § 64e and § 393 SGB V; the watched box is the BMG's procedure status, which moves at each parliamentary step.
+
+## de-dsk-guidance-ai-research
+- kind: undated
+- title: DSK (conference of German data protection authorities) — Orientierungshilfen list, AI / research / health items only
+- url: https://www.datenschutzkonferenz-online.de/orientierungshilfen.html
+- watch: pattern:li id="[^"]*(?:kisystem|kuenstlich|-ki-|gdng|forschung|wissenschaft|medizin|gesundheit|genet|krankenhaus|cloud)[^"]*"
+- binds: controllers and processors supervised by the German federal and state data protection authorities
+- why: The joint guidance of the German supervisory authorities, including AI guidance (2024-05-06 general, 2025-06 technical and organisational measures, 2025-10 RAG systems), research-transfer guidance (2025-09) and GDNG cooperation guidance (2025-12); the pattern compares only list items whose slug names AI, research, medicine, health, genetics, hospitals or cloud, so unrelated additions such as the 2026-09 fitness-studio guidance stay silent.
+
+## de-sgb5-393-cloud
+- kind: undated
+- title: SGB V § 393 — cloud processing of health and social data (C5 attestation), single-section page
+- url: https://www.gesetze-im-internet.de/sgb_5/__393.html
+- watch: text
+- binds: providers in statutory health insurance (Leistungserbringer), health and care insurers, and their processors
+- why: The German statute that names a current BSI C5 attestation (Type 2 from 2025-07-01) among the conditions for these bodies to process health data in the cloud, which is where the BSI C5 entry meets German health care; the pending GeDIG bill would replace its paragraph 1 to address maintenance access under encryption, and this single-section page moves only when the section changes.
+
+## de-digav
+- kind: undated
+- title: Digitale Gesundheitsanwendungen-Verordnung (DiGAV) — Vollzitat line
+- url: https://www.gesetze-im-internet.de/digav/BJNR076800020.html
+- watch: pattern:jnzitat.*?/div
+- binds: manufacturers applying to list a digital health application (DiGA) with the BfArM
+- why: The ordinance on the BfArM's DiGA listing procedure, including its data protection and security requirements, last amended 2026-01-27 (BGBl. 2026 I Nr. 22); the Vollzitat line moves only when the ordinance is amended.
+
+## de-gdng
+- kind: undated
+- title: Gesundheitsdatennutzungsgesetz (GDNG) — Vollzitat line
+- url: https://www.gesetze-im-internet.de/gdng/BJNR0660B0024.html
+- watch: pattern:jnzitat.*?/div
+- binds: health data holders and users in Germany; the data access and coordination body at the BfArM
+- why: The current German health-data-use law, unamended since 2024-03-22; the pending GeDIG bill would repeal and re-enact it, so a move or an unreachable page here is most likely that bill arriving.
+
+# Market countries — Switzerland and the United States, gap fill
+
+## fedlex-hmg-versions
+- kind: undated
+- title: fedlex — version list of the Therapeutic Products Act (Heilmittelgesetz), SR 812.21 (HMG / TPA)
+- url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2001%2F422%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
+- watch: full
+- binds: manufacturers, marketing authorisation holders and sponsors of medicinal products and medical devices in Switzerland
+- why: The parent act of both Swiss medicinal-product and medical-device law, so any Swiss rule on AI in medicines or on device software arrives through it or its ordinances; 23 versions on 2026-11-04, the latest already published and applicable from 2027-01-01 (Swissmedic governance, Art. 72a and 81a).
+
+## fedlex-vam-versions
+- kind: undated
+- title: fedlex — version list of the Medicinal Products Ordinance (Arzneimittelverordnung), SR 812.212.21 (VAM)
+- url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2018%2F588%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
+- watch: full
+- binds: marketing authorisation applicants and holders in Switzerland
+- why: Sets what a Swiss marketing authorisation dossier contains, which is where pipeline-derived or AI-generated evidence put before Swissmedic is governed; 16 versions on 2026-11-04, latest applicable from 2026-01-01.
+
+## fedlex-mepv-versions
+- kind: undated
+- title: fedlex — version list of the Medical Devices Ordinance (Medizinprodukteverordnung), SR 812.213 (MepV / MedDO)
+- url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2020%2F552%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
+- watch: full
+- binds: manufacturers and distributors of medical devices, including medical device software, in Switzerland
+- why: The Swiss rule that decides when software with a medical purpose, an AI-enabled analysis pipeline included, is a medical device; 5 versions on 2026-11-04, latest applicable from 2026-07-01 (product registration in swissdamed, AS 2024 742).
+
+## fedlex-ivdv-versions
+- kind: undated
+- title: fedlex — version list of the In Vitro Diagnostic Medical Devices Ordinance (Verordnung über In-vitro-Diagnostika), SR 812.219 (IvDV / IvDO)
+- url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F291%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
+- watch: full
+- binds: manufacturers of in vitro diagnostics, including companion diagnostics and genetic tests, in Switzerland
+- why: A genomic pipeline inside a companion diagnostic or genetic test falls under this ordinance rather than MepV; 5 versions on 2026-11-04, latest applicable from 2026-07-01 (product registration in swissdamed, AS 2024 742).
+
+## fedlex-klinv-mep-versions
+- kind: undated
+- title: fedlex — version list of the Ordinance on Clinical Trials with Medical Devices (KlinV-Mep), eli/cc/2020/553
+- url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2020%2F553%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
+- watch: full
+- binds: sponsors and investigators of clinical investigations with medical devices and IVDs in Switzerland
+- why: The device-side counterpart of KlinV, governing clinical investigations of device software including AI; 7 versions on 2026-11-04, latest 2025-05-20.
+
+## ch-swissmedic-ai-guidelines
+- kind: undated
+- title: Swissmedic — framework conditions for the use of AI in medicinal product development and the regulatory process
+- url: https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/artificiel-intelligence.html
+- watch: pattern:(?m)Guidelines for the assessment of AI-generated elements.*?Top of page
+- binds: applicants submitting AI-generated elements to Swissmedic
+- why: Swissmedic's only AI page carries no Swiss AI guidance of its own on 2026-11-04 but lists the international texts it takes into account when assessing AI-generated elements (EMA reflection paper, FDA-2024-D-4689, IMDRF GMLP, WHO, CIOMS, ICH M15), so a new row there is the Swiss signal.
+
+## ch-swissmedic-mdsw-sheet
+- kind: undated
+- title: Swissmedic information sheet BW630_30_007 — Medical Device Software (v3.0, valid from 2026-04-21)
+- url: https://www.swissmedic.ch/dam/swissmedic/en/dokumente/medizinprodukte/mep_urr/bw630_30_007d_mbmedizinprodukte-software.pdf.download.pdf/BW630_30_007e_MB%20Medical%20Device%20Software.pdf
+- watch: full
+- binds: manufacturers of medical device software in Switzerland
+- why: Swissmedic's own qualification test for software (a medical purpose for an individual, processing beyond storage, archiving, simple search, communication or lossless compression), which also covers software offered as an online service (MedDO Art. 7(4), IvDO Art. 7(5)) and on 2026-11-04 does not mention AI or machine learning.
+
+## ch-bakom-ai-regulation
+- kind: undated
+- title: OFCOM (BAKOM) — Swiss approach to AI regulation and implementation of the Council of Europe AI Convention
+- url: https://www.bakom.admin.ch/de/kuenstliche-intelligenz
+- watch: pattern:>[^<>]*(?:Vernehmlassung|ratifi)[^<>]*</p>
+- binds: —
+- why: The first federal page to carry the Federal Council decision of 2026-10-28 that moved the consultation on a federal AI act to spring 2027, while the page behind `bj-ai-regulation` still says end of 2026; only its paragraphs on ratification and the consultation are compared.
+
+## ecfr-part820-versions
+- kind: undated
+- title: eCFR version history for 21 CFR Part 820 (Quality Management System Regulation)
+- url: https://www.ecfr.gov/api/versioner/v1/versions/title-21.json?part=820
+- watch: pattern:"amendment_date":"[^"]+","issue_date":"[^"]+","identifier":"[^"]+","name":"[^"]*","part":"[^"]+","substantive":true
+- binds: device manufacturers under FDA, including makers of AI-enabled device software
+- why: The device quality system rule (QMSR, incorporating ISO 13485, amended 2026-02-02 and 2026-02-04), compared on substantive rows only because eCFR adds editorial rows that change no text (one issued 2026-10-30).
+
+## ecfr-part164-versions
+- kind: undated
+- title: eCFR version history for 45 CFR Part 164 (HIPAA Security, Breach Notification and Privacy Rules)
+- url: https://www.ecfr.gov/api/versioner/v1/versions/title-45.json?part=164
+- watch: pattern:"amendment_date":"[^"]+","issue_date":"[^"]+","identifier":"[^"]+","name":"[^"]*","part":"[^"]+","substantive":true
+- binds: HIPAA covered entities and business associates
+- why: Holds the research-use (§164.512(i)), de-identification (§164.514) and Security Rule provisions, last amended 2024-06-25, with the Security Rule proposal of 2025-01-06 (FR 2024-30983) still not final on 2026-11-04; substantive rows only, because an editorial row was issued 2026-10-28 without any amendment.
+
+## fda-ai-device-lifecycle-guidance
+- kind: undated
+- title: FDA draft guidance FDA-2024-D-4488 — AI-enabled device software functions: lifecycle management and marketing submission recommendations
+- url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing
+- watch: pattern:Content current as of:</h2>\s*<p[^>]*><time datetime="[^"]+"
+- binds: sponsors of marketing submissions for AI-enabled devices
+- why: Still draft on 2026-11-04 (content current 2025-01-07) and on the CDRH FY2027 A-list for finalisation under a new title, so the final text may appear at a new address and this page's date is the first signal.
+
+## fda-ai-pccp-guidance
+- kind: undated
+- title: FDA final guidance FDA-2022-D-2628 — predetermined change control plans for AI-enabled device software functions
+- url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence
+- watch: pattern:Content current as of:</h2>\s*<p[^>]*><time datetime="[^"]+"
+- binds: manufacturers of AI-enabled devices that will be modified after authorisation
+- why: The final FDA text on how a planned AI model change is to be described, validated and implemented, the closest FDA analogue to a pre-declared, re-runnable validation record; content current 2025-08-18.
+
+## fda-cds-guidance
+- kind: undated
+- title: FDA final guidance FDA-2017-D-6569 — Clinical Decision Support Software (January 2026)
+- url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software
+- watch: pattern:Content current as of:</h2>\s*<p[^>]*><time datetime="[^"]+"
+- binds: developers of clinical decision support software, including AI-based tools
+- why: Draws the line between clinical decision support software that FDA does not regulate as a device and software that it does, which is where an AI analysis tool used on patient data first meets device law.
+
+## fda-cder-ai-drug-development
+- kind: undated
+- title: FDA CDER — Artificial Intelligence for Drug Development (index page)
+- url: https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/artificial-intelligence-drug-development
+- watch: pattern:Content current as of:</h2>\s*<p[^>]*><time datetime="[^"]+"
+- binds: sponsors using AI in drug development
+- why: CDER's index of its AI documents (EMA-FDA guiding principles, draft FDA-2024-D-4689, discussion paper, engagement routes), where a new CDER AI text is most likely to be linked first; content current 2026-05-01.
+
+## us-ai-executive-orders
+- kind: undated
+- title: Federal Register — executive orders since 2025-01-20 with AI (or "Super Intelligence") in the title
+- url: https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22artificial+intelligence%22+%7C+%22super+intelligence%22&conditions%5Bsigning_date%5D%5Bgte%5D=2025-01-20&fields%5B%5D=executive_order_number&fields%5B%5D=title&order=newest&per_page=1000
+- watch: pattern:"executive_order_number":"\d+","title":"[^"]*(?:Artificial Intelligence|Super Intelligence|\bAI\b|\bSI\b)[^"]*"
+- binds: federal agencies directly; private parties only through later agency action
+- why: With no federal AI statute, presidential orders are the official federal position; 8 titles matched on 2026-11-04 (14179, 14277, 14319, 14320, 14355, 14365, 14409, 14434), and the search includes "super intelligence" because EO 14434 (2026-09-29, 91 FR 63129) replaces "AI" with that term across the executive branch.

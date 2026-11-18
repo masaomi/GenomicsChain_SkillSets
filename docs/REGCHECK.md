@@ -6,7 +6,7 @@ and this file records the condition under which that changes.
 ```
 (1) watch                    (2) frame                     (3) check
 genomicschain_regwatch       guidance.json                 check_record.json
-72 watched sources           41 points, 67 sources         one subject, one date
+123 watched sources, weekly  41 points, 67 sources         one subject, one date
 digest drift + countdown     articles, quotes, verdicts    questions, discrepancies
         │                            │                            │
         │  a source moves            │  a point goes stale         │  a record goes stale
@@ -29,7 +29,7 @@ published. That is why the join came before the publication and not after.
 
 | Piece | Where | State |
 |---|---|---|
-| Watch | `genomicschain_regwatch` v0.1.2 — 80 sources (8 added 2026-10-20: seven GCP sources for Tier 6 and the AI Act harmonised-standards decision; 42 added 2026-10-04: FDA, Swissmedic, FADP, GDPR, CRA, the sources the two published pages cite, eight Swiss statutes through the fedlex SPARQL version list, and five EU acts through the Publications Office Cellar SPARQL list of versions, corrigenda and amending acts), `gc_regwatch_scan`, `gc_regwatch_report` | SkillSet, installed normally. Baseline recorded for 78 of 80 as of 2026-10-20 (the other 2 cannot be fetched: an IVDR page that returns 404, and the EUR-Lex text of the AI omnibus, kept to show the block); before that only 6 of 30 had one, so 24 sources had never been compared |
+| Watch | `genomicschain_regwatch` v0.1.3 — 123 sources (43 added 2026-11-04: the four market countries — UK 14, German national layer 14, Swiss and US gap fill 15 — against six categories of AI in drug development, coverage matrix at the head of that section of the watchlist; 8 added 2026-10-20: seven GCP sources for Tier 6 and the AI Act harmonised-standards decision; 42 added 2026-10-04: FDA, Swissmedic, FADP, GDPR, CRA, the sources the two published pages cite, eight Swiss statutes through the fedlex SPARQL version list, and five EU acts through the Publications Office Cellar SPARQL list of versions, corrigenda and amending acts), `gc_regwatch_scan`, `gc_regwatch_report` | SkillSet, installed normally. Scanned weekly since 2026-11-04 (monthly before; launchd job `kairoschain.gc-regwatch-monthly`, label unchanged). Baseline recorded for 121 of 123 as of 2026-11-04 (the 43 new sources only; the 78 recorded on 2026-10-20 were left as they were, so 18 changes found on 2026-11-04 still await reading; the other 2 cannot be fetched: an IVDR page that returns 404, and the EUR-Lex text of the AI omnibus, kept to show the block); before that only 6 of 30 had one, so 24 sources had never been compared |
 | Frame | `GenomicsChain_2025/data/eu_ai_act/guidance.json` v0.2.1 at `/eu-ai-act`, and `data/data_regulation/guidance.json` v0.1.1 at `/data-regulation` (GCP, FDA, Swiss research law, GDPR, FADP) — both live at genomicschain.ch, last updated 2026-10-20 | Rails data files, not a package |
 | Join | `scripts/gc_regcheck_staleness.rb` rules 0.1.0 | Operator script, alongside `gc_submit_client.rb` |
 | Check, run 1 | kept outside this repository — subject a third party's internal system | Record 0.1.1. **Not published** — operator decision 2026-09-14: the subject is someone else's system |
@@ -79,6 +79,13 @@ survived anything.
 
 Publishing is the operator's decision, per operation, and is separate from any decision
 about a public route for anchor records.
+
+From 2026-11-04 both frame pages follow one publication procedure,
+`GenomicsChain_2025/data/PUBLISHING.md`: a model drafts, a multi-LLM review reads the draft
+against the sources until no new P0 remains, the model corrects, the operator reads the whole
+page, and only then is it deployed. The operator's reading comes last because a model edit
+after it voids the EU AI Act Art. 50(4) human-review exemption (Commission guidelines
+C(2026) 5054, para. 136). Each page's `method.review` states this procedure in public.
 
 Prepared, not deployed, as of 2026-09-14:
 

@@ -22,7 +22,7 @@ that makes "which one is authoritative" unanswerable the moment the two differ.
 | `genomicschain_prov` | 0.6.0 | Tier-2.5 provenance anchoring — the bundle writer and reader, `gc_prov_submit` / `gc_prov_reach` (anchor only) |
 | `genomicschain_tier3` | 0.6.0 | Tier-3 execution — backends, comparator, cost estimation |
 | `genomicschain_tier3_record` | 0.1.0 | Tier-3 record side — `tier3_declaration` / `tier3_attestation`, `gc_tier3_record_submit` (its tool registers on the anchor only; the anchor installs this package without `tier3`) |
-| `genomicschain_regwatch` | 0.1.1 | Regulatory watch — `gc_regwatch_scan`, `gc_regwatch_report`, a 30-source watchlist |
+| `genomicschain_regwatch` | 0.1.3 | Regulatory watch — `gc_regwatch_scan`, `gc_regwatch_report`, a 123-source watchlist (CH, EU, UK, DE, US, JP, international standards), scanned weekly |
 
 All but `regwatch` version independently but install as a set: `tier1` declares
 `genomicschain_core`; `tier2` depends on nothing and reads only what is on disk; `prov` declares
