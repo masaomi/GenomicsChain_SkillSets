@@ -80,13 +80,6 @@ survived anything.
 Publishing is the operator's decision, per operation, and is separate from any decision
 about a public route for anchor records.
 
-From 2026-11-04 both frame pages follow one publication procedure,
-`GenomicsChain_2025/data/PUBLISHING.md`: a model drafts, a multi-LLM review reads the draft
-against the sources until no new P0 remains, the model corrects, the operator reads the whole
-page, and only then is it deployed. The operator's reading comes last because a model edit
-after it voids the EU AI Act Art. 50(4) human-review exemption (Commission guidelines
-C(2026) 5054, para. 136). Each page's `method.review` states this procedure in public.
-
 Prepared, not deployed, as of 2026-09-14:
 
 - `/eu-ai-act` now carries per-claim freshness and a page-level line saying how much of it
