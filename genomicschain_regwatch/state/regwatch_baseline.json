@@ -1,161 +1,161 @@
 {
   "rules_version": "regwatch-scan-0.1.0",
-  "recorded_at": "2026-11-04T08:59:16Z",
+  "recorded_at": "2026-11-18T13:37:05Z",
   "entries": {
     "ai-act-definition-guidelines": {
-      "digest": "2960f5d95fecb1b12e5fcf81c4ac6bf1f3530aba912f8c97e95df2b194565e51",
+      "digest": "0719045cef5379a08365bf1090bcf4dddfa95f6a4ca650fe4e257dd0ece9394b",
       "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-gpai-guidelines": {
       "digest": "f078b3ac866fe78d57c2e77383aa668829e1c4678140b5c64e1d416b2dd07685",
       "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-scope-obligations-providers-general-purpose-ai-models-under-ai-act",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-transparency-guidelines": {
       "digest": "117cf021e3adb15fd970d1153d600ab3a3c20c7a0477d68e00585fccdf917af8",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-highrisk-draft-guidelines": {
       "digest": "1d8fd7e7b47f91ca29bb12844ddde339d07e7e73f2604c4833ab630307111d92",
       "url": "https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-highrisk-guidelines-page": {
-      "digest": "adecc9f9b6a08a3546609575d49761226106f6053d49cedb7355401a2196ed6e",
+      "digest": "105e0484f72bd62da9b36d663c05e2ca00e9bbcbb1720b466ec7a744af793480",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "mdcg-2025-6-mdr-ai-interplay": {
       "digest": "48db859581fb5f1677068cd4eca770e062c5fcc2a8483d6459daceeb98478626",
       "url": "https://health.ec.europa.eu/document/download/b78a17d7-e3cd-4943-851d-e02a2f22bbb4_en?filename=mdcg_2025-6_en.pdf",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eu-gdi-project-end": {
       "digest": "9d822628b0db030619cba427ce2fb3da42ec8f07024940c6e1c617108393ac25",
       "url": "https://gdi.onemilliongenomes.eu/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eic-accelerator-cutoff": {
-      "digest": "a750cf4ab1d5cc14b58be8ac0d3f32f530c2002429d43a5a687f99b3998a5f14",
+      "digest": "000924d3b1a3b60edb4425f481ad059551d1842d28414ef374490e199b94d32b",
       "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ich-e6-r3-annex-2-eu-applies": {
       "digest": "3fef8a8db71f469badfa59fcaed9197ae1e543978d9f7ff8870aea58e39441e0",
       "url": "https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ehds-art73-implementing-act": {
-      "digest": "c176a071ac37db9059b94279b62db8ec349fe4ca7599b27f75eabc574a541f4e",
+      "digest": "db09531dbb35f946889a24b2bf8dbf2077caf40750773d51c2c52889ac33efdf",
       "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "bsi-c5-2026-applies": {
       "digest": "a9cbf9f4b7af570040e8560b59f68bc71b05c523c499cc89ad9f66bf534d1b33",
       "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-annex-iii-high-risk": {
       "digest": "09ac8769b21be069ddb96220fbee154d4d686c749dc5fbec2320522978f9551d",
       "url": "https://artificialintelligenceact.eu/article/6/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "cra-steward-reporting": {
       "digest": "f9a4b061c735f030982182853f735ba9e21444732c5410abb9eba5c7ec6e0faf",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-open-source",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-annex-i-high-risk": {
       "digest": "69d39905fe9995ecee74c767e068f7c631229f1b2b61c4bb91ee622c7c73e84e",
       "url": "https://artificialintelligenceact.eu/annex/1/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ehds-secondary-use-omics": {
-      "digest": "c176a071ac37db9059b94279b62db8ec349fe4ca7599b27f75eabc574a541f4e",
+      "digest": "db09531dbb35f946889a24b2bf8dbf2077caf40750773d51c2c52889ac33efdf",
       "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ema-computerised-systems-gcp": {
       "digest": "43a7673c4125519160c159b9c117a7a2437e93a51af39da47a8fe3f9c34b85b2",
       "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-computerised-systems-and-electronic-data-clinical-trials_en.pdf",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eudralex-annex-22-ai": {
-      "digest": "7b42871680d72146114ab0f5cc5f3fad3428a2d41f8bee9fb09d25c6bbd7b618",
+      "digest": "5347a5d4324d4ddca489b7917f24d256cb02ef70ef09c5332441ac24d7a1157e",
       "url": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eudralex-annex-11-revision": {
-      "digest": "7b42871680d72146114ab0f5cc5f3fad3428a2d41f8bee9fb09d25c6bbd7b618",
+      "digest": "5347a5d4324d4ddca489b7917f24d256cb02ef70ef09c5332441ac24d7a1157e",
       "url": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "edpb-blockchain-guidelines": {
-      "digest": "2ce1ed3808d75c905b51e6b692291c170d4645e02d3b1f0b53da2e9755511b9b",
+      "digest": "27d64e23f87d1c37727aa525eb5e8c1f3c39f61569530f5125d0069d38825dc9",
       "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "edpb-scientific-research-guidelines": {
-      "digest": "16ba33cd9f0bac390216917df53dd8cb0339b28fdb94340199fbcd2ad979c849",
+      "digest": "6edf7b90c923d255575d2a8987748fe83616b1cfdada5935d024ae8d80add28a",
       "url": "https://www.edpb.europa.eu/public-consultations/guidelines-12026-on-processing-of-personal-data-for-scientific-research_en",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ich-e6-r3-annex-2": {
       "digest": "3fef8a8db71f469badfa59fcaed9197ae1e543978d9f7ff8870aea58e39441e0",
       "url": "https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ema-tmf-guideline": {
       "digest": "69e6299397472765372c610785e79b323778b89621eeb03e8f0ebc43b27f105f",
       "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-content-management-and-archiving-clinical-trial-master-file-paper-andor-electronic_en.pdf",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "rats-multi-verifier-draft": {
-      "digest": "91646d1a34978af8a954039428e20464f76b5fa4e5f7e90257c2fa702e06d5c2",
+      "digest": "db79719edec1b9c569308bd1028ea7b45d26dd63a1e54b0651d5872bf8cf8abf",
       "url": "https://datatracker.ietf.org/doc/draft-ietf-rats-multi-verifier/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "scitt-composite-evidence-draft": {
       "digest": "9a37d332703dbc1d8235dd69a61e6e8156a33f29e7682f8231cb7183f733574d",
       "url": "https://datatracker.ietf.org/doc/draft-nobuo-scitt-composite-evidence-verification/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "slsa-verification-summary": {
       "digest": "06d181a7d528ba789847a1473efbbf35ddd66a2cfe49a3f3cc060c8564da8a34",
       "url": "https://slsa.dev/spec/v1.1/verification_summary",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ro-crate-signing": {
-      "digest": "e9a51909385adf06327fbfbff6a39dc67e996168358f804484cd070624b0ece4",
-      "url": "https://github.com/ResearchObject/ro-crate/issues/312",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "digest": "f6740ba3c761acabea0590c1362e7e29bc88a767bf6a40bd573049a3698a6f9f",
+      "url": "https://github.com/ResearchObject/ro-crate/issues/282",
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "nf-prov-releases": {
-      "digest": "3c42eaba60584343a8ce2415895610bbb001a9b53f2973dc207f3d47437424c1",
+      "digest": "b5964c8e7172b1ab4e1d06883490b2cd65da30f5354d6b7dbbad19e0d59bb350",
       "url": "https://github.com/nextflow-io/nf-prov/releases",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "seqera-gxp": {
       "digest": "5c2cb81c28daacf2316775ac10810531d78588ce44b6a5458cc29445c16cea0f",
       "url": "https://seqera.io/solutions/gxp/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "swissethics-general-consent": {
       "digest": "2c8bad102c75403d644c1359301b96700faff72ced7601c9caad75d77673ee82",
       "url": "https://swissethics.ch/en/documents/generalkonsent",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "sphn-ethical-framework": {
-      "digest": "6aa4a48990c20d5bbb8b85acd8a42d442bd6302b37aaa2dfee8c4c4538ce1afa",
-      "url": "https://sphn.ch/document-categories/ethical-framework/",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "digest": "d7eb4a452d41295b067459942d0bac6151f7d7d30f8b99a2fb28cf5129ed2d60",
+      "url": "https://sphn.ch/document/ethical-framework/",
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-art50-guidelines-text": {
       "digest": "30861fc5de31205846f023068069c92fabc7271ebeac6af7bef68b97f0a33f66",
       "url": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-07/guidelines_on_the_implementation_of_the_transparency_obligations_for_certain_ai_systems_under_article_50_of_the_ai_act_bzptwqhk0ikg1dtlddap41psfy_131215.pdf",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ai-act-highrisk-consultation": {
       "digest": "63d4871e2c13e46de7f28525692fd9af83ba528a388d5bcf557be76221f01cdb",
@@ -165,447 +165,452 @@
     "ai-act-enforcement-page": {
       "digest": "8a63c9f1aefa87d4ae7ab347915b4fba20ae880dddb8fb3a83e97aab86819289",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-ai-drug-decision-guidance": {
-      "digest": "c9eff14cc2294a69dd1d970d6e60c41f11066908a16049f478f4755887aee182",
+      "digest": "e92c5e66318f4d90fbd597e0d3a7b137862c2059ab7eb689da02ed8451b607c4",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-e6r3-annex-2": {
-      "digest": "1399700067b7b81ed24a00f6710b1de5a5b3c5de36cb7df4f6f1766951caaa69",
+      "digest": "ce376329f763c71a78f995d23c88a7bd2d3d043e0c4e4d8f508c9407367e77d1",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-cdrh-guidance-plan": {
-      "digest": "bfd6e83a674610914aa3a01d9fc1ab7a1bd0287efb873c47dc8da4909c4b80e3",
+      "digest": "2b549e7113236008b50cd41d54c943b0f3c5561989377c1572c9452513766bcf",
       "url": "https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/cdrh-proposed-guidances-fiscal-year-2027-fy-2027",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-csa-guidance": {
-      "digest": "4cf9c0c00c6a5a024b85b869481afdd146d37dfe26d248d7872fb30a8e9ab072",
+      "digest": "79c2d1eacbe98a175866aa6be1529dd5b7c49ee6d2a9184ef9f4e573db5daeec",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-electronic-systems-qa": {
-      "digest": "2ef8bca6aa32269aea4bead924cd8c3cb1b0eb9cc1b94fca3bea4e1a8cea3f9a",
+      "digest": "2b27aa0a63b2dc7436a7fb91b611024af3dc8871b1f82b2e348f8373e9c05c0c",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electronic-systems-electronic-records-and-electronic-signatures-clinical-investigations-questions",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "doj-data-security-program": {
-      "digest": "a6ca21a234c89e30b269d46802314d6c9fe33acd05f4c8791b21600a65b31e8d",
+      "digest": "7069e84b780254ad5956f30a838fa670170d9c3624d16788bdc9445b65d9dbf8",
       "url": "https://www.justice.gov/nsd/data-security",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "swissmedic-ich-e6r3": {
       "digest": "8ca46ffa0f1d975902423804de91f7a4d78b119997e5f1c346481eac4b09b848",
       "url": "https://www.swissmedic.ch/swissmedic/en/home/news/mitteilungen/einfuehrung-leitlinie-ich-gcp-e6-r3.html",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "bag-hfg-revision": {
       "digest": "6b373ac36bc9a4f016704dc4e95673bbba7c8b822f25125fc56679171aaab735",
       "url": "https://www.bag.admin.ch/de/humanforschung-revision-hfg-stfg",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "bj-ai-regulation": {
       "digest": "99984a0b7eb9e3aced5a568780f7b482faa300be00606dda65270197c8df44e4",
       "url": "https://www.bj.admin.ch/de/kuenstliche-intelligenz",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "bakom-electronic-signature": {
-      "digest": "a7d98bd6aac63f2832f6e7fa3d16fca7d93f661e195807941f954865c7118272",
+      "digest": "c05404246db68fc25c3ab57f0e4208763acd1b03a07169c74a62b8291c66f828",
       "url": "https://www.bakom.admin.ch/de/elektronische-signatur",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "swiss-eu-package": {
-      "digest": "1c4db12bc9d85cbecf9408c70de0ffcaa05e50fd8355962d72f9ae174fc53d89",
+      "digest": "60db748acd2599ab2c0174ff952e032c6bdf7fbd26d5940dce7c270b82000832",
       "url": "https://www.seco.admin.ch/de/mra-schweiz-eu",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "digisante-health-data-space": {
       "digest": "f8fd63edc7f0feec08339ae178b6cedad5d889ba889851cd089cc565ae17d92c",
       "url": "https://www.digisante.admin.ch/de/bundesgesetz-datenraum-gesundheit",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "edoeb-news-2026": {
-      "digest": "d95e16e1151e02d6e60e261ee1ac5fd997e970df5db6ebbdf78db649366a4a65",
+      "digest": "165b4f2035f912d0514395651f7d0fe46f4a2efdc82b53bee3b3489e5e265a07",
       "url": "https://www.edoeb.admin.ch/de/2026-de",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "edoeb-data-breach-guide": {
       "digest": "bda60c437e736fa8db4a1f063342efad7570e70bccb55da5376707242a4dbd72",
       "url": "https://www.edoeb.admin.ch/de/leitfaden-data-breach",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "bj-adequate-countries": {
       "digest": "0f4c814cd8c548b8d86dca5c362172024e14e457464a9d5c819e5e1b43c623cc",
       "url": "https://www.bj.admin.ch/de/schweizerische-anerkennung-von-staaten-die-einen-angemessenen-datenschutz-gewaehrleisten",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "edpb-anonymisation-guidelines": {
-      "digest": "ed62243e932cf065f0bcb76ecee5548b2aa8c6cb083d1287a4427d2df46e8521",
+      "digest": "b6171478b443435688d616923069b83e9c66548754797e65a7c403e59d62f5bc",
       "url": "https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ema-gcp-iwg": {
-      "digest": "5847eb4dff9c38a9b4bd23c3a28b9b5476201fc26e55056c47044e1f7a77a387",
+      "digest": "2f0e8ce6875efccf9f048b4faf945939ddbc7962a988539a30b9f7c422c3fbfb",
       "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-clinical-practice/good-clinical-practice-inspectors-working-group",
-      "seen_at": "2026-10-04T02:43:37Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ema-fda-ai-principles": {
       "digest": "08880e6fe51a0f17ba40168ea21953e5a4b600d97d66e2193000cbc87ab75f99",
       "url": "https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf",
-      "seen_at": "2026-10-04T02:50:22Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part11-versions": {
       "digest": "cb700e1abddd74ff9af8cc03d7c4ae666eae5cfe1f870ccf84fd97d831fa7543",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-21.json?part=11",
-      "seen_at": "2026-10-04T02:50:22Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-part11-scope-guidance": {
-      "digest": "60ae4752d26dace38efd7ddfe9aedffa30aa5c72b998e75afdee5a82f4c6b977",
+      "digest": "9ce7df48887008a030c089cec995bc533c1d778423ad1ba0487a80b6d0b6f1e5",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application",
-      "seen_at": "2026-10-04T02:50:22Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "cra-reporting-page": {
       "digest": "09ba2003d8700b88611bb1c06f40a624da0a3a96222a96bfc94e6ae115d96cc7",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
-      "seen_at": "2026-10-04T02:50:22Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part202-versions": {
-      "digest": "8d68e16ea3c91d95b2490cc2cacd9824de14c92c9b599a24eacfd16d866144c3",
+      "digest": "1c47a95f7b285882bc03e5a5ca540c23a92718e17221d6201a8d1f296ef247d0",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-28.json?part=202",
-      "seen_at": "2026-10-04T03:04:54Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "bag-hr-overview": {
-      "digest": "47df62bb33b9b235b60fbacb435e674b07993ff47b1a7e2a06844ff33d4fc764",
+      "digest": "a20275340c5ae2f40f51ac27ce0ae9de913d503ba2b9d9ad5de14de14cb98f68",
       "url": "https://www.bag.admin.ch/de/die-regelung-der-humanforschung-in-der-schweiz",
-      "seen_at": "2026-10-04T03:04:54Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-hfg-versions": {
       "digest": "2bf2d3b433b514625bc0a8de064af735354bfabef3f15300658824115efe7a4a",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2013%2F617%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-hfv-versions": {
       "digest": "33c81810c412e64b2b2c3007394b64d5305989557a7f900a48c4901ca14a24f7",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2013%2F642%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-klinv-versions": {
       "digest": "8bac1234b5ba5e6bbd2ab93456ab134fb98e479db3eee88c8f987554af39ac22",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2013%2F643%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-gumg-versions": {
       "digest": "301eacab5b3faa9f26e446649241972bf428bbacbc23f8703edf8669f972fbbd",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F537%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-dsg-versions": {
       "digest": "81bced33aa6d7f4a9534a3e3523a883f1f9c4cc13c29b91e8ef1503a532565f9",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F491%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-dsv-versions": {
       "digest": "d2232278e36235af12ad9a3c901b430efa0b8bfcfb5ef7775b54ca62942cac50",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F568%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-isg-versions": {
       "digest": "f24d30cd80a14895a115e344e575e3b53926461fdc02c3729225e8634b545e7a",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F232%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-zertes-versions": {
       "digest": "3443dc643543faa3fc30e1f6e16842299a6fb3e132604b883c3a063411d5c48e",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2016%2F752%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-10-04T04:19:58Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "gdpr-procedural-regulation-applies": {
       "digest": "3cb64c0257be763dcf49c5ab06888949372e15d9ace810f14d227da10077a71e",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202025R2518%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232025R2518R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232025R2518%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-04T04:28:38Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eurlex-aiact-versions": {
       "digest": "5aeedccc34e3d756af29bb09717edf81e631e78e21c7ed47a623677eafd4a1d2",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202024R1689%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232024R1689R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232024R1689%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-04T04:28:38Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eurlex-omnibus-versions": {
       "digest": "d0e08c1f58ff11c1148cad83875492b98219d609b55e2342aebd557d9b6ba381",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202026R1744%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232026R1744R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232026R1744%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-04T04:28:38Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eurlex-gdpr-versions": {
       "digest": "3dab75757ca0730c061ff3999b0ff221608a22644a2de92bad9b92db0c19f98c",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202016R0679%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232016R0679R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232016R0679%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-04T04:28:38Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eurlex-ctr-versions": {
       "digest": "2981c7bbd94c2f908d84b858c87d86733e13dba08e93900e63fefbf89d19b0d0",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202014R0536%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232014R0536R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232014R0536%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-04T04:28:38Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eurlex-cra-versions": {
       "digest": "9cf13120806955089c5cf45a0ab090809409951c16822567fd3352f1cbdbb8c6",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202024R2847%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232024R2847R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232024R2847%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "jp-gcp-ordinance-amendment-2027": {
       "digest": "75705b92457c5133947def56f299d13c23c89247f90248518536125cb1a920e3",
       "url": "https://laws.e-gov.go.jp/api/2/law_revisions/409M50000100028",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "egov-jp-gcp-ordinance-versions": {
       "digest": "75705b92457c5133947def56f299d13c23c89247f90248518536125cb1a920e3",
       "url": "https://laws.e-gov.go.jp/api/2/law_revisions/409M50000100028",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "pmda-ich-e6": {
       "digest": "a4cad2cb13331f9e38e2dd5a44fa386b9584f2bcc178dec61c46efa3f7835201",
       "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0028.html",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ich-e6-r3-step4-guideline": {
       "digest": "e6ce19e36ce7d2e294f89ee89492b9e035178c3cca48984392bbd92eec9b002c",
       "url": "https://database.ich.org/sites/default/files/ICH_E6(R3)_Step4_FinalGuideline_2025_0106.pdf",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part50-versions": {
       "digest": "735c3a891f0a442f727eed401304e10c0bcecfc7416c3cb6709273936264bc43",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-21.json?part=50",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part56-versions": {
       "digest": "ca77a6377d9144af5fac8611d948c2fa18eef6807b7c28c39a87959d685aff1f",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-21.json?part=56",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part312-versions": {
       "digest": "52b32ff5a2fd36b713a0f07c6a5888ccfdaef63af686deda94ff6cf4fb510b12",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-21.json?part=312",
-      "seen_at": "2026-10-20T06:58:05Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "eurlex-ai-hs-decision-versions": {
       "digest": "0d986e68f909b49546407e2aa9a6269201d06b7138d25e16197095940887307f",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202026D2274%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232026D2274R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232026D2274%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-10-20T13:41:20Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-ai-regulation-framework-response": {
       "digest": "695467bfbe818f74407663b5f00c820a5b49e54afb6610fc1dcbfd6736a01ff4",
       "url": "https://www.gov.uk/api/content/government/consultations/ai-regulation-a-pro-innovation-approach-policy-proposals",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-ai-growth-lab": {
       "digest": "b2988d79140d4dabcdc860ef1198c8d5f6a79cb19c49cf43a3c1eada1e648dd5",
       "url": "https://www.gov.uk/api/content/government/calls-for-evidence/ai-growth-lab",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-ai-healthcare-commission-response": {
       "digest": "ca8f532e7fb32d11881ba18210aa6a89bbf8881ef4af5101b93e987b5d206650",
       "url": "https://www.gov.uk/api/content/government/publications/government-response-to-the-national-commissions-recommendations-on-the-regulation-of-ai-in-healthcare",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-clinical-trials-regs-2004-amendments": {
       "digest": "606abfd8260cbd5c3201b1b2fb1e9e14bc8b0185385d17846b2716e6e71c92fe",
       "url": "https://www.legislation.gov.uk/changes/affected/uksi/2004/1031/data.feed",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-mhra-gcp-inspections": {
-      "digest": "7976b40a58ed4a24439c9ea2997205d6ff0d2f287b752f38c2263d30b8da249f",
+      "digest": "7e712d240813d4713fd17a528431c9f3503527357f5dad3cb09edad98e4e8e56",
       "url": "https://www.gov.uk/api/content/guidance/clinical-trials-for-medicines-good-clinical-practice-inspections",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-mhra-ich-guidelines-implemented": {
-      "digest": "501b4a254c5f5fc580e54172ef5f13a32a6b0c50e671f63be81b1629d1ef1257",
+      "digest": "01edbb6392ebd80d93f36218048139e613c4afea56447d7ff39bda1edbcef9fe",
       "url": "https://www.gov.uk/api/content/guidance/international-council-for-harmonisation-of-technical-requirements-for-pharmaceuticals-for-human-use-guidelines",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-mhra-beyond-admet-ai-call": {
       "digest": "4086a4d871bc154abb02469e092595465277666feda6406aa5d884e9719afb90",
       "url": "https://www.gov.uk/api/content/government/calls-for-evidence/beyond-admet-ai-for-medicines-safety-survey",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-medical-devices-regs-2002-amendments": {
       "digest": "41cf5cdd81dc56a0d0bf02fbeac8ebcd85347f73ddf440545f4fb3316179df77",
       "url": "https://www.legislation.gov.uk/changes/affected/uksi/2002/618/data.feed",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-medical-devices-draft-sis": {
       "digest": "b36b3d5fca815f9e69596492306e89550ba76e0c966b0d4daf5abbd52e584f97",
       "url": "https://www.legislation.gov.uk/ukdsi/data.feed?title=medical%20devices",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-mhra-software-ai-medical-device": {
       "digest": "cabd4eaf039c592873964d966b9fd905d1c51b0d37629b5025f22d325acb38ed",
       "url": "https://www.gov.uk/api/content/government/publications/software-and-artificial-intelligence-ai-as-a-medical-device",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-gdpr-amendments": {
       "digest": "c0765d64c3a56d83f45911c588fd089fa2020b5c926c05ee84158cd1461a0890",
       "url": "https://www.legislation.gov.uk/changes/affected/eur/2016/679/data.feed",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-dpa-2018-amendments": {
       "digest": "84ebeb1aaa72e2b9bdd1ad0bddf8797d767765e5d5af2b8485c993c48e342907",
       "url": "https://www.legislation.gov.uk/changes/affected/ukpga/2018/12/data.feed",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-ico-adm-consultations": {
       "digest": "fe5fd9a9185e2322449195cb2a4bf58d617b3fb5bc6b4ae6cec3e91fb4661584",
       "url": "https://citizen-space.ico.org.uk/consultation_finder/?advanced=1&tx=automated+decision",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "uk-mhra-gxp-data-integrity": {
       "digest": "08a5d0900b155c8ad3cf13cee896b84164905e01cee627683d8304667768d027",
       "url": "https://www.gov.uk/api/content/government/publications/guidance-on-gxp-data-integrity",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-ki-mig": {
       "digest": "fd61aba288f5499b35a7a78e90fdb965f140d96c59081be320f27a169e37945c",
       "url": "https://www.gesetze-im-internet.de/ki-mig/BJNR0DF0B0026.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-prodhaftg-2026-applies": {
       "digest": "916b3d8f370117571ddce747dba2a7eccef6bebc0189155222389280703fa580",
       "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/321",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-amg": {
       "digest": "1e1636a65ee76d352d019b258f82b78496b65372bb96e1f68ead01f725353461",
       "url": "https://www.gesetze-im-internet.de/amg_1976/BJNR024480976.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-kpbv": {
       "digest": "f02b5ad31b8ab094e135170f68719283d0a707999d3a0cd5c056263f4e09c52c",
       "url": "https://www.gesetze-im-internet.de/kpbv/BJNR233300017.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-bfarm-pei-clinical-trial-notices": {
       "digest": "166e3983e0b5aebbed37f12506ee03244cc68df0f1dbb0aa1c0409ebfcac0263",
       "url": "https://www.bfarm.de/DE/Aktuelles/Bekanntmachungen-des-BfArM/Arzneimittel/Bekanntmachungen-Klinische-Pruefung.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-mpdg": {
       "digest": "9d9ef8c8dde417ba5e38c49e3385d4205d066ac1bfc5d9c74550b1a38d132556",
       "url": "https://www.gesetze-im-internet.de/mpdg/BJNR096010020.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-bdsg-27-research": {
       "digest": "c02d98ca785b7956208ee784a41a5b7e5c2c3bbc17062cf74e87545f61464a56",
       "url": "https://www.gesetze-im-internet.de/bdsg_2018/__27.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-gendg": {
       "digest": "bf240ba10f0a6830eda1f2a62164d1c57f513b4cbce38f7424cf704f4929a23e",
       "url": "https://www.gesetze-im-internet.de/gendg/BJNR252900009.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-gendv": {
       "digest": "ef4b559cd928145713f2cd7dea0705f95b152bc305c15ca056b8f86faabfa63d",
       "url": "https://www.gesetze-im-internet.de/gendv/BJNR0E60A0024.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-gedig-bill": {
       "digest": "971263d0d31ec14e29d5ec7ff4b0483f4243b6fa7b18b9bbafab9d3b94c48f3d",
       "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gedig",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-dsk-guidance-ai-research": {
       "digest": "603d16ec26ecfa695e4f26786b8dc3a304798c2bf53717bb34cbb43bcd7b9f4d",
       "url": "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-sgb5-393-cloud": {
       "digest": "470b8c47d1f3a9bcc1325b06cb5875722856435523f972f908b94e6057366493",
       "url": "https://www.gesetze-im-internet.de/sgb_5/__393.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-digav": {
       "digest": "93bda71786817a90455197020e484c52eaf1da456dc68472fb805922def17b8a",
       "url": "https://www.gesetze-im-internet.de/digav/BJNR076800020.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "de-gdng": {
       "digest": "c0a93df0e13493aaa18285fbca2b014b302cb1e9f65226c62ff032a6890f1de9",
       "url": "https://www.gesetze-im-internet.de/gdng/BJNR0660B0024.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-hmg-versions": {
       "digest": "248e9b3831c52868952a120038ccc069ee52e8bd8520552626c55221e652452d",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2001%2F422%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-vam-versions": {
       "digest": "636b6e6f2fd9c8251662f2a188bbd0b5641f0eb1634123e4a254f37981f3d059",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2018%2F588%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-mepv-versions": {
       "digest": "d4e0219bdae1a6932b596abe293729549271cfe06caeab2a9b6ef1be5ca57fd8",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2020%2F552%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-ivdv-versions": {
       "digest": "7b97ac66655f330900ca00e8784ad8a56d7c939459bf465c4f5889024dfb087b",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F291%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fedlex-klinv-mep-versions": {
       "digest": "7745ab80b2ef792ee4afcdad8b16d8c4235ff8eb5d9d3bc6e99dbfcaef81eb6f",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2020%2F553%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ch-swissmedic-ai-guidelines": {
       "digest": "7fc29fc9c2baf66a3964efee2e93172ecd9d11c11c88085093f0ee3661c1734d",
       "url": "https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/artificiel-intelligence.html",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ch-swissmedic-mdsw-sheet": {
       "digest": "33692673ef8ad7990938bc8805604193fae62f97913f41861c8f881a90674249",
       "url": "https://www.swissmedic.ch/dam/swissmedic/en/dokumente/medizinprodukte/mep_urr/bw630_30_007d_mbmedizinprodukte-software.pdf.download.pdf/BW630_30_007e_MB%20Medical%20Device%20Software.pdf",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ch-bakom-ai-regulation": {
       "digest": "f44c0ca7d403143e5a503143a83e2c2612d69e870bd11c3d967ef3231161d06d",
       "url": "https://www.bakom.admin.ch/de/kuenstliche-intelligenz",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part820-versions": {
       "digest": "e5f51f4dffe89106e1175e04d3eaeb66fd965e7341610aa4720a0942cb1262bd",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-21.json?part=820",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "ecfr-part164-versions": {
       "digest": "1f25c1d94e4a7d274183eed649eca7aa30944f811d7947036e9b4e40358e821c",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-45.json?part=164",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-ai-device-lifecycle-guidance": {
       "digest": "5bf685972941e78f45d14f2eae29ca37ced8d745938d9e62cc8e87f0765dbd9e",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-ai-pccp-guidance": {
       "digest": "4818fc7814264c4ef8dd38cc8012af7e08b97cd16b506d6a19eb90f5d4c4ab94",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-cds-guidance": {
       "digest": "7f890ea9ff8baa388baac7547b5db0aa28902e9ae34b4605e0c015d8efa1cda0",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "fda-cder-ai-drug-development": {
       "digest": "1d1dac01b3ad7a655b5b63cd5d129fb28c91f87afb901718a5ff10c0858e2aba",
       "url": "https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/artificial-intelligence-drug-development",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
     },
     "us-ai-executive-orders": {
       "digest": "5c15ed1784c61a575e77cfb462b3b59df4d6a4ba2d36525cfdc496fbac0d53f1",
       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bterm%5D=%22artificial+intelligence%22+%7C+%22super+intelligence%22&conditions%5Bsigning_date%5D%5Bgte%5D=2025-01-20&fields%5B%5D=executive_order_number&fields%5B%5D=title&order=newest&per_page=1000",
-      "seen_at": "2026-11-04T08:59:16Z"
+      "seen_at": "2026-11-18T13:37:05Z"
+    },
+    "ivdr-class-c-transition-end": {
+      "digest": "4c260d0cbcde04ac182e8f46e11ade8494912e89ba1dcca4cc8aac1c7fb80e97",
+      "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202017R0746%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232017R0746R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232017R0746%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
+      "seen_at": "2026-11-18T13:37:05Z"
     }
   }
 }

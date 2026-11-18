@@ -35,32 +35,32 @@ operator decides what that means.
 
 # Dated triggers
 
-## ivdr-class-c-nb-agreement
+## ivdr-class-c-transition-end
 - kind: dated
-- due: 2026-09-26
-- title: IVDR class C — written agreement with a notified body
-- url: https://health.ec.europa.eu/medical-devices-topics-interest/vitro-diagnostic-medical-devices-ivds_en
-- watch: text
-- binds: IVD manufacturers with legacy class C devices
-- why: Applying is not enough — the agreement must be concluded within four months of application. Miss it and the device loses its transition benefit. This is a customer's deadline, not ours, but it is the sharpest conversation opener with anyone holding a companion diagnostic.
+- due: 2028-12-31
+- title: IVDR class C legacy devices — last day on the market under the transition
+- url: https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202017R0746%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232017R0746R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232017R0746%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex
+- watch: full
+- binds: IVD manufacturers with legacy class C devices (companion diagnostics are class C)
+- why: Rolled forward 2026-11-18 from the written-agreement deadline of 2026-09-26 (this entry was `ivdr-class-c-nb-agreement`; its Commission page went 404). Regulation (EU) 2024/1860, amending IVDR Art. 110: legacy devices whose conformity assessment newly needs a notified body "may be placed on the market or put into service until the following dates: ... (b) 31 December 2028, for class C devices", and only if Art. 110(3c) is met — a quality management system by 26 May 2025, a formal application to a notified body by 26 May 2026, and a written agreement signed by 26 September 2026. A class C manufacturer who missed those has already lost the transition; one who met them has until this date. This is a customer's deadline, not ours, but it is the sharpest conversation opener with anyone holding a companion diagnostic. The URL is the Publications Office Cellar list of consolidated versions, corrigenda and amending acts of Regulation (EU) 2017/746 (same query shape as `eurlex-cra-versions`); on 2026-11-18: 6 consolidated versions (latest 02017R0746-20250110), 6 corrigenda, 4 amending acts (latest 2024/1860). A new amending act is how this date would move. XML; the digest was identical across two fetches on 2026-11-18.
 
 ## eu-gdi-project-end
 - kind: dated
-- due: 2026-10-31
+- due: 2027-03-31
 - title: EU Genomic Data Infrastructure — project end
 - url: https://gdi.onemilliongenomes.eu/
 - watch: text
 - binds: European Commission / GDI consortium
-- why: Not a procurement window. Three nodes finished phase 1 of 3; the production catalogue holds 20 datasets of which at least 12 are synthetic; the final deliverable is a video; Genome EDIC does not exist. Watch what replaces it, if anything.
+- why: Not a procurement window. Rolled forward 2026-11-18 from 2026-10-31: the project page now reads "Four years (November 2022 - October 2026), with extension to March 2027" (when the extension was added is not shown). It gives the month only, so the due date is the last day of March. From the 2026-09 survey: three nodes finished phase 1 of 3; the production catalogue holds 20 datasets of which at least 12 are synthetic; the final deliverable is a video; Genome EDIC does not exist. The front page does not restate these, so they were not re-checked on 2026-11-18. Watch what replaces it, if anything.
 
 ## eic-accelerator-cutoff
 - kind: dated
-- due: 2026-11-04
+- due: 2027-01-20
 - title: EIC Accelerator cut-off
 - url: https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 - watch: text
 - binds: applicant
-- why: Switzerland has been associated to Horizon Europe with EIC access since 2025. Grant up to EUR 2.5M plus EUR 0.5–10M equity. Requires an incorporated SME, so it is out of reach until incorporation.
+- why: Switzerland has been associated to Horizon Europe with EIC access since 2025. Rolled forward 2026-11-18 from 2026-11-04: under the EIC Work Programme 2027 (published 2026-11-05) the full-proposal cut-offs are 2027-01-20, 2027-03-17, 2027-09-01 and 2027-11-04; roll to the next one when each passes. Grant up to EUR 2.5M plus an "Investment component of EUR 1M up to EUR 10M" (was EUR 0.5–10M under the 2026 programme). Eligibility reads "established within a Member State or an Associated Country". A second-hand reading on 2026-11-18 said natural persons who intend to set up an SME may also apply; that is unverified. Until it is checked against the work programme, treat the call as out of reach until incorporation.
 
 ## ich-e6-r3-annex-2-eu-applies
 - kind: dated
@@ -221,10 +221,10 @@ operator decides what that means.
 ## ro-crate-signing
 - kind: undated
 - title: RO-Crate — the open signing issue
-- url: https://github.com/ResearchObject/ro-crate/issues/312
+- url: https://github.com/ResearchObject/ro-crate/issues/282
 - watch: text
 - binds: —
-- why: RO-Crate 1.3 puts integrity out of scope and the signing issue has been open since 2023-12-18 with four abandoned proposals. Workflow Run RO-Crate has shipped one release (0.5.0, June 2024). Nextflow's nf-prov already emits both WRROC and BioCompute Objects and signs neither. If someone closes this issue, the sharpest available wedge closes with it.
+- why: RO-Crate 1.3 puts integrity out of scope and the signing issue (#282, "Use Case: Signing RO-Crates") has been open since 2023-12-18 with four abandoned proposals; on 2026-11-18 still open, 4 comments, last updated 2025-12-17. Corrected 2026-11-18: until then this entry pointed at issues/312, which GitHub redirects to an unrelated pull request ("Update favicons and redirects", merged 2024-06-06), so the watch saw nothing about signing from the day it was added. Workflow Run RO-Crate has shipped 0.6.0 (2026-09-07) after 0.5.0 (2024-06-19); the earlier "one release" note was out of date. Nextflow's nf-prov already emits both WRROC and BioCompute Objects and signs neither. If someone closes this issue, the sharpest available wedge closes with it.
 
 ## nf-prov-releases
 - kind: undated
@@ -253,9 +253,9 @@ operator decides what that means.
 ## sphn-ethical-framework
 - kind: undated
 - title: SPHN — Ethical Framework and ELSI guidance
-- url: https://sphn.ch/document-categories/ethical-framework/
+- url: https://sphn.ch/document/ethical-framework/
 - binds: SPHN member institutions
-- why: The clearest unmet requirement found in Europe: the framework obliges institutions to have mechanisms ensuring consent revocations are "swiftly acted upon across the Network", and ships no mechanism. Also note SPHN has already committed its federated-query layer to Tune Insight (homomorphic encryption plus secure multi-party computation) — a TEE-first pitch lands in the other camp.
+- why: The clearest unmet expectation found in Europe: the framework (PDF of 2018-05-07) says "Participating institutions should have mechanisms in place that ensure revocations of consent are swiftly acted upon across the Network", and ships no mechanism. Corrected 2026-11-18: this entry used to say the framework "obliges"; the text is a "should", a recommendation. The old URL (/document-categories/ethical-framework/) now redirects (301) here. Also note SPHN has already committed its federated-query layer to Tune Insight (homomorphic encryption plus secure multi-party computation) — a TEE-first pitch lands in the other camp.
 
 ## ai-act-definition-guidelines
 - kind: undated
@@ -349,7 +349,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological
 - watch: text
 - binds: sponsors using AI to produce evidence for FDA
-- why: Settled on 2026-10-03 after a month of contradictory reports: still "Draft Level 1 Guidance" (content current 2025-01-06), and the only Federal Register notice is the 2025-01-07 draft. The "final by Q2 2026" claim traced to a CRO blog. Finalisation is the event.
+- why: Settled on 2026-10-03 after a month of contradictory reports: still "Draft Level 1 Guidance" (content current 2025-01-06), and the only Federal Register notice is the 2025-01-07 draft. The "final by Q2 2026" claim traced to a CRO blog. Finalisation is the event. Added 2026-11-18: since 2026-11-16 every FDA page carries the banner "Per Executive Order 14434, federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI)" — the likely cause of this page's digest change. FDA's notice on it says previously issued documents "remain in effect as written" and are conformed at their next substantive revision, so no obligation changed; but the final version may be issued under an "SI" title and a different URL. If this page stops matching, search the guidance database for the docket number FDA-2024-D-4689, not the title.
 
 ## fda-e6r3-annex-2
 - kind: undated
@@ -365,7 +365,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/cdrh-proposed-guidances-fiscal-year-2027-fy-2027
 - watch: text
 - binds: device manufacturers, including AI-enabled device software
-- why: The FY2027 list (2026-10-01) put the AI-enabled device software lifecycle guidance, now titled "Marketing Submission and Lifecycle Management Recommendations for AI-Enabled Device Software Functions", on the A-list for finalisation, and carries the all-device PCCP draft over. The URL is per fiscal year; replace it each October.
+- why: The FY2027 list (2026-10-01) put the AI-enabled device software lifecycle guidance, now titled "Marketing Submission and Lifecycle Management Recommendations for AI-Enabled Device Software Functions", on the A-list for finalisation, and carries the all-device PCCP draft over. The URL is per fiscal year; replace it each October. Comments on the list are invited "by November 30, 2026" (docket FDA-2012-N-1021). Added 2026-11-18: since 2026-11-16 FDA uses "Super Intelligence" (SI) for "AI" in newly issued documents (Executive Order 14434; see `fda-ai-drug-decision-guidance`), so the final AI-enabled device guidance may be issued under an "SI" title.
 
 ## fda-csa-guidance
 - kind: undated
@@ -421,7 +421,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.bakom.admin.ch/de/elektronische-signatur
 - watch: text
 - binds: qualified trust service providers and anyone relying on ZertES signatures in the EU
-- why: ZertES itself unchanged since 2020; technical rules updated 2025-11-01. On mutual recognition with eIDAS, BAKOM writes that an agreement before end of 2026 is "wenig wahrscheinlich". Our signing plan assumes ZertES; its value in the EU turns on this page.
+- why: ZertES itself unchanged since 2020; technical rules (TAV, Ausgabe 3) in force since 2025-11-01. On mutual recognition with eIDAS, BAKOM used to write that an agreement before end of 2026 was "wenig wahrscheinlich". Re-read 2026-11-18: that phrase is gone, and the page now says "Die Gespräche mit der Europäischen Kommission sind derzeit im Gange. Aufgrund der bestehenden Abhängigkeiten lassen sich dennoch weder konkrete Meilensteine festlegen noch eine detaillierte Planung der Arbeiten vornehmen." (header still "Veröffentlicht am 19. August 2026"; the date of the wording change is not shown). The outlook moved from "unlikely by end of 2026" to "no milestones can be set" — neither nearer nor further. Our signing plan assumes ZertES; its value in the EU turns on this page.
 
 ## swiss-eu-package
 - kind: undated
@@ -465,11 +465,11 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 
 ## edpb-anonymisation-guidelines
 - kind: undated
-- title: EDPB Guidelines 02/2026 on anonymisation — public consultation
+- title: EDPB Guidelines 02/2026 on anonymisation — consultation closed 2026-10-30, final version pending
 - url: https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en
 - watch: text
 - binds: anyone claiming data is anonymous
-- why: v1.0 adopted 2026-07-07; consultation until 2026-10-30. Three tests: no record isolation, no linkage, no inference. Lists easily reversed pseudonyms as clearly not anonymous. With the French Conseil d'Etat ruling of 2026-02-13 (n°498628) this is the line that decides whether a hash on our chain is personal data.
+- why: v1.0 adopted 2026-07-07; consultation until 2026-10-30. Seen 2026-11-18: the feedback received has been published (entries dated 2026-10-30) and no final version exists yet. The final version will likely appear on the documents page (/documents/guideline/guidelines-022026-on-anonymisation_en) rather than on this consultation page, so this URL may need moving when it does. Three tests: no record isolation, no linkage, no inference. Lists easily reversed pseudonyms as clearly not anonymous. With the French Conseil d'Etat ruling of 2026-02-13 (n°498628) this is the line that decides whether a hash on our chain is personal data.
 
 ## ema-gcp-iwg
 - kind: undated
@@ -525,7 +525,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.bag.admin.ch/de/die-regelung-der-humanforschung-in-der-schweiz
 - watch: text
 - binds: —
-- why: Admitted by the second route — cited as `bag-hr-overview`. On 2026-10-04 it still said a draft revision of the HFG by end of 2026, while the revision page (`bag-hfg-revision`) said consultation in Q2 2027. Watch for the two converging.
+- why: Admitted by the second route — cited as `bag-hr-overview`. On 2026-10-04 it still said a draft revision of the HFG by end of 2026, while the revision page (`bag-hfg-revision`) said consultation in Q2 2027. Re-read 2026-11-18: "Ende 2026" and every other date are gone; the page now only says the Federal Council on 7 June 2024 asked the EDI "das Humanforschungsgesetz zu revidieren und ihm einen Gesetzesentwurf zu unterbreiten" and points to the revision page. The conflict is gone on this side (when the wording changed is not shown); `bag-hfg-revision` was not re-read on 2026-11-18. Watch for the two diverging again.
 
 ---
 
@@ -637,7 +637,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202024R2847%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232024R2847R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232024R2847%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex
 - watch: full
 - binds: manufacturers, importers, distributors, open-source stewards
-- why: Added 2026-10-04. EUR-Lex answers automated clients with a challenge page, so the text of EU acts could only be re-read by hand and every claim resting on them was carried as a permanent gap. The Publications Office's Cellar SPARQL endpoint, which holds the same documents, lists every consolidated version, every corrigendum and every act recorded as amending this one, and all three are how an EU text changes. This watches that list — on 2026-10-04: 1 consolidated version (2024-11-20), 7 corrigenda, 1 amending act (2025/327, the EHDS Regulation). A change means something new exists and must be read; it does not say what changed, and a consolidated version can lag the amending act by weeks, which is why amending acts are in the list too. The result is XML and its digest was stable across repeated fetches.
+- why: Added 2026-10-04. EUR-Lex answers automated clients with a challenge page, so the text of EU acts could only be re-read by hand and every claim resting on them was carried as a permanent gap. The Publications Office's Cellar SPARQL endpoint, which holds the same documents, lists every consolidated version, every corrigendum and every act recorded as amending this one, and all three are how an EU text changes. This watches that list — on 2026-10-04: 1 consolidated version (2024-11-20), 7 corrigenda, 1 amending act (2025/327, the EHDS Regulation). On 2026-11-18: 8 corrigenda — the new one, R(08), was published in the Official Journal on 2026-10-09; consolidated version and amending act unchanged. A change means something new exists and must be read; it does not say what changed, and a consolidated version can lag the amending act by weeks, which is why amending acts are in the list too. The result is XML and its digest was stable across repeated fetches.
 
 ---
 
@@ -796,7 +796,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://www.gov.uk/api/content/guidance/international-council-for-harmonisation-of-technical-requirements-for-pharmaceuticals-for-human-use-guidelines
 - watch: pattern:"change_history":\[\{"note":"(?:[^"\\]|\\.)*","public_timestamp":"[^"]+"|"withdrawn_notice":\{[^}]*\}
 - binds: applicants and clinical trial sponsors in the UK
-- why: The MHRA's own list of ICH guidelines it has implemented (E6(R3) added 2026-04-28; no separate UK date for E6(R3) Annex 2 was found); a move means a guideline was added or replaced here, which is where a UK implementation of Annex 2 or another new ICH guideline would first show.
+- why: The MHRA's own list of ICH guidelines it has implemented (E6(R3) added 2026-04-28; no separate UK date for E6(R3) Annex 2 was found). Change note of 2026-11-05: the E6(R3) link now points to ICH's consolidated text, "E6 (R3) Step 4 document consolidated with E6 (R3) Annex 2 Step 4 document" (adopted 16 June 2026); there is still no separate line or UK date for Annex 2. A move means a guideline was added or replaced here, which is where a UK implementation of Annex 2 or another new ICH guideline would first show.
 
 ## uk-mhra-beyond-admet-ai-call
 - kind: dated
