@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Helvetica, Arial, sans-serif" style="width:100%;max-width:900px;height:auto">
+  <title>The four tiers: what each one reads or does, whether it executes the subject's code, and what it produces. Tier 1 reads the document; Tier 2 reads the code's environment declarations; Tier 2.5 grades a provenance record written by whoever ran the pipeline; Tier 3 executes the pipeline and reports two independent verdicts.</title>
+  <rect x="0" y="0" width="900" height="470" fill="#fcfcfb"/>
+  <text x="20" y="30" font-size="16" font-weight="bold" fill="#0b0b0b">Four tiers, one question each</text>
+  <text x="20" y="50" font-size="12.5" fill="#52514e">A paper, its code, a recorded run and a re-execution are checked by different tiers. No tier interprets what a differing result means.</text>
+
+  <!-- column headers -->
+  <g font-size="12" fill="#52514e" font-weight="bold">
+    <text x="20" y="84">Tier</text>
+    <text x="120" y="84">Reads or does</text>
+    <text x="640" y="84">Produces</text>
+  </g>
+  <line x1="20" y1="92" x2="880" y2="92" stroke="#c9c8c2" stroke-width="1"/>
+
+  <!-- Tier 1 -->
+  <rect x="20" y="104" width="86" height="72" rx="6" fill="#104281"/>
+  <text x="63" y="126" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Tier 1</text>
+  <text x="63" y="144" font-size="11" fill="#ffffff" text-anchor="middle">document</text>
+  <text x="63" y="164" font-size="10.5" fill="#ffffff" text-anchor="middle">runs code: no</text>
+  <text x="120" y="126" font-size="12.5" fill="#0b0b0b">Reads the paper (stage 1) or the paper plus its repository (stage 2).</text>
+  <text x="120" y="144" font-size="12.5" fill="#0b0b0b">Splits it into steps; scores data, code, version, parameters (0–2).</text>
+  <text x="120" y="162" font-size="12" fill="#52514e">A language model drafts; the rubric requires a human signature (not yet enforced).</text>
+  <text x="640" y="126" font-size="12.5" fill="#0b0b0b">Per-step verdict R★ / RI / NI / X,</text>
+  <text x="640" y="144" font-size="12.5" fill="#0b0b0b">two paper-level levers, typed gaps.</text>
+  <text x="640" y="162" font-size="12" fill="#52514e">A ceiling, never a reproduction rate.</text>
+  <line x1="20" y1="188" x2="880" y2="188" stroke="#e5e4e0" stroke-width="1"/>
+
+  <!-- Tier 2 -->
+  <rect x="20" y="200" width="86" height="72" rx="6" fill="#1c5cab"/>
+  <text x="63" y="222" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Tier 2</text>
+  <text x="63" y="240" font-size="11" fill="#ffffff" text-anchor="middle">code</text>
+  <text x="63" y="260" font-size="10.5" fill="#ffffff" text-anchor="middle">runs code: no</text>
+  <text x="120" y="222" font-size="12.5" fill="#0b0b0b">Parses the repository's environment declarations (conda files, lockfiles,</text>
+  <text x="120" y="240" font-size="12.5" fill="#0b0b0b">Snakemake containers, Dockerfiles, YAML config) without evaluating them.</text>
+  <text x="120" y="258" font-size="12" fill="#52514e">No language model. Deterministic given the bytes and the interpreter.</text>
+  <text x="640" y="222" font-size="12.5" fill="#0b0b0b">A six-level pin grade per declaration,</text>
+  <text x="640" y="240" font-size="12.5" fill="#0b0b0b">an evidence digest of the bytes read,</text>
+  <text x="640" y="258" font-size="12.5" fill="#0b0b0b">step-by-step adjudication against Tier 1.</text>
+  <line x1="20" y1="284" x2="880" y2="284" stroke="#e5e4e0" stroke-width="1"/>
+
+  <!-- Tier 2.5 -->
+  <rect x="20" y="296" width="86" height="72" rx="6" fill="#2a78d6"/>
+  <text x="63" y="318" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Tier 2.5</text>
+  <text x="63" y="336" font-size="11" fill="#ffffff" text-anchor="middle">recorded run</text>
+  <text x="63" y="356" font-size="10.5" fill="#ffffff" text-anchor="middle">runs code: no</text>
+  <text x="120" y="318" font-size="12.5" fill="#0b0b0b">Whoever ran the pipeline writes a provenance bundle (BioCompute Object).</text>
+  <text x="120" y="336" font-size="12.5" fill="#0b0b0b">Built, not deployed: the anchor re-derives digest and grade, signs the identity.</text>
+  <text x="120" y="354" font-size="12" fill="#52514e">Self-reported: values in the bundle are counted as written, not checked.</text>
+  <text x="640" y="318" font-size="12.5" fill="#0b0b0b">Bundle digest, overall and per-category</text>
+  <text x="640" y="336" font-size="12.5" fill="#0b0b0b">grade, counts with denominators,</text>
+  <text x="640" y="354" font-size="12.5" fill="#0b0b0b">a signed, dated proof (local anchors only).</text>
+  <line x1="20" y1="380" x2="880" y2="380" stroke="#e5e4e0" stroke-width="1"/>
+
+  <!-- Tier 3 -->
+  <rect x="20" y="392" width="86" height="72" rx="6" fill="#5598e7"/>
+  <text x="63" y="414" font-size="14" font-weight="bold" fill="#0b0b0b" text-anchor="middle">Tier 3</text>
+  <text x="63" y="432" font-size="11" fill="#0b0b0b" text-anchor="middle">execution</text>
+  <text x="63" y="452" font-size="10.5" fill="#0b0b0b" text-anchor="middle">runs code: yes</text>
+  <text x="120" y="414" font-size="12.5" fill="#0b0b0b">Executes a declared job on a backend, a separate directory per run,</text>
+  <text x="120" y="432" font-size="12.5" fill="#0b0b0b">hashes every output, compares against a declared target.</text>
+  <text x="120" y="450" font-size="12" fill="#52514e">The target is to precede the run; the record cannot yet show it did.</text>
+  <text x="640" y="414" font-size="12.5" fill="#0b0b0b">Two independent verdicts: did it run,</text>
+  <text x="640" y="432" font-size="12.5" fill="#0b0b0b">did it match — plus environment and</text>
+  <text x="640" y="450" font-size="12.5" fill="#0b0b0b">input provenance, run-to-run agreement.</text>
+</svg>

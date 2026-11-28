@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Helvetica, Arial, sans-serif" style="width:100%;max-width:900px;height:auto">
+  <title>The six-level pin-strength ladder shared by Tier 2 and Tier 2.5, and a worked example from the Tier-2.5 test suite: the same two-stage run graded with every checksum collected (immutable) and with no checksum collected (local_path), because the weakest category decides the overall grade.</title>
+  <rect x="0" y="0" width="900" height="430" fill="#fcfcfb"/>
+  <text x="20" y="30" font-size="16" font-weight="bold" fill="#0b0b0b">One ladder for every declaration: what the locator lets a third party do</text>
+
+  <!-- ladder -->
+  <g font-size="12.5">
+    <rect x="20" y="52" width="400" height="48" rx="6" fill="#104281"/>
+    <text x="32" y="72" fill="#ffffff" font-weight="bold">immutable</text>
+    <text x="32" y="90" fill="#ffffff">named by its own hash; a re-fetch cannot differ</text>
+
+    <rect x="20" y="106" width="400" height="48" rx="6" fill="#1c5cab"/>
+    <text x="32" y="126" fill="#ffffff" font-weight="bold">versioned</text>
+    <text x="32" y="144" fill="#ffffff">a name that should not move (exact version, tag, DOI); unenforced</text>
+
+    <rect x="20" y="160" width="400" height="48" rx="6" fill="#2a78d6"/>
+    <text x="32" y="180" fill="#ffffff" font-weight="bold">ranged</text>
+    <text x="32" y="198" fill="#ffffff">a constraint admitting more than one answer (≥ 1.0, 1.x)</text>
+
+    <rect x="20" y="214" width="400" height="48" rx="6" fill="#5598e7"/>
+    <text x="32" y="234" fill="#0b0b0b" font-weight="bold">floating</text>
+    <text x="32" y="252" fill="#0b0b0b">a bare name, a branch, :latest — whatever is current at fetch time</text>
+
+    <rect x="20" y="268" width="400" height="48" rx="6" fill="#9ec5f4"/>
+    <text x="32" y="288" fill="#0b0b0b" font-weight="bold">local_path</text>
+    <text x="32" y="306" fill="#0b0b0b">a filesystem path; nothing says how to obtain it</text>
+
+    <rect x="20" y="322" width="400" height="48" rx="6" fill="#cde2fb"/>
+    <text x="32" y="342" fill="#0b0b0b" font-weight="bold">absent</text>
+    <text x="32" y="360" fill="#0b0b0b">referenced but never declared</text>
+  </g>
+  <text x="20" y="396" font-size="11.5" fill="#52514e">Level names from pin_strength.rb (Tier 2); descriptions condensed.</text>
+  <text x="20" y="412" font-size="11.5" fill="#52514e">Declaring nothing never outgrades declaring a floating URL.</text>
+
+  <!-- worked example -->
+  <text x="470" y="72" font-size="13.5" font-weight="bold" fill="#0b0b0b">Worked example (Tier-2.5 test suite)</text>
+  <text x="470" y="92" font-size="12" fill="#52514e">Two shell stages: 223 + 553, then ÷ 2 → 388.</text>
+
+  <rect x="470" y="106" width="410" height="112" rx="6" fill="#ffffff" stroke="#c9c8c2"/>
+  <text x="482" y="126" font-size="12.5" font-weight="bold" fill="#0b0b0b">Before: every checksum collected</text>
+  <text x="482" y="146" font-size="12" fill="#0b0b0b">workflow: script sha256 · runtime: sh version + checksum</text>
+  <text x="482" y="164" font-size="12" fill="#0b0b0b">environment: per-stage tools with sha256 · inputs: sha256 for each file</text>
+  <text x="482" y="190" font-size="12" fill="#52514e">weakest category = immutable</text>
+  <text x="482" y="208" font-size="12.5" font-weight="bold" fill="#104281">overall grade: immutable</text>
+
+  <text x="675" y="240" font-size="12" fill="#52514e" text-anchor="middle">collect no checksum; same plan, same stages</text>
+  <line x1="675" y1="246" x2="675" y2="266" stroke="#52514e" stroke-width="1.5"/>
+  <polygon points="669,264 681,264 675,274" fill="#52514e"/>
+
+  <rect x="470" y="282" width="410" height="112" rx="6" fill="#ffffff" stroke="#c9c8c2"/>
+  <text x="482" y="302" font-size="12.5" font-weight="bold" fill="#0b0b0b">After: no checksum collected</text>
+  <text x="482" y="322" font-size="12" fill="#0b0b0b">workflow: floating (no script checksum, no commit) · runtime: versioned</text>
+  <text x="482" y="340" font-size="12" fill="#0b0b0b">environment: versioned (versions still named) · inputs: local_path</text>
+  <text x="482" y="366" font-size="12" fill="#52514e">weakest category = local_path</text>
+  <text x="482" y="384" font-size="12.5" font-weight="bold" fill="#104281">overall grade: local_path</text>
+  <text x="470" y="412" font-size="11.5" fill="#52514e">Source: genomicschain_prov/test/prov_write_test.rb; design v0.1.11 §9.</text>
+</svg>

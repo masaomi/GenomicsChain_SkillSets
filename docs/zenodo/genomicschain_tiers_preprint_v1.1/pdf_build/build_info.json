@@ -1,0 +1,136 @@
+{
+  "built_at_utc": "2026-11-28T19:21:03Z",
+  "command": "ruby build_pdf.rb",
+  "pandoc_from": "markdown+autolink_bare_uris-citations-raw_html-raw_tex-tex_math_dollars-superscript-subscript-yaml_metadata_block",
+  "documents": [
+    {
+      "name": "preprint",
+      "input": "preprint.md",
+      "input_sha256": "19e363736ce8079482f09e52d6e83a3909a37b5589470696b247e9901050538f",
+      "input_bytes": 469815,
+      "source_date_epoch": 1795893634,
+      "output": "preprint.pdf",
+      "output_sha256": "cb56d1cb2ade2e0da59a1a2bb90e4eae705e013ad64ebeeb4ad80048e0f7c60c",
+      "output_bytes": 861411,
+      "pages": 148,
+      "missing_characters": [],
+      "overfull_hboxes": 0,
+      "overfull_hboxes_over_2pt": 0,
+      "max_overfull_pt": 0.0,
+      "built_at_utc": "2026-11-28T19:20:59Z"
+    },
+    {
+      "name": "supplementary_S1_zkvm",
+      "input": "supplementary_S1_zkvm.md",
+      "input_sha256": "b36cc045779fc0fb56669cb3d55489dede6e709b90c259ef9e641ee125a1f17d",
+      "input_bytes": 71149,
+      "source_date_epoch": 1795464331,
+      "output": "supplementary_S1_zkvm.pdf",
+      "output_sha256": "32b634661eca2f5f77cc409f9a4714ec432bd49ec9f998466a9e7dbc10a4e323",
+      "output_bytes": 156096,
+      "pages": 23,
+      "missing_characters": [],
+      "overfull_hboxes": 0,
+      "overfull_hboxes_over_2pt": 0,
+      "max_overfull_pt": 0.0,
+      "built_at_utc": "2026-11-28T19:21:00Z"
+    },
+    {
+      "name": "supplementary_S2_survey",
+      "input": "supplementary_S2_survey.md",
+      "input_sha256": "63030189a407edff072f22b6b624d0672199522fa022f7b7eb013244dffb865a",
+      "input_bytes": 28079,
+      "source_date_epoch": 1795292872,
+      "output": "supplementary_S2_survey.pdf",
+      "output_sha256": "4d53fda74ab8a01afb147252635ccc63d42667fa49cfa9556cd01159bcf6d0c0",
+      "output_bytes": 77334,
+      "pages": 10,
+      "missing_characters": [],
+      "overfull_hboxes": 0,
+      "overfull_hboxes_over_2pt": 0,
+      "max_overfull_pt": 0.0,
+      "built_at_utc": "2026-11-28T19:21:02Z"
+    },
+    {
+      "name": "supplementary_S3_medrxiv",
+      "input": "supplementary_S3_medrxiv.md",
+      "input_sha256": "3deff0ffa8c522bcdf18cf27d76035378d51bdb2fe71cbe6fee9badced00fdff",
+      "input_bytes": 53309,
+      "source_date_epoch": 1795462657,
+      "output": "supplementary_S3_medrxiv.pdf",
+      "output_sha256": "c6b34c1f67c1a40214e5868ef45bf0d553a63aa9b96d99baaeb4038fd94622d7",
+      "output_bytes": 128060,
+      "pages": 16,
+      "missing_characters": [],
+      "overfull_hboxes": 0,
+      "overfull_hboxes_over_2pt": 0,
+      "max_overfull_pt": 0.0,
+      "built_at_utc": "2026-11-28T19:21:03Z"
+    }
+  ],
+  "figures": [
+    {
+      "svg": "figures/fig1_tiers_overview.svg",
+      "svg_sha256": "211ec7dbe80154be5ef73e342ccf25d8623212824416f92c1e4f32efb42a3814",
+      "pdf": "build/figures/fig1_tiers_overview.pdf",
+      "pdf_sha256": "f11968f7c230e4f798bdff79b960d9c49d4fb41e524fd4c68de24882b95f957b"
+    },
+    {
+      "svg": "figures/fig2_pin_ladder.svg",
+      "svg_sha256": "58eb1a9be1c4d9311c0a2c6bbe311e9539bf46d332210a26308f22bca91ce3f0",
+      "pdf": "build/figures/fig2_pin_ladder.pdf",
+      "pdf_sha256": "266ea8d6f994954b66584638f800bf12a5c7a0e85ed5282038e55c354ddf333b"
+    },
+    {
+      "svg": "figures/fig3_survey_capture_claims.svg",
+      "svg_sha256": "8b385ac48ea6e02ad3e9e19754061c0341e5a227289e7b69a903fb56aed462e6",
+      "pdf": "build/figures/fig3_survey_capture_claims.pdf",
+      "pdf_sha256": "ec2a5bc955d364d749fa77726071c69c7768e6204f1101d951dad1f2bc60c2a3"
+    },
+    {
+      "svg": "figures/fig4_survey_steps.svg",
+      "svg_sha256": "bd06c8c4565191daba180887e9753049acc56582e3305d68c79096d5a7aa28a8",
+      "pdf": "build/figures/fig4_survey_steps.pdf",
+      "pdf_sha256": "4349002f1fa5c99536525f874849420a87cb10283db2ff7fda4ba5d9a9cc3526"
+    },
+    {
+      "svg": "figures/fig5_tier3_axes.svg",
+      "svg_sha256": "09ac7766182919e314924f800f7fe22736d27adc86ca72f4bc18d147d9e5d51e",
+      "pdf": "build/figures/fig5_tier3_axes.pdf",
+      "pdf_sha256": "cf5d382fa5a9b61a510a02785e7a138d705cf4b541044da874f4f8b982229187"
+    },
+    {
+      "svg": "figures/fig6_tier25_flow.svg",
+      "svg_sha256": "b82f3f2f19fe7ed424afb4d5761018aeb8e849b3a0995f83b9a4f61a8891f9a0",
+      "pdf": "build/figures/fig6_tier25_flow.pdf",
+      "pdf_sha256": "1b7490682e949529c0aa1cb05edc3f7753f448b8b2af9ee3d5285b9977849f7b"
+    }
+  ],
+  "pipeline_files": {
+    "build_pdf.rb": "2a6d020280350aad6ef784eb678990616db5e05b3a656583b4e751c0a1deac2a",
+    "manuscript.lua": "933b7cd87210601daebad136ed22badd0104f318c5623270f780b6cab1b03e55",
+    "manuscript.latex": "59917c6f380fb27104feb50cebcbf4dc24ac7b0099e4ec0ae6b90398c7c685c1"
+  },
+  "tools": {
+    "ruby": "ruby 3.4.10 (2026-06-30 revision 2b0b7728dc) +PRISM [arm64-darwin27]",
+    "pandoc": "pandoc 3.12.1",
+    "xelatex": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+    "rsvg-convert": "rsvg-convert version 2.63.4"
+  },
+  "font_files_sha256": {
+    "LibertinusSerif-Regular.otf": "eaca0213ab907e36524aa61130ed5b8faa8c0b0f54e74bf84b7c87e85ba25df7",
+    "LibertinusSerif-Bold.otf": "cec426e3a1a8029d9525355208c8daaf00d82df7e89aa8ec5ce0ad1a91b77f74",
+    "LibertinusSerif-Italic.otf": "6b91c901e9a843f5c011a81d0ee07c4af23895c2e78d4a8a1cee094e81bedac2",
+    "LibertinusSerif-BoldItalic.otf": "f6e08d6ac1b208ecc41f6fe58cd4ea2e4cd4d19c99c9d932e828a7992c7d16bf",
+    "LibertinusSans-Regular.otf": "41b60a752ab3b0eb1b1a689272b1502f165b2ed95d097194c2f56bc2009fa66e",
+    "LibertinusSans-Bold.otf": "6d321e921ae278afb3e81f7a1df4b65816b92928e838f3d11fc1abfe4c15715f",
+    "LibertinusSans-Italic.otf": "cd74ad255b2f04939196bb280bd3856285f25fe44eab9eb350e704b425dba4d5",
+    "DejaVuSansMono.ttf": "67fa085e9e72a7565ac36cb6a77bdac701e18c7a46d0c15b9b08714a1e1a2042",
+    "DejaVuSansMono-Bold.ttf": "b908e119ab3a02a34f5ebeb479a1dcbf5682e90cdbdb5c13d68bb55b4d423326",
+    "DejaVuSansMono-Oblique.ttf": "6b93cf18dd3224c24a1febabf62336bd3dabb46ee66fb758f7ea191a7901de40",
+    "DejaVuSansMono-BoldOblique.ttf": "4faba01515b6b40e145b7de16a7e9d3f867e74e5622bb2458b027ac685af1273",
+    "texgyreheros-regular.otf": "6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f",
+    "texgyreheros-bold.otf": "b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60",
+    "DejaVuSans.ttf": "08ca98e69d9d8fa1065584b4f9ab7d49b6205abea6572b90e171b254845bb990"
+  }
+}

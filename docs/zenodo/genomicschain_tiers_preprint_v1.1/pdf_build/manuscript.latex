@@ -1,0 +1,148 @@
+% manuscript.latex — pandoc template for the GenomicsChain preprint PDFs.
+% Form: single column, US Letter, 11 pt serif, 1.2 line spacing, continuous
+% line numbers, running head, "page X of Y" footer. Engine: xelatex.
+% Headings carry the numbers written in the Markdown; LaTeX numbers nothing.
+\documentclass[11pt,letterpaper]{article}
+
+%% ---- page -------------------------------------------------------------
+\usepackage[letterpaper,top=1in,bottom=1in,left=1.15in,right=1in,
+            headheight=14pt,headsep=0.3in,footskip=0.45in]{geometry}
+\usepackage{xcolor}
+\definecolor{linkblue}{rgb}{0.10,0.24,0.50}
+\definecolor{rulegray}{gray}{0.72}
+
+%% ---- fonts (TeX Live files, so the build does not depend on system fonts)
+\usepackage{fontspec}
+% TeX ligatures (-- to en dash, quotes) for the text fonts only; the mono
+% font prints every ASCII character as itself, so code keeps its quotes.
+\setmainfont{LibertinusSerif}[
+  Extension=.otf, UprightFont=*-Regular, BoldFont=*-Bold,
+  ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic, Ligatures=TeX,
+  WordSpace={1,1,0.5}]  % half the usual shrink: no cramped lines (they also
+                        % lose their spaces in text extraction)
+\setsansfont{LibertinusSans}[
+  Extension=.otf, UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic,
+  Ligatures=TeX]
+\setmonofont{DejaVuSansMono}[
+  Extension=.ttf, UprightFont=*, BoldFont=*-Bold, ItalicFont=*-Oblique,
+  BoldItalicFont=*-BoldOblique, Scale=MatchLowercase, Ligatures=NoCommon]
+\usepackage{amsmath,amssymb}
+\usepackage[protrusion=true,expansion=false]{microtype}
+
+%% ---- paragraphs and spacing --------------------------------------------
+\usepackage{setspace}
+\setstretch{1.2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55\baselineskip plus 2pt minus 1pt}
+\setlength{\emergencystretch}{6em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen}
+
+%% ---- headings (text as written; no LaTeX numbers) ---------------------
+\usepackage{titlesec}
+\titleformat*{\section}{\large\bfseries}
+\titleformat*{\subsection}{\normalsize\bfseries}
+\titleformat*{\subsubsection}{\normalsize\bfseries\itshape}
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex minus .2ex}{0.6ex}
+\titlespacing*{\subsection}{0pt}{1.6ex plus .5ex minus .2ex}{0.4ex}
+\titlespacing*{\subsubsection}{0pt}{1.4ex plus .5ex minus .2ex}{0.3ex}
+
+%% ---- code: break points in spans, breakable blocks ---------------------
+% \cbr: break after punctuation inside a code span; \cbw: break inside a
+% long alphanumeric run (hash, identifier). Penalties only: no hyphen.
+\newcommand{\cbr}{\penalty50\relax}
+\newcommand{\cbw}{\penalty300\relax}
+\usepackage{etoolbox}
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{CodeBlock}{Verbatim}{%
+  breaklines=true, breakanywhere=true, fontsize=\footnotesize,
+  frame=leftline, framerule=0.8pt, rulecolor=\color{rulegray},
+  framesep=0.8em, xleftmargin=0.2em,
+  breaksymbolleft={\tiny\ensuremath{\hookrightarrow}}}
+\AtBeginEnvironment{CodeBlock}{\setstretch{1.0}}
+
+%% ---- tables --------------------------------------------------------------
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{pdflscape}
+\setlength{\LTpre}{0.4\baselineskip}
+\setlength{\LTpost}{0.6\baselineskip}
+\newcounter{none}
+% set by the filter around every table: single spacing inside cells, and a
+% little air between rows so multi-line cells stay distinguishable
+\newcommand{\tablebody}{\setstretch{1.0}\renewcommand{\arraystretch}{1.25}%
+  \setlength{\parskip}{0pt}}
+
+%% ---- figures: inline where referenced, caption = the Markdown's alt text
+\usepackage{graphicx}
+\usepackage{float}
+\makeatletter
+\def\fps@figure{H}
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{%
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}\fi}
+\makeatother
+\setkeys{Gin}{keepaspectratio}
+\usepackage{caption}
+% the Markdown's captions already begin "Figure N." — no second label
+\captionsetup[figure]{labelformat=empty,justification=raggedright,
+  singlelinecheck=false,font={small,bf},skip=6pt}
+% a table caption is the Markdown paragraph "**Table N. ...** text": body size,
+% left-aligned, full width, no added label
+\captionsetup[table]{labelformat=empty,justification=justified,
+  singlelinecheck=false,font=normalsize,position=top,skip=4pt,
+  width=\linewidth}  % evaluated per table, so also right on landscape pages
+
+%% ---- line numbers ----------------------------------------------------------
+\usepackage{lineno}
+\renewcommand{\linenumberfont}{\normalfont\tiny\sffamily\color{gray}}
+\setlength{\linenumbersep}{1.6em}
+
+%% ---- running head and footer -------------------------------------------
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\itshape $shorttitle$}
+\fancyfoot[C]{\footnotesize page \thepage\ of \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}%
+  \fancyfoot[C]{\footnotesize page \thepage\ of \pageref*{LastPage}}}
+
+%% ---- title block -----------------------------------------------------------
+\newenvironment{titleblock}{\raggedright\setstretch{1.1}}{\par}
+\newcommand{\secondtitle}[2]{%
+  \par\vspace{0.6\baselineskip}\pdfbookmark[1]{#2}{secondtitle}%
+  {\Large\bfseries #1\par}\vspace{0.4\baselineskip}}
+
+%% ---- links and PDF metadata -------------------------------------------------
+\usepackage{xurl}
+\urlstyle{same}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\hypersetup{
+  colorlinks=true, linkcolor=linkblue, urlcolor=linkblue,
+  citecolor=linkblue, filecolor=linkblue,
+  pdftitle={$pdftitle$},
+  pdfauthor={$pdfauthor$},
+  pdfsubject={$pdfsubject$},
+  pdfkeywords={$pdfkeywords$},
+  pdfcreator={pandoc + xelatex (pdf\_build/build\_pdf.rb)},
+  pdflang={en},
+  bookmarksnumbered=false, bookmarksopen=true, bookmarksopenlevel=1,
+  pdfdisplaydoctitle=true}
+
+\begin{document}
+\thispagestyle{firstpage}
+\linenumbers
+\pdfbookmark[1]{$pdftitle$}{title}
+{\raggedright\setstretch{1.05}\LARGE\bfseries $title$\par}
+\vspace{0.8\baselineskip}
+
+$body$
+
+\end{document}
