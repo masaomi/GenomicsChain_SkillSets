@@ -51,11 +51,11 @@ claims = [
   ['exact_pins_partial', 'Exact tool versions named, environment not closed', false],
   ['release_snapshot', 'Dated release snapshot', true],
   ['env_lock_claimed', 'Lockfile or conda environment claimed', true],
-  ['container_digest_claimed', 'Container claimed (no paper text cites a digest)', true],
+  ['container_digest_claimed', 'Container claimed (reports record no quoted digest)', true],
 ]
 x0 = 350; scale = 4.6; y = 80; b = []
 b << text(20, 30, 'Environment-capture claim, one per paper (1,000 papers, two strata combined)', size: 16, weight: 'bold')
-b << text(20, 50, 'Tier-1 stage 1 reads the paper only. Reader claude-opus-5-5. Ordered from the weakest claim (top) to the strongest (bottom).', fill: INK2)
+b << text(20, 50, 'Tier-1 stage 1 reads prose only: the paper and the pages it links, not code. Reader claude-opus-5-5. Weakest claim at the top.', fill: INK2)
 claims.each do |key, label, eligible|
   c = cb['capture_claim'][key]; a = q4['capture_claim'][key]; z = q3['capture_claim'][key]
   w = c['pct'] * scale; lo, hi = c['ci95']
@@ -74,7 +74,7 @@ b << text(x0 + 20, y + 24, 'stops at the document reading', size: 12, fill: INK2
 b << %(<rect x="#{x0 + 230}" y="#{y + 12}" width="14" height="14" rx="3" fill="#{BLUE_DARK}"/>)
 b << text(x0 + 250, y + 24, "eligible for the code check: #{f1(elc['pct'])}% combined", size: 12, fill: INK2)
 b << text(x0 + 250, y + 40, "(Q4 #{el4['k']} of #{q4['n']}, Q3 #{el3['k']} of #{q3['n']})", size: 12, fill: INK2)
-b << text(20, y + 66, 'Bars: combined share, strata weighted by frame size (Q4 635, Q3 666 works); line: 95% interval (Q3 sampling only). Beside each bar: the share in each stratum.', size: 11, fill: INK2)
+b << text(20, y + 66, 'Bars: combined share, strata weighted by analysable frame size (Q4 635, Q3 666 works); line: 95% interval (Q3 sampling only); beside each bar: per-stratum shares.', size: 11, fill: INK2)
 b << text(20, y + 82, 'Source: stats_rater3.rb and combine_strata.rb on the per-paper reports (rubric v0.2.5); counts and intervals in Supplementary S2, Table S2.2.', size: 11, fill: INK2)
 fig3 = svg(900, y + 96,
            'What 1,000 bioRxiv genomics preprints (a version posted July–December 2025) claim about capturing their software environment, from the Tier-1 stage-1 reading by claude-opus-5-5. Bars are combined shares over the two strata; the darker bars are the claims that make a paper eligible for the code check.', b)
@@ -83,7 +83,7 @@ fig3 = svg(900, y + 96,
 b = []
 steps = q4['computational_steps'] + q3['computational_steps']
 b << text(20, 30, "#{int(steps)} computational steps in 1,000 papers (two strata combined)", size: 16, weight: 'bold')
-b << text(20, 50, 'Each step is scored 0–2 on four axes; the lowest axis sets the step verdict. Reader claude-opus-5-5.', fill: INK2)
+b << text(20, 50, 'Each step is scored 0–2 on four axes; the lowest axis caps the step verdict, and rubric ceilings can lower it. Reader claude-opus-5-5.', fill: INK2)
 b << text(20, 86, 'Which axis caps the step (ties split evenly)', size: 13.5, weight: 'bold')
 axes = [%w[version Version\ (environment)], %w[data Data], %w[params Parameters], %w[code Code]]
 lx = 170; sc = 3.4; y = 104
