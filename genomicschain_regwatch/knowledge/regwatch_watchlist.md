@@ -60,7 +60,7 @@ operator decides what that means.
 - url: https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 - watch: text
 - binds: applicant
-- why: Switzerland has been associated to Horizon Europe with EIC access since 2025. Rolled forward 2026-11-18 from 2026-11-04: under the EIC Work Programme 2027 (published 2026-11-05) the full-proposal cut-offs are 2027-01-20, 2027-03-17, 2027-09-01 and 2027-11-04; roll to the next one when each passes. Grant up to EUR 2.5M plus an "Investment component of EUR 1M up to EUR 10M" (was EUR 0.5–10M under the 2026 programme). Eligibility reads "established within a Member State or an Associated Country". A second-hand reading on 2026-11-18 said natural persons who intend to set up an SME may also apply; that is unverified. Until it is checked against the work programme, treat the call as out of reach until incorporation.
+- why: Switzerland has been associated to Horizon Europe with EIC access since 2025. Rolled forward 2026-11-18 from 2026-11-04: under the EIC Work Programme 2027 (published 2026-11-05) the full-proposal cut-offs are 2027-01-20, 2027-03-17, 2027-09-01 and 2027-11-04; roll to the next one when each passes. Grant up to EUR 2.5M plus an "Investment component of EUR 1M up to EUR 10M" (was EUR 0.5–10M under the 2026 programme). Eligibility reads "established within a Member State or an Associated Country". Checked first-hand on 2026-12-18 against the Work Programme 2027 ("Can you apply?") and the call page: "one or more natural persons (including individual entrepreneurs) or legal entities" from an Associated Country "intending to establish an SME or small mid-cap ... by the time of signing the EIC Accelerator grant agreement" are eligible, using the same PIC at the full-proposal stage (footnote 114). So incorporation is needed by grant signature, not before applying. A full proposal still needs a GO on a short proposal first, and short-proposal feedback takes about 4-6 weeks.
 
 ## ich-e6-r3-annex-2-eu-applies
 - kind: dated
@@ -69,7 +69,7 @@ operator decides what that means.
 - url: https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice
 - watch: text
 - binds: sponsors and investigators in the EU
-- why: Added 2026-10-04. ICH adopted Annex 2 at Step 4 on 2026-06-03; the EU applies it from 2027-01-15. FDA still listed it as draft on 2026-10-03 and the Swiss application date could not be found, so the same text arrives on three different dates. Annex 2 is where decentralised and pragmatic trial elements, and the data they generate, are addressed.
+- why: Added 2026-10-04. ICH adopted Annex 2 at Step 4 on 2026-06-03; the EU applies it from 2027-01-15. FDA issued it as final guidance on 2026-12-03 (Federal Register 2026-24478), and the Swiss application date still could not be found on 2026-12-18, so the same text arrives on three different dates. Annex 2 is where decentralised and pragmatic trial elements, and the data they generate, are addressed.
 
 ## ehds-art73-implementing-act
 - kind: dated
@@ -357,7 +357,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2
 - watch: text
 - binds: sponsors and investigators under FDA
-- why: E6(R3) principles and Annex 1 are final at FDA (Federal Register 2025-09-09). Annex 2 reached ICH Step 4 on 2026-06-03 but the FDA page still showed draft on 2026-10-03.
+- why: E6(R3) principles and Annex 1 are final at FDA (Federal Register 2025-09-09). Annex 2 reached ICH Step 4 on 2026-06-03 and is final at FDA from the Federal Register notice of 2026-12-03 (2026-24478, docket FDA-2024-D-5601), published as one combined document with the Principles and Annex 1; the FDA page still showed draft on 2026-10-03.
 
 ## fda-cdrh-guidance-plan
 - kind: undated
@@ -394,7 +394,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 ## swissmedic-ich-e6r3
 - kind: undated
 - title: Swissmedic — introduction of ICH E6(R3) in Switzerland
-- url: https://www.swissmedic.ch/swissmedic/en/home/news/mitteilungen/einfuehrung-leitlinie-ich-gcp-e6-r3.html
+- url: https://www.swissmedic.ch/en/news-reference/all-announcements/einfuehrung-der-leitlinie-ICH-GCP-E6-R3
 - watch: text
 - binds: sponsors and investigators in Switzerland
 - why: ClinO (KlinV) applies E6(R3) principles and Annex 1 from 2025-08-15. The Swiss date for Annex 2 could not be found on 2026-10-03 — the notice is most likely to appear here. Swissmedic had no AI- or computerised-system-specific GCP guidance on that date.
@@ -429,7 +429,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.seco.admin.ch/de/mra-schweiz-eu
 - watch: text
 - binds: —
-- why: Signed 2026-03-02, sent to parliament 2026-03-13 (26.023). The Council of States began on 2026-09-28; National Council expected in the winter session (press report). The medical device MRA update is part of it and not in force. Watched through the SECO MRA page because the FDFA package page answers automated clients with HTTP 403 (2026-10-04); read that page by hand for the parliamentary stage.
+- why: Signed 2026-03-02, sent to parliament 2026-03-13 (26.023). The Council of States debated it 2026-09-28 to 2026-10-01 and again on 2026-12-07; the National Council debated it 2026-12-07 to 2026-12-16 and adopted the main federal decree (approval and implementation of the Bilaterale III agreements) in its overall vote on 2026-12-16, 112 yes, 81 no, 5 abstentions. On 2026-12-18 parlament.ch lists the business as "Mehrere Entwürfe in Beratung" and no final vote is recorded. The medical device MRA update is part of it and not in force. Watched through the SECO MRA page because the FDFA package page answers automated clients with HTTP 403 (2026-10-04); read the parliamentary stage from the parlament.ch record for 26.023 (ws.parlament.ch OData answers plain requests).
 
 ## digisante-health-data-space
 - kind: undated
@@ -477,7 +477,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-clinical-practice/good-clinical-practice-inspectors-working-group
 - watch: text
 - binds: sponsors and investigators in the EU
-- why: EMA minutes of 2026-06-16 expect a mature draft of a GCP annex on computerised systems in late 2026. That would be the first revision of the text section 6.6 of our operative guideline lives in.
+- why: EMA minutes of 2026-06-16 expected a mature draft of a GCP annex on computerised systems in late 2026; none was published. The GCP IWG 2027–2029 work plan (EMA/INS/GCP/188696/2026, published 2026-12-07) lists "Develop an Annex on AI used in clinical trials to the GCP IWG Guideline on computerised systems and electronic data in clinical trials", and the 2025 annual report says drafting began in 2025 and the annex will address "both traditional and generative AI applications". No draft and no date. It would be the first addition to the text section 6.6 of our operative guideline lives in.
 
 ## ema-fda-ai-principles
 - kind: undated
@@ -629,7 +629,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202014R0536%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232014R0536R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232014R0536%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex
 - watch: full
 - binds: sponsors and investigators
-- why: Added 2026-10-04. EUR-Lex answers automated clients with a challenge page, so the text of EU acts could only be re-read by hand and every claim resting on them was carried as a permanent gap. The Publications Office's Cellar SPARQL endpoint, which holds the same documents, lists every consolidated version, every corrigendum and every act recorded as amending this one, and all three are how an EU text changes. This watches that list — on 2026-10-04: 3 consolidated versions (latest 02014R0536-20221205), 11 corrigenda; the pharmaceutical package that amends it was not yet adopted. A change means something new exists and must be read; it does not say what changed, and a consolidated version can lag the amending act by weeks, which is why amending acts are in the list too. The result is XML and its digest was stable across repeated fetches.
+- why: Added 2026-10-04. EUR-Lex answers automated clients with a challenge page, so the text of EU acts could only be re-read by hand and every claim resting on them was carried as a permanent gap. The Publications Office's Cellar SPARQL endpoint, which holds the same documents, lists every consolidated version, every corrigendum and every act recorded as amending this one, and all three are how an EU text changes. This watches that list — on 2026-12-18: 3 consolidated versions (latest 02014R0536-20221205), 16 corrigenda (latest 32014R0536R(16), a Finnish-only corrigendum of 2026-12-02), and 3 amending acts: Regulation (EU) 2022/641, Delegated Regulation (EU) 2022/2239, and Regulation (EU) 2026/2648 of 2026-11-25, the pharmaceutical package regulation (OJ 2026-12-03; Cellar records entry into force 2026-12-23 and later dates 2027-06-24, 2028-12-24, 2029-06-24), whose amendments to this Regulation have not yet been read and are not yet in a consolidated version. A change means something new exists and must be read; it does not say what changed, and a consolidated version can lag the amending act by weeks, which is why amending acts are in the list too. The scanner's Accept header makes Cellar answer with an HTML table rather than XML; that body's digest was stable across repeated fetches.
 
 ## eurlex-cra-versions
 - kind: undated
@@ -821,7 +821,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://www.legislation.gov.uk/ukdsi/data.feed?title=medical%20devices
 - watch: pattern:<openSearch:totalResults>\d+</openSearch:totalResults>
 - binds: DHSC / MHRA (laying the draft); device manufacturers
-- why: The MHRA notified a draft Medical Devices (Amendment) Regulations 2026 (new pre-market requirements; the AI Airlock phase 2 report says the draft contains predetermined change control plan provisions limited to products under Approved Body oversight) to the WTO in May 2026, but no draft had been published on legislation.gov.uk by 2026-11-04; the count moves when any draft with this title is published, the earliest official sign of its text and dates.
+- why: The draft Medical Devices (Amendment and Transitional Provisions etc.) Regulations 2026 (ISBN 978-0-348-29035-6) was published on legislation.gov.uk on 2026-12-14, most likely the instrument the MHRA notified to the WTO in May 2026; it adds a predetermined change control plan option for software (new reg 19F, 44ZBB) whose approved-body approval applies only to Class I devices needing an approved body and Classes IIa–III, and comes into force six months after it is made (Part 10, the international reliance pathway, after 18 months); this feed now moves only for a further draft, not for the making of this one.
 
 ## uk-mhra-software-ai-medical-device
 - kind: undated
@@ -952,7 +952,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://www.datenschutzkonferenz-online.de/orientierungshilfen.html
 - watch: pattern:li id="[^"]*(?:kisystem|kuenstlich|-ki-|gdng|forschung|wissenschaft|medizin|gesundheit|genet|krankenhaus|cloud)[^"]*"
 - binds: controllers and processors supervised by the German federal and state data protection authorities
-- why: The joint guidance of the German supervisory authorities, including AI guidance (2024-05-06 general, 2025-06 technical and organisational measures, 2025-10 RAG systems), research-transfer guidance (2025-09) and GDNG cooperation guidance (2025-12); the pattern compares only list items whose slug names AI, research, medicine, health, genetics, hospitals or cloud, so unrelated additions such as the 2026-09 fitness-studio guidance stay silent.
+- why: The joint guidance of the German supervisory authorities, including AI guidance (2024-05-06 general, 2025-06 technical and organisational measures, 2025-10 RAG systems), research-transfer guidance (2025-09), GDNG cooperation guidance (2025-12) and hospital information systems guidance (OH KIS version 3, 2026-11-26, three parts: legal framework, technical requirements, glossary; Part 1 covers staff access rights and contains no research provisions); the pattern compares only list items whose slug names AI, research, medicine, health, genetics, hospitals or cloud, so unrelated additions such as the 2026-09 fitness-studio guidance stay silent.
 
 ## de-sgb5-393-cloud
 - kind: undated
@@ -1023,15 +1023,15 @@ nothing` — a visible failure, never a silent pass.
 ## ch-swissmedic-ai-guidelines
 - kind: undated
 - title: Swissmedic — framework conditions for the use of AI in medicinal product development and the regulatory process
-- url: https://www.swissmedic.ch/swissmedic/en/home/humanarzneimittel/authorisations/artificiel-intelligence.html
-- watch: pattern:(?m)Guidelines for the assessment of AI-generated elements.*?Top of page
+- url: https://www.swissmedic.ch/en/market-access/medicinal-product-authorisation/KI-richtlinien.html
+- watch: pattern:(?m)Guidelines for the assessment of AI-generated elements.*?</table>
 - binds: applicants submitting AI-generated elements to Swissmedic
 - why: Swissmedic's only AI page carries no Swiss AI guidance of its own on 2026-11-04 but lists the international texts it takes into account when assessing AI-generated elements (EMA reflection paper, FDA-2024-D-4689, IMDRF GMLP, WHO, CIOMS, ICH M15), so a new row there is the Swiss signal.
 
 ## ch-swissmedic-mdsw-sheet
 - kind: undated
-- title: Swissmedic information sheet BW630_30_007 — Medical Device Software (v3.0, valid from 2026-04-21)
-- url: https://www.swissmedic.ch/dam/swissmedic/en/dokumente/medizinprodukte/mep_urr/bw630_30_007d_mbmedizinprodukte-software.pdf.download.pdf/BW630_30_007e_MB%20Medical%20Device%20Software.pdf
+- title: Swissmedic information sheet BW630_30_007 — Medical Device Software (v3.0; the sheet says valid from 2024-04-10, the Swissmedic listing shows 21.04.2026)
+- url: https://www.swissmedic.ch/dam/jcr:ab0d9a51-294e-4711-bb6c-32bd3437754b/bw630-30-007d-mb-medizinprodukte-software_en.3505f9e1961c3652e327cfc5a1a783c8.pdf
 - watch: full
 - binds: manufacturers of medical device software in Switzerland
 - why: Swissmedic's own qualification test for software (a medical purpose for an individual, processing beyond storage, archiving, simple search, communication or lossless compression), which also covers software offered as an online service (MedDO Art. 7(4), IvDO Art. 7(5)) and on 2026-11-04 does not mention AI or machine learning.
@@ -1058,7 +1058,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://www.ecfr.gov/api/versioner/v1/versions/title-45.json?part=164
 - watch: pattern:"amendment_date":"[^"]+","issue_date":"[^"]+","identifier":"[^"]+","name":"[^"]*","part":"[^"]+","substantive":true
 - binds: HIPAA covered entities and business associates
-- why: Holds the research-use (§164.512(i)), de-identification (§164.514) and Security Rule provisions, last amended 2024-06-25, with the Security Rule proposal of 2025-01-06 (FR 2024-30983) still not final on 2026-11-04; substantive rows only, because an editorial row was issued 2026-10-28 without any amendment.
+- why: Holds the research-use (§164.512(i)), de-identification (§164.514) and Security Rule provisions. Last amended by the Privacy Rule final rule of 2026-11-19 (FR 2026-23429, 91 FR 74848; effective 2027-01-19, compliance 2027-07-19), which changes §§164.501, .502, .506, .512(d)(3), (k) and (m), .514(h)(2)(v), .520, .524 and .532 and adds §164.525, leaving §164.512(i) and the de-identification standard unchanged. The Security Rule proposal of 2025-01-06 (FR 2024-30983) is still not final on 2026-12-18; substantive rows only, because an editorial row was issued 2026-10-28 without any amendment.
 
 ## fda-ai-device-lifecycle-guidance
 - kind: undated
