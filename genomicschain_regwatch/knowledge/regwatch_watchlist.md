@@ -874,13 +874,12 @@ nothing` — a visible failure, never a silent pass.
 - why: The national AI Act implementing law (BGBl. 2026 I Nr. 223, in force 2026-07-29) makes the Bundesnetzagentur the default market surveillance authority and, in § 2(2), leaves AI in Annex I Section A products such as medical devices with the authorities already supervising those products; the watched Vollzitat line moves only when an amending act is incorporated.
 
 ## de-prodhaftg-2026-applies
-- kind: dated
-- due: 2026-12-09
-- title: New Produkthaftungsgesetz (transposing Directive (EU) 2024/2853) enters into force — software listed as a product
-- url: https://www.recht.bund.de/eli/bund/bgbl-1/2026/321
-- watch: pattern:(?m)main class="main row".*?/main
+- kind: undated
+- title: Produkthaftungsgesetz 2026 (transposing Directive (EU) 2024/2853) — software is a product
+- url: https://www.gesetze-im-internet.de/prodhaftg_2026/BJNR1410B0026.html
+- watch: text
 - binds: manufacturers of products placed on the market in Germany, including manufacturers of software
-- why: Article 1 of BGBl. 2026 I Nr. 321 is a new product liability act whose § 2(1) No. 3 lists software as a product except free and open-source software developed or supplied outside a commercial activity, in force 2026-12-09 under Art. 17(1) when the 1989 act expires; the watched block is the official BGBl entry, which moves only if a corrected or additional file is issued.
+- why: In force since 2026-12-09 (BGBl. 2026 I Nr. 321, Art. 17(1)); the 1989 act expired the same day (Art. 2). § 2(1) No. 3 makes software a product, except free and open-source software developed or supplied outside a commercial activity. § 23 keeps the 1989 act for products placed on the market or put into service up to 2026-12-08, so the new act binds software placed on the German market from 2026-12-09. Converted from a dated trigger (due 2026-12-09) on 2026-12-18 by operator ruling, after the entry into force was confirmed against the BGBl text and the consolidated text; the id is kept so the history stays joined. Watched through the consolidated text, which moves only if the act is amended.
 
 ## de-amg
 - kind: undated
