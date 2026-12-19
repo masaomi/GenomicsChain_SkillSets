@@ -1,6 +1,6 @@
 {
   "rules_version": "regwatch-scan-0.1.0",
-  "recorded_at": "2026-12-18T12:24:19Z",
+  "recorded_at": "2026-12-19T03:20:18Z",
   "entries": {
     "ai-act-definition-guidelines": {
       "digest": "0719045cef5379a08365bf1090bcf4dddfa95f6a4ca650fe4e257dd0ece9394b",
@@ -183,14 +183,14 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "fda-csa-guidance": {
-      "digest": "79c2d1eacbe98a175866aa6be1529dd5b7c49ee6d2a9184ef9f4e573db5daeec",
+      "digest": "461705bf52b8318f13fc0b9d7a9708ca0cb57f1d4a70545921e100725e46d967",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "fda-electronic-systems-qa": {
-      "digest": "2b27aa0a63b2dc7436a7fb91b611024af3dc8871b1f82b2e348f8373e9c05c0c",
+      "digest": "f4a8fdbc4eec60a20420871f2e83099dc462fb256e12ede4e9585f4e90ff0288",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electronic-systems-electronic-records-and-electronic-signatures-clinical-investigations-questions",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "doj-data-security-program": {
       "digest": "7069e84b780254ad5956f30a838fa670170d9c3624d16788bdc9445b65d9dbf8",
@@ -343,9 +343,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "eurlex-ctr-versions": {
-      "digest": "2981c7bbd94c2f908d84b858c87d86733e13dba08e93900e63fefbf89d19b0d0",
+      "digest": "f965462f40eada5b855b332cff6a3a7b2346d680e3cce181faca5213cee3da0f",
       "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202014R0536%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232014R0536R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232014R0536%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "eurlex-cra-versions": {
       "digest": "9cf13120806955089c5cf45a0ab090809409951c16822567fd3352f1cbdbb8c6",
@@ -473,9 +473,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "de-amg": {
-      "digest": "1e1636a65ee76d352d019b258f82b78496b65372bb96e1f68ead01f725353461",
+      "digest": "d342a147082f936ffc882ed28ec6cc39c1c4743a0bea6240e16603d75d929022",
       "url": "https://www.gesetze-im-internet.de/amg_1976/BJNR024480976.html",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "de-kpbv": {
       "digest": "f02b5ad31b8ab094e135170f68719283d0a707999d3a0cd5c056263f4e09c52c",
@@ -508,9 +508,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "de-gedig-bill": {
-      "digest": "971263d0d31ec14e29d5ec7ff4b0483f4243b6fa7b18b9bbafab9d3b94c48f3d",
+      "digest": "4d3d10272a3ce57061dce98e570acd01beae0fba175f2b7ce8a778808323c11e",
       "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gedig",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "de-dsk-guidance-ai-research": {
       "digest": "51cdbb81d0a3c36cc381464cda3aea392424f1db907b13da32d467ba61ba89d2",
@@ -523,9 +523,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "de-digav": {
-      "digest": "93bda71786817a90455197020e484c52eaf1da456dc68472fb805922def17b8a",
+      "digest": "878d1cd1b2ab2d25028ff631c718e64bbf27c1b1955dd3f49a7df2ea482b78d4",
       "url": "https://www.gesetze-im-internet.de/digav/BJNR076800020.html",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "de-gdng": {
       "digest": "c0a93df0e13493aaa18285fbca2b014b302cb1e9f65226c62ff032a6890f1de9",
@@ -543,14 +543,14 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "fedlex-mepv-versions": {
-      "digest": "d4e0219bdae1a6932b596abe293729549271cfe06caeab2a9b6ef1be5ca57fd8",
+      "digest": "e9de32b539c998e8b1b365a6742190aa7a2add43024466b42a8da667824efed7",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2020%2F552%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "fedlex-ivdv-versions": {
-      "digest": "7b97ac66655f330900ca00e8784ad8a56d7c939459bf465c4f5889024dfb087b",
+      "digest": "23c005c43230f8bfd7a0d0a0bb821ab1d074212d020e0e99ce50d28065ce49bc",
       "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F291%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29",
-      "seen_at": "2026-11-18T13:37:05Z"
+      "seen_at": "2026-12-19T03:20:18Z"
     },
     "fedlex-klinv-mep-versions": {
       "digest": "7745ab80b2ef792ee4afcdad8b16d8c4235ff8eb5d9d3bc6e99dbfcaef81eb6f",

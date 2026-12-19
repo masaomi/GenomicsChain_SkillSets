@@ -629,7 +629,7 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 - url: https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+SELECT+DISTINCT+%3Fcelex+WHERE+%7B+%7B+%3Fw+cdm%3Aresource_legal_id_celex+%3Fcelex+.+FILTER%28STRSTARTS%28STR%28%3Fcelex%29%2C+%2202014R0536%22%29+%7C%7C+STRSTARTS%28STR%28%3Fcelex%29%2C+%2232014R0536R%22%29%29+%7D+UNION+%7B+%3Fb+cdm%3Aresource_legal_id_celex+%2232014R0536%22%5E%5Exsd%3Astring+.+%3Fa+cdm%3Aresource_legal_amends_resource_legal+%3Fb+.+%3Fa+cdm%3Aresource_legal_id_celex+%3Fcelex+.+%7D+%7D+ORDER+BY+%3Fcelex
 - watch: full
 - binds: sponsors and investigators
-- why: Added 2026-10-04. EUR-Lex answers automated clients with a challenge page, so the text of EU acts could only be re-read by hand and every claim resting on them was carried as a permanent gap. The Publications Office's Cellar SPARQL endpoint, which holds the same documents, lists every consolidated version, every corrigendum and every act recorded as amending this one, and all three are how an EU text changes. This watches that list — on 2026-12-18: 3 consolidated versions (latest 02014R0536-20221205), 16 corrigenda (latest 32014R0536R(16), a Finnish-only corrigendum of 2026-12-02), and 3 amending acts: Regulation (EU) 2022/641, Delegated Regulation (EU) 2022/2239, and Regulation (EU) 2026/2648 of 2026-11-25, the pharmaceutical package regulation (OJ 2026-12-03; Cellar records entry into force 2026-12-23 and later dates 2027-06-24, 2028-12-24, 2029-06-24), whose amendments to this Regulation have not yet been read and are not yet in a consolidated version. A change means something new exists and must be read; it does not say what changed, and a consolidated version can lag the amending act by weeks, which is why amending acts are in the list too. The scanner's Accept header makes Cellar answer with an HTML table rather than XML; that body's digest was stable across repeated fetches.
+- why: Added 2026-10-04. EUR-Lex answers automated clients with a challenge page, so the text of EU acts could only be re-read by hand and every claim resting on them was carried as a permanent gap. The Publications Office's Cellar SPARQL endpoint, which holds the same documents, lists every consolidated version, every corrigendum and every act recorded as amending this one, and all three are how an EU text changes. This watches that list — on 2026-12-18: 3 consolidated versions (latest 02014R0536-20221205), 16 corrigenda (latest 32014R0536R(16), a Finnish-only corrigendum of 2026-12-02), and 3 amending acts: Regulation (EU) 2022/641, Delegated Regulation (EU) 2022/2239, and Regulation (EU) 2026/2648 of 2026-11-25, the pharmaceutical package regulation (OJ 2026-12-03; Cellar records entry into force 2026-12-23 and later dates 2027-06-24, 2028-12-24, 2029-06-24), whose Article 183 amends this Regulation in 11 points (environmental risk assessment for GMO investigational products, decentralised manufacturing, a six-month results summary for paediatric trials, language, labelling, delegated acts, Article 91), all applying from 2028-12-24, and leaves Articles 57, 58 and 81 unchanged (read 2026-12-18 from the Cellar text); the amendments are not yet in a consolidated version. A change means something new exists and must be read; it does not say what changed, and a consolidated version can lag the amending act by weeks, which is why amending acts are in the list too. The scanner's Accept header makes Cellar answer with an HTML table rather than XML; that body's digest was stable across repeated fetches.
 
 ## eurlex-cra-versions
 - kind: undated
@@ -887,7 +887,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://www.gesetze-im-internet.de/amg_1976/BJNR024480976.html
 - watch: pattern:jnzitat.*?/div
 - binds: sponsors, investigators and marketing-authorisation holders; ethics committees; BfArM and PEI
-- why: The German layer on top of the EU Clinical Trials Regulation (§§ 40–42e, including the BfArM's Spezialisierte Ethik-Kommission in § 41c and standard contract clauses in § 42d) is in the AMG; the Vollzitat line moves once per amending act, at least three times in 2026 and most recently through Art. 3 of BGBl. 2026 I Nr. 321, so each alarm means checking which paragraphs the new act touches.
+- why: The German layer on top of the EU Clinical Trials Regulation (§§ 40–42e, including the BfArM's Spezialisierte Ethik-Kommission in § 41c and standard contract clauses in § 42d) is in the AMG; the Vollzitat line moves once per amending act, at least four times in 2026 and most recently through Art. 5 of BGBl. 2026 I Nr. 383 (Gesetz zur Reform der Notfallversorgung of 2026-12-14; inserts § 43 (4) only, in force 2026-12-18, §§ 40–42e untouched), so each alarm means checking which paragraphs the new act touches.
 
 ## de-kpbv
 - kind: undated
@@ -967,7 +967,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://www.gesetze-im-internet.de/digav/BJNR076800020.html
 - watch: pattern:jnzitat.*?/div
 - binds: manufacturers applying to list a digital health application (DiGA) with the BfArM
-- why: The ordinance on the BfArM's DiGA listing procedure, including its data protection and security requirements, last amended 2026-01-27 (BGBl. 2026 I Nr. 22); the Vollzitat line moves only when the ordinance is amended.
+- why: The ordinance on the BfArM's DiGA listing procedure, including its data protection and security requirements, last amended by Art. 9b of the Gesetz zur Reform der Notfallversorgung of 2026-12-14 (BGBl. 2026 I Nr. 383, in force 2026-12-18), which only adds item 5a (share of users stopping within 28 days) to the Anlage 4 reporting dataset under § 23c (5); the Vollzitat line moves only when the ordinance is amended.
 
 ## de-gdng
 - kind: undated
@@ -1001,7 +1001,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2020%2F552%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
 - watch: full
 - binds: manufacturers and distributors of medical devices, including medical device software, in Switzerland
-- why: The Swiss rule that decides when software with a medical purpose, an AI-enabled analysis pipeline included, is a medical device; 5 versions on 2026-11-04, latest applicable from 2026-07-01 (product registration in swissdamed, AS 2024 742).
+- why: The Swiss rule that decides when software with a medical purpose, an AI-enabled analysis pipeline included, is a medical device; 6 versions on 2026-12-18, latest applicable from 2027-01-20 (Annex 3 no. 1 of the Machinery Ordinance of 2026-12-04, AS 2026 774: machinery cross-references in Art. 8 (3) and Annex 3 only); the one before, applicable from 2026-07-01, introduced product registration in swissdamed (AS 2024 742).
 
 ## fedlex-ivdv-versions
 - kind: undated
@@ -1009,7 +1009,7 @@ nothing` — a visible failure, never a silent pass.
 - url: https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX+jolux%3A+%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E+SELECT+%3Fcons+%3Fdate+WHERE+%7B+%3Fcons+jolux%3AisMemberOf+%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F2022%2F291%3E+%3B+jolux%3AdateApplicability+%3Fdate+.+%7D+ORDER+BY+DESC%28%3Fdate%29
 - watch: full
 - binds: manufacturers of in vitro diagnostics, including companion diagnostics and genetic tests, in Switzerland
-- why: A genomic pipeline inside a companion diagnostic or genetic test falls under this ordinance rather than MepV; 5 versions on 2026-11-04, latest applicable from 2026-07-01 (product registration in swissdamed, AS 2024 742).
+- why: A genomic pipeline inside a companion diagnostic or genetic test falls under this ordinance rather than MepV; 6 versions on 2026-12-18, latest applicable from 2027-01-20 (Annex 3 no. 2 of the Machinery Ordinance of 2026-12-04, AS 2026 774: machinery cross-references in Art. 8 and Annex 2 only); the one before, applicable from 2026-07-01, introduced product registration in swissdamed (AS 2024 742).
 
 ## fedlex-klinv-mep-versions
 - kind: undated
