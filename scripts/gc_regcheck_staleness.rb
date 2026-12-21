@@ -222,9 +222,9 @@ result = {
   'computed_at' => Time.now.utc.iso8601,
   'rules_version' => RULES_VERSION,
   'guidance' => guidance.slice('version', 'as_of', 'next_review_due').merge(
-    'path' => options[:guidance]
+    'path' => (options[:guidance][%r{(?:\A|/)(data/.+)\z}, 1] || options[:guidance])
   ),
-  'watchlist' => { 'path' => options[:watchlist], 'items' => watchlist.items.length,
+  'watchlist' => { 'path' => options[:watchlist].sub("#{REPO}/", ''), 'items' => watchlist.items.length,
                    'warnings' => watchlist.warnings },
   'scan' => scan ? scan.slice('scanned_at', 'offline', 'counts').merge('path' => options[:scan])
                  : { 'present' => false,
@@ -238,8 +238,10 @@ result = {
   'records' => records,
   'join_errors' => errors,
   'limits' => [
-    'A point marked `current` means every source it cites was fetched and matched a recorded ' \
-    'baseline. It does not mean the claim is right, and nothing here reads the law.',
+    'A point marked `current` means that the scan named above detected no change in any watched ' \
+    'source it cites (for statutes, in the official list of versions, not the text itself), and ' \
+    'that its other sources are fixed documents, our own repository or navigation aids, which are ' \
+    'not re-fetched. It does not mean the claim is right, and nothing here reads the law.',
     'A `gap` is a source that moves, matters, and cannot be fetched. It is reported every time, ' \
     'permanently, and is closed only by a person reading the source and re-dating the frame.',
     'Coverage counts what is watched, not what should be. A source nobody thought to list is ' \
