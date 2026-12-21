@@ -1,6 +1,6 @@
 {
   "rules_version": "regwatch-scan-0.1.0",
-  "recorded_at": "2026-12-19T03:20:18Z",
+  "recorded_at": "2026-12-21T02:32:29Z",
   "entries": {
     "ai-act-definition-guidelines": {
       "digest": "0719045cef5379a08365bf1090bcf4dddfa95f6a4ca650fe4e257dd0ece9394b",
@@ -153,9 +153,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "ai-act-art50-guidelines-text": {
-      "digest": "30861fc5de31205846f023068069c92fabc7271ebeac6af7bef68b97f0a33f66",
-      "url": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-07/guidelines_on_the_implementation_of_the_transparency_obligations_for_certain_ai_systems_under_article_50_of_the_ai_act_bzptwqhk0ikg1dtlddap41psfy_131215.pdf",
-      "seen_at": "2026-12-18T12:21:39Z"
+      "digest": "9198d83876dcdffadce77078a468a426cb2fb9859aefcb6080aee6f9fe089bf3",
+      "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215",
+      "seen_at": "2026-12-21T02:32:29Z"
     },
     "ai-act-highrisk-consultation": {
       "digest": "63d4871e2c13e46de7f28525692fd9af83ba528a388d5bcf557be76221f01cdb",
@@ -168,9 +168,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "fda-ai-drug-decision-guidance": {
-      "digest": "e92c5e66318f4d90fbd597e0d3a7b137862c2059ab7eb689da02ed8451b607c4",
+      "digest": "59697161bf23a685e899c0f73f21e466923443df964085fa58c5af6f97c8d775",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological",
-      "seen_at": "2026-12-18T12:21:39Z"
+      "seen_at": "2026-12-21T02:32:29Z"
     },
     "fda-e6r3-annex-2": {
       "digest": "e4b4c5a4d9c31d5ce1cf28f2efe0555ca7e8814ea5631333fbdf5c80d8aa0ebc",
@@ -263,9 +263,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "fda-part11-scope-guidance": {
-      "digest": "9ce7df48887008a030c089cec995bc533c1d778423ad1ba0487a80b6d0b6f1e5",
+      "digest": "b6f7425da5ba5327d2de8f9b93795414b845536d700d3ae107ecb14f30bcddcf",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application",
-      "seen_at": "2026-12-18T12:21:39Z"
+      "seen_at": "2026-12-21T02:32:29Z"
     },
     "cra-reporting-page": {
       "digest": "76f8f35afb6f10dbbfbf8fba50a46515e0ee9f3ac5baac270f89371f07053f88",

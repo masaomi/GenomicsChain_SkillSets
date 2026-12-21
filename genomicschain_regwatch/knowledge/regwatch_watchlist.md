@@ -321,11 +321,11 @@ The 2026-10-03 agent-team check found that FDA, Swissmedic and the Swiss data pr
 
 ## ai-act-art50-guidelines-text
 - kind: undated
-- title: Commission guidelines on Article 50 transparency obligations, C(2026) 5054 final — the document itself
-- url: https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-07/guidelines_on_the_implementation_of_the_transparency_obligations_for_certain_ai_systems_under_article_50_of_the_ai_act_bzptwqhk0ikg1dtlddap41psfy_131215.pdf
+- title: Commission guidelines on Article 50 transparency obligations, C(2026) 7702 final (OJ C/2026/6005) — the document itself
+- url: https://ec.europa.eu/newsroom/dae/redirection/document/131215
 - watch: full
 - binds: providers and deployers under Art. 50
-- why: Admitted by the second route — cited as `art50-guidelines-text`. The published page cites its paragraph numbers (21, 42-45, 131, 133-136), so a new revision of the PDF would move claims. Content approved 2026-07-20; publication as a formal Commission communication not found on 2026-10-03. A PDF, so raw bytes.
+- why: Admitted by the second route — cited as `art50-guidelines-text`. The published page cites its paragraph numbers (21, 42-45, 131, 133-138, 153), so a new revision would move claims. Content approved 2026-07-20 (C(2026) 5054 final); formally adopted 2026-11-05 as C(2026) 7702 final and published as OJ C/2026/6005 on 2026-11-12, with the same paragraph numbering (checked 2026-12-19). Moved on 2026-12-21 from the AI Act Service Desk copy, which still serves the July bytes, to the Commission's own document link, which has served the adopted text since November; the OJ text itself sits behind EUR-Lex, which refuses automated clients. A PDF, so raw bytes.
 
 ## ai-act-highrisk-consultation
 - kind: undated
