@@ -1,6 +1,6 @@
 {
   "rules_version": "regwatch-scan-0.1.0",
-  "recorded_at": "2026-12-21T02:32:29Z",
+  "recorded_at": "2026-12-21T04:12:19Z",
   "entries": {
     "ai-act-definition-guidelines": {
       "digest": "0719045cef5379a08365bf1090bcf4dddfa95f6a4ca650fe4e257dd0ece9394b",
@@ -273,9 +273,9 @@
       "seen_at": "2026-12-18T12:21:39Z"
     },
     "ecfr-part202-versions": {
-      "digest": "1c47a95f7b285882bc03e5a5ca540c23a92718e17221d6201a8d1f296ef247d0",
+      "digest": "cb5bb71794d006c5487cd83af7ef41267451f5b21b20aa5fe10679eb495ec995",
       "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-28.json?part=202",
-      "seen_at": "2026-12-18T12:21:39Z"
+      "seen_at": "2026-12-21T04:12:19Z"
     },
     "bag-hr-overview": {
       "digest": "a20275340c5ae2f40f51ac27ce0ae9de913d503ba2b9d9ad5de14de14cb98f68",
